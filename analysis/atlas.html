@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>枪火重生 · 乘区速查</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#132c30;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main,header>div{width:min(1120px,94vw);margin:auto}header{background:#103835;color:white;padding:26px 0;border-bottom:4px solid #dfae50}
+h1{margin:2px 0 4px;font-size:clamp(24px,4vw,34px);letter-spacing:1px}header small{color:#eac679;letter-spacing:2px}header p{color:#d0e0df;margin:0}
+section{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:18px 0 10px}
+input,select,button{font:inherit;color:inherit;background:white;border:1px solid #c1ceca;border-radius:6px;padding:7px 11px;min-width:0}
+input{flex:2;min-width:210px}button,summary,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#16635b;color:white}button{font-size:14px}
+details{margin:10px 0}summary{font-weight:600;color:#19665d}aside{background:#e6efea;padding:5px 16px;border-radius:8px;margin:14px 0}
+article{background:white;border:1px solid #dce0db;border-radius:10px;margin:10px 0;padding:16px 19px;display:grid;grid-template-columns:195px 1fr;gap:14px;overflow-wrap:anywhere}
+h2{margin:0 0 2px;font-size:19px}p{margin:4px 0}article small,footer,#count{color:#586d6a}article button{display:block;margin-top:8px;padding:3px 12px}
+.warn{color:#995000}.pin{border-left:5px solid #ca8723}#pins:empty{display:none}b{color:#114e47;font-size:16px}
+.trace{font-size:13px;display:block;border-top:1px solid #e8e8df;padding:6px 0}#more{display:block;margin:20px auto}#more[hidden]{display:none}
+footer{margin:22px 0 36px}#count{font-size:14px;margin-top:15px}summary:focus-visible,button:focus-visible{outline:3px solid #ca8723}
+@media(max-width:680px){article{display:block;padding:13px}article button{float:right;margin:0}input{flex-basis:100%}section{gap:6px}header{padding:18px 0}select{max-width:100%}}
+</style>
+<header><div><small>STEAM PC　/　BUILD 27400355</small><h1>枪火重生 · 乘区速查</h1><p>查一条加成，或将多条固定在页首，对照作用对象、伤害段与生效条件。</p></div></header>
+<main><aside><details><summary>同一击怎么合并？</summary>
+<p>普通伤害依次结算攻击方、受击方、技能记录。每组先算 1 ＋ 该组有效加算之和，再逐条乘有效乘项。三组相乘，实际逐步向下取整。同一字典内相同键后写覆盖。先确认双方、类型、触发和等级，不能把多个分支一起算。</p>
+<p>例如攻击方已有 +100%，再加 +40% 只提升 20%。此时新增受击方 +40% 且受击方原为零，才提升 40%。技能的基础攻击属性、暴击倍率、幸运率、抗性、额外伤害段各自结算。真伤绕开三组。</p>
+<p>主表取正式英雄的冒险常规奖励、正权重灵佑及基础投放秘卷。选择全部脚本可查稀有觉醒、旧版和其他模式。仅做代码静态核对，实际投放还看赛季、模式、禁用与解锁。</p></details></aside>
+<section><input id="q" type="search" aria-label="搜索" placeholder="搜索名称、编号或机制，可用空格组合">
+<select id="hero" aria-label="英雄"><option value="">所有英雄</option></select>
+<select id="cat" aria-label="类别"><option value="">所有类别</option><option>觉醒</option><option>灵佑</option><option>秘卷</option></select>
+<select id="scope" aria-label="范围"><option>主表</option><option>全部脚本</option><option>附录</option></select>
+<select id="zone" aria-label="写入类型"><option value="">所有写入线索</option></select>
+<select id="status" aria-label="核对状态"><option value="">全部核对状态</option><option>有待核项</option></select>
+<button id="clear">重置筛选</button></section>
+<div id="pins"></div><div id="count" aria-live="polite"></div><div id="results"></div><button id="more">显示更多</button>
+<footer>证据栏提供静态回调线索，包含未注册、互斥及替换分支。空白不能证明无收益。乘算栏 +75% 表示 ×1.75。页面可离线使用。</footer></main>
+<script id="rows" type="application/json">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), rows=JSON.parse($('rows').textContent), pins=new Set()
+let limit=36
+function el(tag,txt,cls=''){const e=document.createElement(tag);e.textContent=txt;e.className=cls;return e}
+for(const h of new Set(rows.map(r=>r[1])))$('hero').append(el('option',h))
+for(const z of new Set(rows.flatMap(r=>r[15].map(x=>x[1]))))$('zone').append(el('option',z))
+function card(r){
+ const [cat,h,id,name,desc,cond,status,src,group,sub,cfg,lv,job,path,tags,trace]=r
+ const a=el('article','',pins.has(id)?'pin':''), left=el('div',''), right=el('div',''), btn=el('button',pins.has(id)?'取消固定':'固定对照')
+ btn.setAttribute('aria-pressed',pins.has(id));btn.onclick=()=>{if(pins.has(id))pins.delete(id);else pins.add(id);draw()}
+ left.append(btn,el('h2',name),el('small',h+' · '+sub+' · '+id),el('p',group+' / '+status,status==='有待核项'?'warn':''))
+ right.append(el('b',desc),el('p',cond),el('small',cfg))
+ const d=el('details','');d.append(el('summary','查看依据与写入线索'),el('p',path+'　'+src))
+ if(trace.length)d.append(el('small','下列分支不能直接累加。状态路径仅表明有关联，乘算数值为增幅，定值使用内部单位。'))
+ for(const [route,z,val,mask,fn,api,loc] of trace)d.append(el('span',z+'　'+val+'　'+mask+'　｜ '+route+' · '+loc+' · '+fn+' · '+api,'trace'))
+ right.append(d);a.append(left,right);return a
+}
+function draw(){
+ const terms=$('q').value.trim().toLowerCase().replaceAll('密卷','秘卷').split(/\s+/)
+ const filtered=rows.filter(r=>(!$('hero').value||r[1]===$('hero').value)&&(!$('cat').value||r[0]===$('cat').value)&&($('scope').value==='全部脚本'||r[8]===$('scope').value)&&(!$('status').value||r[6]===$('status').value)&&(!$('zone').value||r[15].some(x=>x[1]===$('zone').value))&&terms.every(s=>r.slice(0,15).join(' ').toLowerCase().includes(s)))
+ $('pins').replaceChildren(...Array.from(pins,id=>card(rows.find(r=>r[2]===id))))
+ $('count').textContent='匹配 '+filtered.length+' 条　·　固定 '+pins.size+' 条　·　固定项不随筛选隐藏'+(filtered.length?'':'　试试选择「全部脚本」或清除筛选')
+ const rest=filtered.filter(r=>!pins.has(r[2]))
+ $('results').replaceChildren(...rest.slice(0,limit).map(card));$('more').hidden=rest.length<=limit
+}
+const inputs=document.querySelectorAll('input,select')
+for(const i of inputs)i.oninput=()=>{limit=36;draw()}
+$('clear').onclick=()=>{for(const i of inputs)if(i.tagName==='SELECT')i.selectedIndex=0;else i.value='';limit=36;draw()}
+$('more').onclick=()=>{limit+=36;draw()};draw()
+</script></html>
