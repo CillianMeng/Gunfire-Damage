@@ -1,0 +1,1578 @@
+﻿类别,英雄,ID,名称,路径线索,写入位置,改变量（乘算列为增幅）,作用对象或掩码,动作或回调,接口,脚本行号
+觉醒,獒乌,2025,双持大师,本体,攻击方加算,+100%,武器,DoCallBackAction0,EventChangeDamFactor,talent/p2025.py#33
+觉醒,獒乌,2025,双持大师,本体,攻击方加算,+125%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p2025.py#38
+觉醒,獒乌,2025,双持大师,本体,攻击方加算,+150%,武器,DoCallBackAction2,EventChangeDamFactor,talent/p2025.py#43
+觉醒,獒乌,2026,终末余辉,PassiveCBAddState 行47 → 32314,攻击方加算,+40%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32314.py#22
+觉醒,獒乌,2028,持续火力,PassiveCBAddState 行33 → 32032,攻击方加算,动态（Func520）,武器,CallBack0,EventChangeDamFactor,state/st32032.py#22
+觉醒,獒乌,2028,持续火力,PassiveCBAddState 行33 → 32032,攻击方加算,动态（Func520）,技能,CallBack1,EventChangeDamFactor,state/st32032.py#26
+觉醒,獒乌,2029,肾上腺素,PassiveCBAddState 行33 → 32033,抗性,+5%×状态记录等级+5%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,CallBack0,CommonModifyDamResistance,state/st32033.py#26
+觉醒,獒乌,2030,生存本能,本体,属性定值,2000,角色 / HPMax,Action1,CommonChangeAttr,talent/p2030.py#20
+觉醒,獒乌,2030,生存本能,本体,属性定值,4000,角色 / HPMax,Action2,CommonChangeAttr,talent/p2030.py#26
+觉醒,獒乌,2030,生存本能,本体,属性定值,6000,角色 / HPMax,Action3,CommonChangeAttr,talent/p2030.py#33
+觉醒,獒乌,2030,生存本能,PassiveAddFollowState 行37 → 32045,属性定值,动态（Func402）,角色 / HPMax,StateActAction,CommonChangeAttr,state/st32045.py#17
+觉醒,獒乌,2033,越战越勇,本体,属性比例,+50%,技能1301 / AddStateTime,Action1,CommonChangePerformAttr,talent/p2033.py#19
+觉醒,獒乌,2033,越战越勇,本体,属性比例,+75%,技能1301 / AddStateTime,Action2,CommonChangePerformAttr,talent/p2033.py#23
+觉醒,獒乌,2033,越战越勇,本体,属性比例,+100%,技能1301 / AddStateTime,Action3,CommonChangePerformAttr,talent/p2033.py#28
+觉醒,獒乌,2034,熟练枪手,PassiveAddFollowState 行24 → 32052,属性比例,+30%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32052.py#16
+觉醒,獒乌,2034,熟练枪手,PassiveAddFollowState 行24 → 32052,属性定值,30,武器 / Accuracy,StateActAction,CommonChangeWeaponAttr,state/st32052.py#17
+觉醒,獒乌,2034,熟练枪手,PassiveAddFollowState 行24 → 32052,属性定值,30,武器 / Stability,StateActAction,CommonChangeWeaponAttr,state/st32052.py#18
+觉醒,獒乌,2035,幸运弹药,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p2035.py#33
+觉醒,獒乌,2035,幸运弹药,本体,幸运率,40 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,talent/p2035.py#38
+觉醒,獒乌,2035,幸运弹药,PassiveAddTargetState 行46 → 32050,幸运率,20 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32050.py#20
+觉醒,獒乌,2037,强化爆炸,本体,属性定值,2,技能1409 / Radius,Action1,CommonChangePerformAttr,talent/p2037.py#18
+觉醒,獒乌,2037,强化爆炸,本体,属性定值,4,技能1409 / Radius,Action2,CommonChangePerformAttr,talent/p2037.py#26
+觉醒,獒乌,2037,强化爆炸,本体,属性定值,6,技能1409 / Radius,Action3,CommonChangePerformAttr,talent/p2037.py#34
+觉醒,獒乌,2037,强化爆炸,本体,属性定值,2,武器 / Radius,DoCallBackAction0,EventCBChangeWeaponAttr,talent/p2037.py#43
+觉醒,獒乌,2037,强化爆炸,本体,属性定值,4,武器 / Radius,DoCallBackAction1,EventCBChangeWeaponAttr,talent/p2037.py#48
+觉醒,獒乌,2037,强化爆炸,本体,属性定值,6,武器 / Radius,DoCallBackAction2,EventCBChangeWeaponAttr,talent/p2037.py#53
+觉醒,獒乌,2037,强化爆炸,本体,攻击方加算,+30%,未限类型,DoCallBackAction20,EventChangeDamFactor,talent/p2037.py#58
+觉醒,獒乌,2037,强化爆炸,本体,攻击方加算,+45%,未限类型,DoCallBackAction21,EventChangeDamFactor,talent/p2037.py#63
+觉醒,獒乌,2037,强化爆炸,本体,攻击方加算,+100%,未限类型,DoCallBackAction22,EventChangeDamFactor,talent/p2037.py#68
+觉醒,獒乌,2038,手雷大师,本体,基础攻击比例,+100%,技能1409 / Att,Action1,CommonChangePerformAttr,talent/p2038.py#20
+觉醒,獒乌,2038,手雷大师,本体,基础攻击比例,+150%,技能1409 / Att,Action2,CommonChangePerformAttr,talent/p2038.py#25
+觉醒,獒乌,2038,手雷大师,本体,基础攻击比例,+200%,技能1409 / Att,Action3,CommonChangePerformAttr,talent/p2038.py#32
+觉醒,獒乌,2039,爆炸狂魔,本体,攻击方加算,动态（Func339）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2039.py#35
+觉醒,獒乌,2039,爆炸狂魔,本体,攻击方加算,动态（Func339）,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2039.py#40
+觉醒,獒乌,2039,爆炸狂魔,本体,攻击方加算,动态（Func339）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2039.py#45
+觉醒,獒乌,2039,爆炸狂魔,本体,攻击方加算,动态（Func339）,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p2039.py#50
+觉醒,獒乌,2039,爆炸狂魔,本体,攻击方乘算,+100%,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p2039.py#50
+觉醒,獒乌,2041,潜能爆发,PassiveAddFollowState 行23 → 32041,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32041.py#28
+觉醒,獒乌,2041,潜能爆发,PassiveAddFollowState 行23 → 32041,受击方加算,+3%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32041.py#29
+觉醒,獒乌,2042,超频弹夹,本体,属性比例,动态（Func308）,武器 / FillTime,DoCallBackAction2,EventCBChangeAllWeaponAttr,talent/p2042.py#45
+觉醒,獒乌,2042,超频弹夹,PassiveCBAddState 行37 → 32039,攻击方加算,动态（Func402）,武器,CallBack0,EventChangeDamFactor,state/st32039.py#22
+觉醒,獒乌,2042,超频弹夹,PassiveCBAddState 行37 → 32039,攻击方加算,+100%,武器,CallBack0,EventChangeDamFactor,state/st32039.py#24
+觉醒,獒乌,2043,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2043.py#37
+觉醒,獒乌,2043,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2043.py#43
+觉醒,獒乌,2043,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2043.py#50
+觉醒,獒乌,2043,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction3,PassiveCBChangeSkillDamFactor,talent/p2043.py#56
+觉醒,獒乌,2044,双重爆破,本体,属性定值,1,技能1409 / TriggerTimes,Action1,CommonChangePerformAttr,talent/p2044.py#17
+觉醒,太子,2102,强力震颤,本体,属性定值,200,技能1302 / AddStateTime,Action1,CommonChangePerformAttr,talent/p2102.py#17
+觉醒,太子,2102,强力震颤,本体,属性定值,400,技能1302 / AddStateTime,Action2,CommonChangePerformAttr,talent/p2102.py#21
+觉醒,太子,2102,强力震颤,本体,属性定值,600,技能1302 / AddStateTime,Action3,CommonChangePerformAttr,talent/p2102.py#25
+觉醒,太子,2102,强力震颤,本体,属性比例,-30%,技能1302 / ColdTime,Action3,CommonChangePerformAttr,talent/p2102.py#26
+觉醒,太子,2103,超巨光球,本体,属性定值,2,技能1302 / Radius,Action1,CommonChangePerformAttr,talent/p2103.py#19
+觉醒,太子,2103,超巨光球,本体,属性定值,4,技能1302 / Radius,Action2,CommonChangePerformAttr,talent/p2103.py#23
+觉醒,太子,2103,超巨光球,本体,属性定值,6,技能1302 / Radius,Action3,CommonChangePerformAttr,talent/p2103.py#27
+觉醒,太子,2103,超巨光球,本体,技能记录加算,动态（Func339）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2103.py#33
+觉醒,太子,2104,源力之泉,本体,属性定值,1,技能1302 / MaxCover,Action1,CommonChangePerformAttr,talent/p2104.py#17
+觉醒,太子,2104,源力之泉,本体,属性定值,2,技能1302 / MaxCover,Action2,CommonChangePerformAttr,talent/p2104.py#21
+觉醒,太子,2104,源力之泉,本体,属性定值,5,技能1302 / MaxCover,Action3,CommonChangePerformAttr,talent/p2104.py#25
+觉醒,太子,2105,聚能光球,本体,基础攻击比例,+200%×效果等级,技能1302 / Att,Action1,CommonChangePerformAttr,talent/p2105.py#18
+觉醒,太子,2105,聚能光球,本体,基础攻击比例,+200%×效果等级,技能1302 / Att,Action2,CommonChangePerformAttr,talent/p2105.py#22
+觉醒,太子,2105,聚能光球,本体,基础攻击比例,+200%×效果等级,技能1302 / Att,Action3,CommonChangePerformAttr,talent/p2105.py#26
+觉醒,太子,2106,聚光神剑,PassiveAddTargetState 行32 → 32113,攻击方加算,+100%×状态记录等级+200%,武器,CallBack0,EventChangeDamFactor,state/st32113.py#23
+觉醒,太子,2106,聚光神剑,PassiveAddTargetState 行32 → 32113,另段或分摊,需另算,EventTargetSputterDamage,CallBack2,EventTargetSputterDamage,state/st32113.py#39
+觉醒,太子,2106,聚光神剑,PassiveAddTargetState 行32 → 32113,另段或分摊,需另算,EventTargetSputterDamage,CallBack3,EventTargetSputterDamage,state/st32113.py#43
+觉醒,太子,2106,聚光神剑,PassiveAddTargetState 行32 → 32113,攻击方加算,+100%×状态记录等级+200%,武器,CallBack4,EventChangeDamFactor,state/st32113.py#51
+觉醒,太子,2109,火上浇油,PassiveAddState 行37 → 32103,属性比例,+10%×状态记录等级+30%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32103.py#17
+觉醒,太子,2109,火上浇油,PassiveAddState 行37 → 32103,属性比例,+10%×状态记录等级+30%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32103.py#18
+觉醒,太子,2111,元素之怒,本体,攻击方加算,+30%×效果等级,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2111.py#33
+觉醒,太子,2111,元素之怒,本体,攻击方加算,+120%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2111.py#39
+觉醒,太子,2116,诅咒烟雾,PassiveAddTargetState 行39 → 32108,受击方加算,+20%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32108.py#21
+觉醒,太子,2116,诅咒烟雾,PassiveAddTargetState 行40 → 32107,攻击方加算,-10%×状态记录等级-30%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32107.py#17
+觉醒,太子,2116,诅咒烟雾,PassiveAddTargetState 行40 → 32107,攻击方加算,-10%×状态记录等级-30%,未限类型,StateRefreshAction,CommonChangeBaseDamRatio,state/st32107.py#21
+觉醒,太子,2119,高阶护盾,PassiveAddTargetState 行28 → 32120,属性比例,+60%,角色 / RShield,StateActAction,CommonChangeAttr,state/st32120.py#16
+觉醒,太子,2119,高阶护盾,PassiveAddTargetState 行28 → 32120,属性比例,-60%,角色 / ShieldRecoverTime,StateActAction,CommonChangeAttr,state/st32120.py#17
+觉醒,太子,2120,元素神盾,PassiveAddTargetState 行36 → 32117,属性定值,动态（Func402）,角色 / ShieldMax,StateActAction,CommonChangeAttr,state/st32117.py#17
+觉醒,太子,2120,元素神盾,PassiveAddTargetState 行46 → 32118,属性定值,动态（Func402）,角色 / ShieldMax,StateActAction,CommonChangeAttr,state/st32118.py#17
+觉醒,太子,2123,元素余韵,本体,属性定值,10000,技能1302 / DebuffProb,Action1,CommonChangePerformAttr,talent/p2123.py#17
+觉醒,太子,2125,火焰支配,本体,属性定值,100,角色 / FireAbnormalFactor,Action3,CommonChangeAttr,talent/p2125.py#28
+觉醒,太子,2125,火焰支配,本体,攻击方加算,+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p2125.py#33
+觉醒,太子,2126,雷电支配,本体,攻击方加算,+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p2126.py#33
+觉醒,太子,2126,雷电支配,本体,攻击方加算,+120%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p2126.py#39
+觉醒,太子,2126,雷电支配,本体,攻击方加算,+120%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p2126.py#44
+觉醒,太子,2126,雷电支配,本体,攻击方加算,+240%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p2126.py#48
+觉醒,太子,2127,腐蚀支配,本体,攻击方加算,+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p2127.py#33
+觉醒,太子,2130,烟雾大师,本体,属性定值,100,技能1410 / KeepTime,Action1,CommonChangePerformAttr,talent/p2130.py#17
+觉醒,太子,2130,烟雾大师,本体,属性比例,-20%,技能1410 / DamInterval,Action1,CommonChangePerformAttr,talent/p2130.py#18
+觉醒,太子,2130,烟雾大师,本体,属性定值,100,技能8001 / KeepTime,Action1,CommonChangePerformAttr,talent/p2130.py#19
+觉醒,太子,2130,烟雾大师,本体,属性比例,-20%,技能8001 / DamInterval,Action1,CommonChangePerformAttr,talent/p2130.py#20
+觉醒,太子,2130,烟雾大师,本体,属性定值,200,技能1410 / KeepTime,Action2,CommonChangePerformAttr,talent/p2130.py#24
+觉醒,太子,2130,烟雾大师,本体,属性比例,-30%,技能1410 / DamInterval,Action2,CommonChangePerformAttr,talent/p2130.py#25
+觉醒,太子,2130,烟雾大师,本体,属性定值,200,技能8001 / KeepTime,Action2,CommonChangePerformAttr,talent/p2130.py#26
+觉醒,太子,2130,烟雾大师,本体,属性比例,-30%,技能8001 / DamInterval,Action2,CommonChangePerformAttr,talent/p2130.py#27
+觉醒,太子,2130,烟雾大师,本体,属性定值,300,技能1410 / KeepTime,Action3,CommonChangePerformAttr,talent/p2130.py#31
+觉醒,太子,2130,烟雾大师,本体,属性比例,-50%,技能1410 / DamInterval,Action3,CommonChangePerformAttr,talent/p2130.py#32
+觉醒,太子,2130,烟雾大师,本体,属性定值,300,技能8001 / KeepTime,Action3,CommonChangePerformAttr,talent/p2130.py#33
+觉醒,太子,2130,烟雾大师,本体,属性比例,-50%,技能8001 / DamInterval,Action3,CommonChangePerformAttr,talent/p2130.py#34
+觉醒,青燕,2202,陷阵之志,本体,基础攻击比例,+200%,技能1304 / Att,Action1,CommonChangePerformAttr,talent/p2202.py#18
+觉醒,青燕,2202,陷阵之志,本体,基础攻击比例,+400%,技能1304 / Att,Action2,CommonChangePerformAttr,talent/p2202.py#23
+觉醒,青燕,2202,陷阵之志,本体,基础攻击比例,+600%,技能1304 / Att,Action3,CommonChangePerformAttr,talent/p2202.py#28
+觉醒,青燕,2203,钢铁护甲,PassiveAddTargetState 行41 → 32201,受击方乘算,-50%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32201.py#21
+觉醒,青燕,2207,绝对优势,本体,属性定值,2,技能1411 / Radius,Action1,CommonChangePerformAttr,talent/p2207.py#19
+觉醒,青燕,2207,绝对优势,本体,属性定值,3,技能1411 / Radius,Action2,CommonChangePerformAttr,talent/p2207.py#24
+觉醒,青燕,2207,绝对优势,本体,属性定值,5,技能1411 / Radius,Action3,CommonChangePerformAttr,talent/p2207.py#29
+觉醒,青燕,2207,绝对优势,本体,技能记录加算,动态（Func339）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2207.py#35
+觉醒,青燕,2207,绝对优势,本体,技能记录加算,动态（Func339）,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2207.py#40
+觉醒,青燕,2207,绝对优势,本体,技能记录加算,动态（Func339）,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2207.py#45
+觉醒,青燕,2208,羽下藏锋,本体,基础攻击比例,+100%,技能1411 / Att,Action1,CommonChangePerformAttr,talent/p2208.py#19
+觉醒,青燕,2208,羽下藏锋,本体,基础攻击比例,+200%,技能1411 / Att,Action2,CommonChangePerformAttr,talent/p2208.py#24
+觉醒,青燕,2208,羽下藏锋,本体,基础攻击比例,+300%,技能1411 / Att,Action3,CommonChangePerformAttr,talent/p2208.py#29
+觉醒,青燕,2208,羽下藏锋,PassiveAddTargetState 行35 → 32204,攻击方加算,+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32204.py#23
+觉醒,青燕,2208,羽下藏锋,PassiveAddTargetState 行35 → 32204,技能记录加算,+50%×状态记录等级,武器,CallBack2,StateCBChangeSkillDamFactor,state/st32204.py#29
+觉醒,青燕,2210,残羹盛宴,PassiveAddState 行18 → 32217,基础攻击定值,动态（Func404）,技能1411 / Att,StateCountAction,CommonChangePerformAttr,state/st32217.py#22
+觉醒,青燕,2210,残羹盛宴,PassiveAddState 行18 → 32217,技能记录乘算,动态（Func333）,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32217.py#27
+觉醒,青燕,2214,巨神领域,本体,攻击方加算,+40%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2214.py#32
+觉醒,青燕,2214,巨神领域,本体,攻击方加算,+80%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2214.py#38
+觉醒,青燕,2214,巨神领域,本体,攻击方加算,+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2214.py#44
+觉醒,青燕,2216,子弹风暴,本体,攻击方加算,+30%×效果等级,武器,DoCallBackAction0,EventChangeDamFactor,talent/p2216.py#44
+觉醒,青燕,2216,子弹风暴,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p2216.py#45
+觉醒,青燕,2216,子弹风暴,本体,攻击方加算,+100%,武器,DoCallBackAction2,EventChangeDamFactor,talent/p2216.py#55
+觉醒,青燕,2216,子弹风暴,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p2216.py#56
+觉醒,青燕,2220,巨型爆破,本体,属性定值,2,技能1304 / Radius,Action1,CommonChangePerformAttr,talent/p2220.py#19
+觉醒,青燕,2220,巨型爆破,本体,属性定值,4,技能1304 / Radius,Action2,CommonChangePerformAttr,talent/p2220.py#23
+觉醒,青燕,2220,巨型爆破,本体,属性定值,6,技能1304 / Radius,Action3,CommonChangePerformAttr,talent/p2220.py#27
+觉醒,青燕,2220,巨型爆破,本体,技能记录乘算,动态（Func339）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2220.py#33
+觉醒,青燕,2221,被甲逐锋,本体,属性比例,-20%,技能1304 / ColdTime,Action1,CommonChangePerformAttr,talent/p2221.py#20
+觉醒,青燕,2221,被甲逐锋,本体,属性比例,-40%,技能1304 / ColdTime,Action2,CommonChangePerformAttr,talent/p2221.py#25
+觉醒,青燕,2221,被甲逐锋,本体,属性比例,-60%,技能1304 / ColdTime,Action3,CommonChangePerformAttr,talent/p2221.py#30
+觉醒,青燕,2221,被甲逐锋,PassiveAddTargetState 行36 → 32831,属性定值,动态（Func402）,角色 / ArmorMax,StateActAction,CommonChangeAttr,state/st32831.py#17
+觉醒,青燕,2221,被甲逐锋,PassiveAddTargetState 行43 → 32832,属性定值,动态（Func402）,角色 / ArmorMax,StateActAction,CommonChangeAttr,state/st32832.py#17
+觉醒,青燕,2222,势不可挡,本体,攻击方乘算,max(…),技能,DoCallBackAction1,EventChangeDamFactor,talent/p2222.py#29
+觉醒,青燕,2223,执锐披坚,PassiveCBAddState 行36 → 32834,攻击方加算,+25%×状态记录等级+50%,武器,CallBack0,EventChangeDamFactor,state/st32834.py#22
+觉醒,青燕,2223,执锐披坚,PassiveCBAddState 行36 → 32834,攻击方加算,+25%×状态记录等级+50%,技能,CallBack1,EventChangeDamFactor,state/st32834.py#26
+觉醒,青燕,2223,执锐披坚,PassiveCBAddState 行42 → 32835,攻击方加算,+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32835.py#22
+觉醒,青燕,2223,执锐披坚,PassiveCBAddState 行42 → 32835,攻击方加算,+50%×状态记录等级,技能,CallBack1,EventChangeDamFactor,state/st32835.py#26
+觉醒,青燕,2224,背水一战,PassiveAddTargetState 行77 → 32230,抗性,动态（Func331）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32230.py#18
+觉醒,青燕,2224,背水一战,PassiveAddTargetState 行77 → 32230,属性比例,动态（Func331）,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32230.py#19
+觉醒,青燕,2224,背水一战,PassiveAddTargetState 行77 → 32230,攻击方加算,动态（Func331）,未限类型,CallBack0,EventChangeDamFactor,state/st32230.py#24
+觉醒,青燕,2224,背水一战,PassiveAddTargetState 行83 → 32218,抗性,+20%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32218.py#17
+觉醒,青燕,2224,背水一战,PassiveAddTargetState 行83 → 32218,属性比例,+50%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32218.py#18
+觉醒,青燕,2224,背水一战,PassiveAddTargetState 行83 → 32218,攻击方加算,+100%,未限类型,CallBack0,EventChangeDamFactor,state/st32218.py#23
+觉醒,青燕,2225,乘势追击,PassiveCBAddState 行104 → 32848,攻击方加算,+60%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32848.py#26
+觉醒,青燕,2225,乘势追击,PassiveCBAddState 行93 → 32847,攻击方加算,+40%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32847.py#26
+觉醒,青燕,2225,乘势追击,PassiveCBAddState 行81 → 32846,攻击方加算,+20%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32846.py#26
+觉醒,青燕,2226,燕过留痕,PassiveAddTargetState 行52 → 32229,受击方加算,+20%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32229.py#22
+觉醒,青燕,2226,燕过留痕,PassiveAddTargetState 行67 → 32837,基础攻击定值,动态（Func402）,技能1411 / Att,StateActAction,CommonChangePerformAttr,state/st32837.py#17
+觉醒,青燕,2228,破盾新星,PassiveCBAddState 行27 → 32844,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st32844.py#17
+觉醒,雷落,2301,御雷要术,本体,技能记录加算,+200%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2301.py#33
+觉醒,雷落,2301,御雷要术,本体,技能记录加算,+300%,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2301.py#40
+觉醒,雷落,2301,御雷要术,本体,技能记录加算,+400%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2301.py#47
+觉醒,雷落,2301,御雷要术,本体,技能记录加算,+400%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2301.py#50
+觉醒,雷落,2301,御雷要术,本体,技能记录乘算,+50%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2301.py#50
+觉醒,雷落,2303,护法雷衣,PassiveAddState 行17 → 32252,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32252.py#21
+觉醒,雷落,2303,护法雷衣,PassiveAddState 行17 → 32252,抗性,+10%×状态层数,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32252.py#22
+觉醒,雷落,2303,护法雷衣,PassiveAddState 行22 → 32253,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32253.py#21
+觉醒,雷落,2303,护法雷衣,PassiveAddState 行22 → 32253,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32253.py#22
+觉醒,雷落,2303,护法雷衣,PassiveAddState 行27 → 32254,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32254.py#21
+觉醒,雷落,2303,护法雷衣,PassiveAddState 行27 → 32254,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32254.py#22
+觉醒,雷落,2306,惊雷电绕,PassiveCBAddState 行33 → 32257,属性定值,-2,技能1413 / DamInterval,StateActAction,CommonChangePerformAttr,state/st32257.py#17
+觉醒,雷落,2306,惊雷电绕,PassiveCBAddState 行38 → 32258,属性定值,-1,技能1413 / DamInterval,StateActAction,CommonChangePerformAttr,state/st32258.py#17
+觉醒,雷落,2307,雷耀法纹,PassiveAddState 行37 → 32275,攻击方加算,动态（Func402、Func410）,未限类型,CallBack0,EventChangeDamFactor,state/st32275.py#22
+觉醒,雷落,2307,雷耀法纹,PassiveAddState 行49 → 32276,攻击方加算,动态（Func402、Func410）,未限类型,CallBack0,EventChangeDamFactor,state/st32276.py#23
+觉醒,雷落,2307,雷耀法纹,PassiveAddState 行49 → 32276,攻击方加算,动态（Func402、Func410）,未限类型,CallBack0,EventChangeDamFactor,state/st32276.py#26
+觉醒,雷落,2307,雷耀法纹,PassiveAddState 行49 → 32276,攻击方乘算,动态（Func410）,未限类型,CallBack0,EventChangeDamFactor,state/st32276.py#26
+觉醒,雷落,2307,雷耀法纹,PassiveAddState 行49 → 32276,攻击方加算,动态（Func402、Func410）,未限类型,CallBack1,EventChangeDamFactor,state/st32276.py#32
+觉醒,雷落,2307,雷耀法纹,PassiveAddState 行49 → 32276,攻击方乘算,动态（Func410）,未限类型,CallBack1,EventChangeDamFactor,state/st32276.py#32
+觉醒,雷落,2308,雷霆万钧,PassiveCBAddState 行31 → 32271,攻击方加算,动态（Func331）,武器,CallBack0,EventChangeDamFactor,state/st32271.py#25
+觉醒,雷落,2308,雷霆万钧,PassiveCBAddState 行31 → 32271,技能记录加算,动态（Func331）,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32271.py#29
+觉醒,雷落,2308,雷霆万钧,PassiveCBAddState 行31 → 32271,攻击方加算,动态（Func331）,武器,CallBack0,EventChangeDamFactor,state/st32271.py#34
+觉醒,雷落,2309,虚空电至,PassiveCBAddState 行39 → 32260,属性定值,30,技能1413 / BulletSpeed,StateActAction,CommonChangePerformAttr,state/st32260.py#16
+觉醒,雷落,2311,摧神毁志,PassiveAddTargetState 行32 → 32261,受击方乘算,+20%,未限类型,CallBack0,EventChangeDamFactor,state/st32261.py#24
+觉醒,雷落,2311,摧神毁志,PassiveAddTargetState 行32 → 32261,受击方乘算,+10%,未限类型,CallBack0,EventChangeDamFactor,state/st32261.py#27
+觉醒,雷落,2311,摧神毁志,PassiveAddTargetState 行38 → 32262,受击方乘算,+30%,未限类型,CallBack0,EventChangeDamFactor,state/st32262.py#24
+觉醒,雷落,2311,摧神毁志,PassiveAddTargetState 行38 → 32262,受击方乘算,+15%,未限类型,CallBack0,EventChangeDamFactor,state/st32262.py#27
+觉醒,雷落,2311,摧神毁志,PassiveAddTargetState 行44 → 32263,受击方乘算,+40%,未限类型,CallBack0,EventChangeDamFactor,state/st32263.py#23
+觉醒,雷落,2312,电激雷引,本体,属性定值,300,技能1305 / AddStateTime,Action1,CommonChangePerformAttr,talent/p2312.py#18
+觉醒,雷落,2312,电激雷引,本体,技能记录加算,+50%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2312.py#26
+觉醒,雷落,2313,强效电流,本体,基础攻击比例,+100%,技能1412 / Att,Action1,CommonChangePerformAttr,talent/p2313.py#19
+觉醒,雷落,2313,强效电流,本体,基础攻击比例,+100%,技能1413 / Att,Action1,CommonChangePerformAttr,talent/p2313.py#20
+觉醒,雷落,2313,强效电流,本体,基础攻击比例,+200%,技能1412 / Att,Action2,CommonChangePerformAttr,talent/p2313.py#24
+觉醒,雷落,2313,强效电流,本体,基础攻击比例,+200%,技能1413 / Att,Action2,CommonChangePerformAttr,talent/p2313.py#25
+觉醒,雷落,2313,强效电流,本体,基础攻击比例,+300%,技能1412 / Att,Action3,CommonChangePerformAttr,talent/p2313.py#29
+觉醒,雷落,2313,强效电流,本体,基础攻击比例,+300%,技能1413 / Att,Action3,CommonChangePerformAttr,talent/p2313.py#30
+觉醒,雷落,2313,强效电流,PassiveAddTargetState 行37 → 32277,另段或分摊,需另算,EventTargetDamage,CallBack0,EventTargetDamage,state/st32277.py#25
+觉醒,雷落,2315,电流虹击,PassiveAddState 行21 → 32294,技能记录加算,动态（Func404、Func402）,武器,CallBack1,StateCBChangeSkillDamFactor,state/st32294.py#29
+觉醒,雷落,2315,电流虹击,PassiveAddState 行21 → 32294,技能记录加算,动态（Func404、Func402）,技能,CallBack2,StateCBChangeSkillDamFactor,state/st32294.py#34
+觉醒,雷落,2315,电流虹击,PassiveAddState 行21 → 32294,技能记录加算,动态（Func404、Func402）,技能,CallBack3,StateCBChangeSkillDamFactor,state/st32294.py#40
+觉醒,雷落,2315,电流虹击,PassiveAddState 行25 → 32295,技能记录加算,+40%×状态层数,武器,CallBack1,StateCBChangeSkillDamFactor,state/st32295.py#29
+觉醒,雷落,2315,电流虹击,PassiveAddState 行25 → 32295,技能记录加算,+40%×状态层数,技能,CallBack2,StateCBChangeSkillDamFactor,state/st32295.py#34
+觉醒,雷落,2315,电流虹击,PassiveAddState 行25 → 32295,技能记录加算,+40%×状态层数,技能,CallBack3,StateCBChangeSkillDamFactor,state/st32295.py#40
+觉醒,雷落,2316,役电妙法,本体,属性定值,2,技能1412 / DamInterval,Action1,CommonChangePerformAttr,talent/p2316.py#18
+觉醒,雷落,2316,役电妙法,本体,属性定值,2,技能1413 / DamInterval,Action1,CommonChangePerformAttr,talent/p2316.py#19
+觉醒,雷落,2316,役电妙法,本体,属性定值,3,技能1412 / DamInterval,Action2,CommonChangePerformAttr,talent/p2316.py#24
+觉醒,雷落,2316,役电妙法,本体,属性定值,3,技能1413 / DamInterval,Action2,CommonChangePerformAttr,talent/p2316.py#25
+觉醒,雷落,2316,役电妙法,本体,属性定值,4,技能1412 / DamInterval,Action3,CommonChangePerformAttr,talent/p2316.py#30
+觉醒,雷落,2316,役电妙法,本体,属性定值,4,技能1413 / DamInterval,Action3,CommonChangePerformAttr,talent/p2316.py#31
+觉醒,雷落,2317,充能电击,PassiveAddTargetState 行47 → 32268,属性定值,动态（Func402）,角色 / ShieldMax,StateActAction,CommonChangeAttr,state/st32268.py#17
+觉醒,桃,2701,分光化影,本体,属性定值,1,技能1312 / BulletSpeed,Action1,CommonChangePerformAttr,talent/p2701.py#17
+觉醒,桃,2701,分光化影,本体,属性定值,2,技能1312 / BulletSpeed,Action2,CommonChangePerformAttr,talent/p2701.py#21
+觉醒,桃,2701,分光化影,本体,属性定值,3,技能1312 / BulletSpeed,Action3,CommonChangePerformAttr,talent/p2701.py#25
+觉醒,桃,2702,冲宵剑典,本体,基础攻击比例,+100%,技能1313 / Att,Action1,CommonChangePerformAttr,talent/p2702.py#17
+觉醒,桃,2702,冲宵剑典,本体,基础攻击比例,+100%,技能8503 / Att,Action1,CommonChangePerformAttr,talent/p2702.py#18
+觉醒,桃,2702,冲宵剑典,本体,基础攻击比例,+200%,技能1313 / Att,Action2,CommonChangePerformAttr,talent/p2702.py#22
+觉醒,桃,2702,冲宵剑典,本体,基础攻击比例,+200%,技能8503 / Att,Action2,CommonChangePerformAttr,talent/p2702.py#23
+觉醒,桃,2702,冲宵剑典,本体,基础攻击比例,+300%,技能1313 / Att,Action3,CommonChangePerformAttr,talent/p2702.py#27
+觉醒,桃,2702,冲宵剑典,本体,基础攻击比例,+300%,技能8503 / Att,Action3,CommonChangePerformAttr,talent/p2702.py#28
+觉醒,桃,2703,裂元剑罡,本体,技能记录加算,动态（Func308）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2703.py#35
+觉醒,桃,2703,裂元剑罡,本体,技能记录加算,动态（Func308）,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2703.py#48
+觉醒,桃,2703,裂元剑罡,本体,攻击方加算,动态（Func308）,技能,DoCallBackAction3,EventChangeDamFactor,talent/p2703.py#58
+觉醒,桃,2704,浑元剑体,PassiveAddTargetState 行36 → 32519,抗性,+5%×状态记录等级+10%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32519.py#17
+觉醒,桃,2705,凝光剑气,本体,技能记录乘算,+100%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2705.py#40
+觉醒,桃,2705,凝光剑气,本体,技能记录乘算,+200%,技能,DoCallBackAction3,PassiveCBChangeSkillDamFactor,talent/p2705.py#45
+觉醒,桃,2706,通明剑心,EventCBSetTargetStateCount 行47 → 32505,属性定值,动态（Func404）,技能1312 / Radius,StateCountAction,CommonChangePerformAttr,state/st32505.py#19
+觉醒,桃,2707,灼灼飞华,本体,基础攻击比例,+100%,技能1419 / Att,Action1,CommonChangePerformAttr,talent/p2707.py#17
+觉醒,桃,2707,灼灼飞华,本体,基础攻击比例,+100%,技能8004 / Att,Action1,CommonChangePerformAttr,talent/p2707.py#18
+觉醒,桃,2707,灼灼飞华,本体,基础攻击比例,+200%,技能1419 / Att,Action2,CommonChangePerformAttr,talent/p2707.py#22
+觉醒,桃,2707,灼灼飞华,本体,基础攻击比例,+200%,技能8004 / Att,Action2,CommonChangePerformAttr,talent/p2707.py#23
+觉醒,桃,2707,灼灼飞华,本体,基础攻击比例,+300%,技能1419 / Att,Action3,CommonChangePerformAttr,talent/p2707.py#27
+觉醒,桃,2707,灼灼飞华,本体,基础攻击比例,+300%,技能8004 / Att,Action3,CommonChangePerformAttr,talent/p2707.py#28
+觉醒,桃,2707,灼灼飞华,本体,属性定值,-2,技能8004 / DamInterval,Action3,CommonChangePerformAttr,talent/p2707.py#29
+觉醒,桃,2709,花开烂漫,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction3,EventTargetDamage,talent/p2709.py#58
+觉醒,桃,2709,花开烂漫,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction4,EventTargetDamage,talent/p2709.py#70
+觉醒,桃,2709,花开烂漫,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction4,EventTargetDamage,talent/p2709.py#71
+觉醒,桃,2709,花开烂漫,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction4,EventTargetDamage,talent/p2709.py#73
+觉醒,桃,2709,花开烂漫,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction6,EventTargetDamage,talent/p2709.py#84
+觉醒,桃,2709,花开烂漫,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction6,EventTargetDamage,talent/p2709.py#85
+觉醒,桃,2709,花开烂漫,PassiveAddTargetState 行81 → 32500,攻击方加算,动态（Func520）,未限类型,CallBack0,EventChangeDamFactor,state/st32500.py#30
+觉醒,桃,2710,剑元朝华,PassiveAddState 行18 → 32527,属性定值,1,技能1313 / BulletSpeed,StateActAction,CommonChangePerformAttr,state/st32527.py#16
+觉醒,桃,2710,剑元朝华,PassiveAddTargetState 行25 → 32528,受击方加算,+20%,未限类型,CallBack0,EventChangeDamFactor,state/st32528.py#21
+觉醒,桃,2711,散花聚影,PassiveAddTargetState 行36 → 32529,攻击方加算,动态（Func404、Func402）,武器,CallBack0,EventChangeDamFactor,state/st32529.py#27
+觉醒,桃,2711,散花聚影,PassiveAddTargetState 行36 → 32529,技能记录加算,动态（Func404、Func402）,技能,CallBack1,StateCBChangeSkillDamFactor,state/st32529.py#31
+觉醒,桃,2711,散花聚影,PassiveAddTargetState 行47 → 32530,攻击方加算,动态（Func404、Func402）,武器,CallBack0,EventChangeDamFactor,state/st32530.py#27
+觉醒,桃,2711,散花聚影,PassiveAddTargetState 行47 → 32530,技能记录加算,动态（Func404、Func402）,技能,CallBack1,StateCBChangeSkillDamFactor,state/st32530.py#31
+觉醒,桃,2714,剑元通脉,PassiveAddTargetState 行67 → 32532,攻击方加算,动态（Func404、Func402）,武器,CallBack0,EventChangeDamFactor,state/st32532.py#32
+觉醒,桃,2714,剑元通脉,PassiveAddTargetState 行67 → 32532,攻击方加算,+4%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32532.py#34
+觉醒,桃,2714,剑元通脉,PassiveAddTargetState 行67 → 32532,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32532.py#35
+觉醒,桃,2714,剑元通脉,PassiveAddTargetState 行67 → 32532,攻击方加算,动态（Func404、Func402）,技能,CallBack1,EventChangeDamFactor,state/st32532.py#40
+觉醒,桃,2714,剑元通脉,PassiveAddTargetState 行67 → 32532,攻击方加算,+4%×状态层数,技能,CallBack1,EventChangeDamFactor,state/st32532.py#42
+觉醒,桃,2716,蕴剑藏神,本体,攻击方加算,动态（Func410）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2716.py#23
+觉醒,桃,2717,剑元固体,PassiveAddTargetState 行48 → 32512,属性定值,动态（Func402、Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32512.py#24
+觉醒,桃,2717,剑元固体,PassiveAddTargetState 行48 → 32512,属性比例,+50%,角色 / RShield,CallBack0,CommonChangeAttr,state/st32512.py#32
+觉醒,桃,2718,移花接木,PassiveCBAddState 行37 → 32684,攻击方加算,动态（Func331）,武器,CallBack2,EventChangeDamFactor,state/st32684.py#32
+觉醒,桃,2718,移花接木,PassiveCBAddState 行48 → 32685,攻击方加算,+100%,武器,CallBack2,EventChangeDamFactor,state/st32685.py#32
+觉醒,千岁,2901,江河之力,本体,属性定值,200,主技能 / AddStateTime,Action1,CommonChangeCareerPerformAttr,talent/p2901.py#19
+觉醒,千岁,2901,江河之力,本体,属性定值,400,主技能 / AddStateTime,Action2,CommonChangeCareerPerformAttr,talent/p2901.py#25
+觉醒,千岁,2901,江河之力,本体,属性定值,600,主技能 / AddStateTime,Action3,CommonChangeCareerPerformAttr,talent/p2901.py#31
+觉醒,千岁,2901,江河之力,本体,攻击方加算,动态（Func331、Func360）,技能,DoCallBackAction3,EventChangeDamFactor,talent/p2901.py#57
+觉醒,千岁,2902,反击之潮,本体,攻击方加算,动态（Func304）,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2902.py#51
+觉醒,千岁,2903,大海无量,本体,基础攻击比例,+150%,技能1310 / Att,Action1,CommonChangePerformAttr,talent/p2903.py#17
+觉醒,千岁,2903,大海无量,本体,基础攻击比例,+300%,技能1310 / Att,Action2,CommonChangePerformAttr,talent/p2903.py#21
+觉醒,千岁,2903,大海无量,本体,基础攻击比例,+450%,技能1310 / Att,Action3,CommonChangePerformAttr,talent/p2903.py#25
+觉醒,千岁,2904,盛气凌人,PassiveAddTargetState 行33 → 32783,攻击方加算,-20%×状态记录等级,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32783.py#18
+觉醒,千岁,2904,盛气凌人,PassiveAddTargetState 行33 → 32783,受击方加算,动态（Func402）,未限类型,CallBack0,EventChangeDamFactor,state/st32783.py#23
+觉醒,千岁,2904,盛气凌人,PassiveAddTargetState 行33 → 32783,受击方加算,动态（Func402）,未限类型,CallBack0,EventChangeDamFactor,state/st32783.py#25
+觉醒,千岁,2906,固若金汤,PassiveAddState 行25 → 32795,抗性,+1%×状态层数,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32795.py#22
+觉醒,千岁,2907,拳拳到肉,本体,基础攻击比例,+100%,技能1427 / Att,Action1,CommonChangePerformAttr,talent/p2907.py#18
+觉醒,千岁,2907,拳拳到肉,本体,基础攻击比例,+100%,技能1428 / Att,Action1,CommonChangePerformAttr,talent/p2907.py#19
+觉醒,千岁,2907,拳拳到肉,本体,基础攻击比例,+200%,技能1427 / Att,Action2,CommonChangePerformAttr,talent/p2907.py#23
+觉醒,千岁,2907,拳拳到肉,本体,基础攻击比例,+200%,技能1428 / Att,Action2,CommonChangePerformAttr,talent/p2907.py#24
+觉醒,千岁,2907,拳拳到肉,本体,基础攻击比例,+300%,技能1427 / Att,Action3,CommonChangePerformAttr,talent/p2907.py#28
+觉醒,千岁,2907,拳拳到肉,本体,基础攻击比例,+300%,技能1428 / Att,Action3,CommonChangePerformAttr,talent/p2907.py#30
+觉醒,千岁,2907,拳拳到肉,本体,攻击方乘算,+50%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p2907.py#36
+觉醒,千岁,2908,破浪一击,本体,技能记录乘算,动态（Func410）,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2908.py#25
+觉醒,千岁,2911,逐积跬步,本体,属性定值,1,技能1310 / Radius,Action1,CommonChangePerformAttr,talent/p2911.py#20
+觉醒,千岁,2911,逐积跬步,本体,属性定值,1,技能1310 / AttDistance,Action1,CommonChangePerformAttr,talent/p2911.py#21
+觉醒,千岁,2911,逐积跬步,本体,属性定值,2,技能1310 / Radius,Action2,CommonChangePerformAttr,talent/p2911.py#26
+觉醒,千岁,2911,逐积跬步,本体,属性定值,2,技能1310 / AttDistance,Action2,CommonChangePerformAttr,talent/p2911.py#27
+觉醒,千岁,2911,逐积跬步,本体,属性定值,3,技能1310 / Radius,Action3,CommonChangePerformAttr,talent/p2911.py#32
+觉醒,千岁,2911,逐积跬步,本体,属性定值,3,技能1310 / AttDistance,Action3,CommonChangePerformAttr,talent/p2911.py#33
+觉醒,千岁,2911,逐积跬步,EventCBAddTargetStateCountAndEffectiveTime 行40 → 32775,技能记录加算,动态（Func404、Func361）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32775.py#31
+觉醒,千岁,2913,踏浪前行,PassiveAddState 行35 → 1737,属性比例,动态（Func331、Func404）,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1737.py#18
+觉醒,千岁,2913,踏浪前行,PassiveAddState 行35 → 1737,属性比例,动态（Func331、Func404）,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st1737.py#22
+觉醒,千岁,2913,踏浪前行,PassiveAddState 行35 → 1737,攻击方加算,动态（Func331、Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st1737.py#26
+觉醒,千岁,2914,海纳百川,本体,暴击倍率,比例 +0% 后加 动态（Func410）,需暴击字段，定值按万分制,DoCallBackAction3,EventChangeDamCrazyEff,talent/p2914.py#48
+觉醒,千岁,2915,绵延不绝,PassiveAddState 行29 → 32908,攻击方加算,动态（Func404、Func402）,武器,CallBack0,EventChangeDamFactor,state/st32908.py#24
+觉醒,千岁,2916,冲击之潮,PassiveAddState 行28 → 32838,攻击方加算,动态（Func404、Func331）,未限类型,CallBack0,EventChangeDamFactor,state/st32838.py#23
+觉醒,千岁,2917,涨落有时,PassiveAddState 行29 → 32852,属性比例,动态（Func404、Func331）,角色 / MoveSpeed,CallBack0,CommonChangeAttr,state/st32852.py#28
+觉醒,千岁,2917,涨落有时,PassiveAddState 行29 → 32852,攻击方加算,动态（Func404、Func331）,武器,CallBack1,EventChangeDamFactor,state/st32852.py#32
+觉醒,千岁,2918,潮起潮落,PassiveAddState 行18 → 32798,属性比例,+2%×状态层数,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32798.py#17
+觉醒,行者,3001,狂澜棒法,本体,属性定值,2,技能1315 / DamInterval,Action1,CommonChangePerformAttr,talent/p3001.py#19
+觉醒,行者,3001,狂澜棒法,本体,属性定值,4,技能1315 / DamInterval,Action2,CommonChangePerformAttr,talent/p3001.py#23
+觉醒,行者,3001,狂澜棒法,本体,属性定值,6,技能1315 / DamInterval,Action3,CommonChangePerformAttr,talent/p3001.py#27
+觉醒,行者,3002,化虚为实,PassiveAddState 行27 → 1514,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st1514.py#22
+觉醒,行者,3003,幻光叠影,本体,属性定值,1,技能1315 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3003.py#17
+觉醒,行者,3003,幻光叠影,本体,属性定值,1,技能1319 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3003.py#18
+觉醒,行者,3003,幻光叠影,本体,属性定值,2,技能1315 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3003.py#22
+觉醒,行者,3003,幻光叠影,本体,属性定值,2,技能1319 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3003.py#23
+觉醒,行者,3003,幻光叠影,本体,属性定值,3,技能1315 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3003.py#27
+觉醒,行者,3003,幻光叠影,本体,属性定值,3,技能1319 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3003.py#28
+觉醒,行者,3005,经脉逆行,本体,属性定值,-200,技能1315 / ColdTime,Action1,CommonChangePerformAttr,talent/p3005.py#17
+觉醒,行者,3005,经脉逆行,本体,属性定值,-400,技能1315 / ColdTime,Action2,CommonChangePerformAttr,talent/p3005.py#21
+觉醒,行者,3005,经脉逆行,本体,属性定值,-600,技能1315 / ColdTime,Action3,CommonChangePerformAttr,talent/p3005.py#25
+觉醒,行者,3005,经脉逆行,本体,属性定值,1,技能1315 / MaxCover,Action3,CommonChangePerformAttr,talent/p3005.py#26
+觉醒,行者,3006,灰飞烟灭,本体,攻击方乘算,+100%,武器,DoCallBackAction0,EventChangeDamFactor,talent/p3006.py#27
+觉醒,行者,3007,魂飞魄散,本体,基础攻击比例,+150%,技能1422 / Att,Action1,CommonChangePerformAttr,talent/p3007.py#18
+觉醒,行者,3007,魂飞魄散,本体,基础攻击比例,+300%,技能1422 / Att,Action2,CommonChangePerformAttr,talent/p3007.py#22
+觉醒,行者,3007,魂飞魄散,本体,基础攻击比例,+450%,技能1422 / Att,Action3,CommonChangePerformAttr,talent/p3007.py#26
+觉醒,行者,3007,魂飞魄散,本体,攻击方乘算,+100%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3007.py#34
+觉醒,行者,3009,此消彼长,PassiveAddTargetState 行58 → 32715,攻击方加算,-15%×状态记录等级-15%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32715.py#17
+觉醒,行者,3009,此消彼长,PassiveAddState 行71 → 32716,属性定值,动态（Func402、Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32716.py#22
+觉醒,行者,3009,此消彼长,PassiveAddState 行71 → 32716,技能记录加算,动态（Func404、Func402）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32716.py#26
+觉醒,行者,3011,篆纹宝具,本体,属性定值,1,技能1422 / DamInterval,Action1,CommonChangePerformAttr,talent/p3011.py#19
+觉醒,行者,3011,篆纹宝具,本体,属性定值,2,技能1422 / DamInterval,Action2,CommonChangePerformAttr,talent/p3011.py#24
+觉醒,行者,3011,篆纹宝具,本体,属性定值,3,技能1422 / DamInterval,Action3,CommonChangePerformAttr,talent/p3011.py#29
+觉醒,行者,3011,篆纹宝具,本体,攻击方加算,动态（Func336）,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3011.py#35
+觉醒,行者,3011,篆纹宝具,本体,攻击方加算,动态（Func336）,技能,DoCallBackAction1,EventChangeDamFactor,talent/p3011.py#40
+觉醒,行者,3011,篆纹宝具,本体,攻击方加算,动态（Func336）,技能,DoCallBackAction2,EventChangeDamFactor,talent/p3011.py#45
+觉醒,行者,3012,触类旁通,本体,属性定值,1,技能1319 / DamInterval,Action2,CommonChangePerformAttr,talent/p3012.py#22
+觉醒,行者,3012,触类旁通,本体,属性定值,2,技能1319 / DamInterval,Action3,CommonChangePerformAttr,talent/p3012.py#27
+觉醒,行者,3017,真气护体,PassiveAddState 行25 → 32617,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32617.py#22
+觉醒,行者,3017,真气护体,PassiveAddState 行25 → 32617,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32617.py#23
+觉醒,行者,3018,荡尽八方,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3018.py#31
+觉醒,行者,3018,荡尽八方,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3018.py#35
+觉醒,行者,3018,荡尽八方,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p3018.py#39
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,+100%,技能1423 / Att,Action1,CommonChangePerformAttr,talent/p3101.py#18
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,+100%,技能8007 / Att,Action1,CommonChangePerformAttr,talent/p3101.py#19
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,+200%,技能1423 / Att,Action2,CommonChangePerformAttr,talent/p3101.py#23
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,+200%,技能8007 / Att,Action2,CommonChangePerformAttr,talent/p3101.py#24
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,动态（Func304）,技能1423 / Att,Action3,CommonChangePerformAttr,talent/p3101.py#28
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,动态（Func304）,技能8007 / Att,Action3,CommonChangePerformAttr,talent/p3101.py#29
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,动态（Func304）,技能1423 / Att,DoCallBackAction0,CommonChangePerformAttr,talent/p3101.py#35
+觉醒,璃,3101,灵能火陨,本体,基础攻击比例,动态（Func304）,技能8007 / Att,DoCallBackAction0,CommonChangePerformAttr,talent/p3101.py#36
+觉醒,璃,3102,火焰共鸣,PassiveAddTargetState 行39 → 32628,攻击方加算,动态（Func402、Func404）,元素类别,CallBack0,EventChangeDamFactor,state/st32628.py#22
+觉醒,璃,3102,火焰共鸣,PassiveAddTargetState 行39 → 32628,受击方加算,动态（Func402、Func404）,火,CallBack1,EventChangeDamFactor,state/st32628.py#26
+觉醒,璃,3104,灵火识主,PassiveAddState 行52 → 32706,攻击方加算,(100*EventGetStateEffectiveCnt(…)),元素类别,CallBack0,EventChangeDamFactor,state/st32706.py#29
+觉醒,璃,3105,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3105.py#31
+觉醒,璃,3105,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p3105.py#41
+觉醒,璃,3105,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p3105.py#43
+觉醒,璃,3105,降世之焱,本体,攻击方乘算,+300%,技能,DoCallBackAction3,EventChangeDamFactor,talent/p3105.py#54
+觉醒,璃,3105,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction3,EventChangeDamFactor,talent/p3105.py#56
+觉醒,璃,3107,燃烧子弹,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3107.py#35
+觉醒,璃,3107,燃烧子弹,PassiveAddState 行29 → 1522,幸运率,动态（Func331） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1522.py#31
+觉醒,璃,3108,幸运火焰,本体,攻击方加算,动态（Func308）,火,DoCallBackAction0,EventChangeDamFactor,talent/p3108.py#31
+觉醒,璃,3108,幸运火焰,本体,攻击方加算,+120%,火,DoCallBackAction1,EventChangeDamFactor,talent/p3108.py#36
+觉醒,璃,3108,幸运火焰,本体,攻击方乘算,+33%,火,DoCallBackAction1,EventChangeDamFactor,talent/p3108.py#36
+觉醒,璃,3108,幸运火焰,本体,攻击方加算,+120%,火,DoCallBackAction1,EventChangeDamFactor,talent/p3108.py#38
+觉醒,璃,3109,火焰呼唤,PassiveAddState 行28 → 32632,攻击方加算,动态（Func402、Func404）,武器,CallBack10,EventChangeDamFactor,state/st32632.py#75
+觉醒,璃,3109,火焰呼唤,PassiveAddState 行28 → 32632,攻击方加算,动态（Func402、Func404）,武器,CallBack13,EventChangeDamFactor,state/st32632.py#83
+觉醒,璃,3109,火焰呼唤,PassiveAddState 行28 → 32632,攻击方加算,动态（Func402、Func404）,武器,CallBack14,EventChangeDamFactor,state/st32632.py#105
+觉醒,璃,3109,火焰呼唤,PassiveAddState 行28 → 32632,攻击方加算,动态（Func402、Func404）,武器,CallBack15,EventChangeDamFactor,state/st32632.py#127
+觉醒,璃,3110,淬火兵刃,PassiveAddState 行17 → 33398,属性比例,动态（Func304、Func361）,武器 / DebuffProb,CallBack0,CommonChangeWeaponAttr,state/st33398.py#34
+觉醒,璃,3110,淬火兵刃,PassiveAddState 行17 → 33398,属性比例,动态（Func304、Func361）,武器 / DebuffProb,CallBack1,EventCBChangeWeaponAttr,state/st33398.py#41
+觉醒,璃,3110,淬火兵刃,PassiveAddState 行17 → 33398,攻击方加算,StateCBGetSelfStateStatistics(…),未限类型,CallBack3,EventChangeDamFactor,state/st33398.py#61
+觉醒,璃,3110,淬火兵刃,PassiveAddState 行17 → 33398,幸运率,StateCBGetSelfStateStatistics(…) 个百分点,需幸运字段,CallBack3,EventCBChangeLuckyHit,state/st33398.py#62
+觉醒,璃,3110,淬火兵刃,PassiveAddState 行17 → 33398,属性比例,动态（Func304）,武器 / DebuffProb,CallBack4,CommonChangeWeaponAttr,state/st33398.py#68
+觉醒,璃,3111,兵火交融,PassiveCBAddState 行57 → 32634,攻击方加算,动态（Func404、Func331）,元素,CallBack0,EventChangeDamFactor,state/st32634.py#22
+觉醒,璃,3112,浴火护符,PassiveCBAddState 行53 → 32695,受击方乘算,-100%,未限类型,CallBack0,EventChangeDamFactor,state/st32695.py#20
+觉醒,璃,3113,燎原烈火,本体,基础攻击比例,+120%,技能1316 / Att,Action1,CommonChangePerformAttr,talent/p3113.py#19
+觉醒,璃,3113,燎原烈火,本体,基础攻击比例,+120%,技能1318 / Att,Action1,CommonChangePerformAttr,talent/p3113.py#20
+觉醒,璃,3113,燎原烈火,本体,基础攻击比例,+240%,技能1316 / Att,Action2,CommonChangePerformAttr,talent/p3113.py#25
+觉醒,璃,3113,燎原烈火,本体,基础攻击比例,+240%,技能1318 / Att,Action2,CommonChangePerformAttr,talent/p3113.py#26
+觉醒,璃,3113,燎原烈火,本体,基础攻击比例,+360%,技能1316 / Att,Action3,CommonChangePerformAttr,talent/p3113.py#31
+觉醒,璃,3113,燎原烈火,本体,基础攻击比例,+360%,技能1318 / Att,Action3,CommonChangePerformAttr,talent/p3113.py#32
+觉醒,璃,3113,燎原烈火,本体,技能记录加算,动态（Func540、Func308）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p3113.py#38
+觉醒,璃,3114,火焰解放,本体,属性定值,6000,角色 / EnergyMax,Action1,CommonChangeAttr,talent/p3114.py#19
+觉醒,璃,3114,火焰解放,本体,属性定值,100,角色 / REnergy,Action1,CommonChangeAttr,talent/p3114.py#20
+觉醒,璃,3114,火焰解放,本体,属性定值,12000,角色 / EnergyMax,Action2,CommonChangeAttr,talent/p3114.py#24
+觉醒,璃,3114,火焰解放,本体,属性定值,200,角色 / REnergy,Action2,CommonChangeAttr,talent/p3114.py#25
+觉醒,璃,3114,火焰解放,本体,属性定值,12000,角色 / EnergyMax,Action3,CommonChangeAttr,talent/p3114.py#29
+觉醒,璃,3114,火焰解放,本体,属性定值,400,角色 / REnergy,Action3,CommonChangeAttr,talent/p3114.py#30
+觉醒,璃,3114,火焰解放,本体,技能记录加算,动态（Func540）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p3114.py#36
+觉醒,璃,3117,燎原之心,本体,属性定值,10000,技能1316 / DebuffProb,Action1,CommonChangePerformAttr,talent/p3117.py#19
+觉醒,璃,3117,燎原之心,本体,属性定值,10000,技能1318 / DebuffProb,Action1,CommonChangePerformAttr,talent/p3117.py#20
+觉醒,璃,3117,燎原之心,本体,技能记录加算,动态（Func410、Func361）,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p3117.py#27
+觉醒,璃,3118,热能回收,PassiveAddState 行36 → 32658,属性定值,动态（Func437）,角色 / ShieldMax,StateRefreshAction,CommonChangeAttr,state/st32658.py#17
+觉醒,紫鸮,3202,福星高照,PassiveAddState 行20 → 32757,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32757.py#21
+觉醒,紫鸮,3202,福星高照,PassiveAddState 行21 → 32903,攻击方加算,动态（Func303）,未限类型,CallBack0,EventChangeDamFactor,state/st32903.py#22
+觉醒,紫鸮,3204,完美牌组,PassiveAddState 行30 → 32849,技能记录加算,动态（Func331、Func404）,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32849.py#22
+觉醒,紫鸮,3207,贯穿星辰,本体,基础攻击比例,+250%,主技能 / Att,Action1,CommonChangeCareerPerformAttr,talent/p3207.py#19
+觉醒,紫鸮,3207,贯穿星辰,本体,基础攻击比例,+400%,主技能 / Att,Action2,CommonChangeCareerPerformAttr,talent/p3207.py#23
+觉醒,紫鸮,3207,贯穿星辰,本体,基础攻击比例,+600%,主技能 / Att,Action3,CommonChangeCareerPerformAttr,talent/p3207.py#28
+觉醒,紫鸮,3207,贯穿星辰,本体,攻击方加算,+45%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3207.py#34
+觉醒,紫鸮,3207,贯穿星辰,本体,攻击方加算,+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3207.py#41
+觉醒,紫鸮,3207,贯穿星辰,本体,攻击方加算,+90%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3207.py#43
+觉醒,紫鸮,3209,无尽星空,本体,攻击方加算,动态（Func563）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3209.py#40
+觉醒,紫鸮,3209,无尽星空,本体,攻击方乘算,+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3209.py#40
+觉醒,紫鸮,3209,无尽星空,本体,攻击方加算,动态（Func563）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3209.py#42
+觉醒,紫鸮,3209,无尽星空,本体,攻击方加算,动态（Func563）,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3209.py#50
+觉醒,紫鸮,3209,无尽星空,本体,攻击方乘算,+60%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3209.py#50
+觉醒,紫鸮,3209,无尽星空,本体,攻击方加算,动态（Func563）,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3209.py#52
+觉醒,紫鸮,3209,无尽星空,本体,攻击方加算,动态（Func563）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3209.py#60
+觉醒,紫鸮,3209,无尽星空,本体,攻击方乘算,+100%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3209.py#60
+觉醒,紫鸮,3209,无尽星空,本体,攻击方加算,动态（Func563）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3209.py#62
+觉醒,紫鸮,3210,弃而不舍,PassiveAddState 行45 → 32753,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32753.py#22
+觉醒,紫鸮,3213,秘能枪法,PassiveAddState 行36 → 32759,攻击方加算,+0.5%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32759.py#21
+觉醒,紫鸮,3214,星月变幻,PassiveCBAddState 行60 → 33407,幸运率,动态（Func619） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33407.py#22
+觉醒,紫鸮,3215,全力一押,PassiveCBAddState 行79 → 32754,基础攻击比例,动态（Func619）,武器 / Att,CallBack0,EventCBChangeAllWeaponAttr,state/st32754.py#26
+觉醒,紫鸮,3215,全力一押,PassiveCBAddState 行120 → 32892,基础攻击比例,动态（Func619）,武器 / Att,CallBack0,EventCBChangeAllWeaponAttr,state/st32892.py#26
+觉醒,紫鸮,3215,全力一押,PassiveCBAddState 行126 → 32893,属性定值,动态（Func619）,武器 / LuckyHit,CallBack0,EventCBChangeAllWeaponAttr,state/st32893.py#26
+觉醒,紫鸮,3215,全力一押,PassiveCBAddState 行132 → 32894,属性定值,动态（Func619）,武器 / CrazyEff,CallBack0,EventCBChangeAllWeaponAttr,state/st32894.py#26
+觉醒,紫鸮,3217,星灵祝福,本体,属性定值,动态（Func563）,角色 / ShieldMax,Action1,CommonChangeAttr,talent/p3217.py#19
+觉醒,紫鸮,3217,星灵祝福,本体,属性定值,动态（Func563）,角色 / ShieldMax,Action2,CommonChangeAttr,talent/p3217.py#25
+觉醒,紫鸮,3217,星灵祝福,本体,属性定值,动态（Func563）,角色 / ShieldMax,Action3,CommonChangeAttr,talent/p3217.py#31
+觉醒,紫鸮,3217,星灵祝福,本体,属性定值,动态（Func563）,角色 / ShieldMax,DoCallBackAction0,CommonChangeAttr,talent/p3217.py#38
+觉醒,紫鸮,3217,星灵祝福,本体,属性定值,动态（Func563）,角色 / ShieldMax,DoCallBackAction2,CommonChangeAttr,talent/p3217.py#49
+觉醒,紫鸮,3217,星灵祝福,本体,属性定值,动态（Func563）,角色 / ShieldMax,DoCallBackAction4,CommonChangeAttr,talent/p3217.py#60
+觉醒,小玖,3303,能量过载,PassiveAddState 行32 → 32839,攻击方加算,动态（Func331）,技能,CallBack0,EventChangeDamFactor,state/st32839.py#22
+觉醒,小玖,3303,能量过载,PassiveAddState 行32 → 32839,攻击方加算,动态（Func331）,武器,CallBack1,EventChangeDamFactor,state/st32839.py#26
+觉醒,小玖,3303,能量过载,PassiveAddState 行38 → 32840,攻击方加算,+200%,技能,CallBack0,EventChangeDamFactor,state/st32840.py#21
+觉醒,小玖,3303,能量过载,PassiveAddState 行38 → 32840,攻击方加算,+100%,武器,CallBack1,EventChangeDamFactor,state/st32840.py#25
+觉醒,小玖,3304,动能强化,本体,属性定值,-150,技能1321 / ColdTime,Action1,CommonChangePerformAttr,talent/p3304.py#19
+觉醒,小玖,3304,动能强化,本体,属性定值,-300,技能1321 / ColdTime,Action2,CommonChangePerformAttr,talent/p3304.py#28
+觉醒,小玖,3304,动能强化,本体,属性定值,1,技能1321 / MaxCover,Action3,CommonChangePerformAttr,talent/p3304.py#37
+觉醒,小玖,3304,动能强化,本体,属性定值,-300,技能1321 / ColdTime,Action3,CommonChangePerformAttr,talent/p3304.py#38
+觉醒,小玖,3305,神木装甲,本体,属性定值,150,技能1321 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3305.py#19
+觉醒,小玖,3305,神木装甲,本体,属性定值,300,技能1321 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3305.py#28
+觉醒,小玖,3305,神木装甲,本体,属性定值,450,技能1321 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3305.py#37
+觉醒,小玖,3307,极致改装,PassiveCBAddState 行23 → 32810,属性比例,-86%,技能1426 / ColdTime,StateActAction,CommonChangePerformAttr,state/st32810.py#23
+觉醒,小玖,3307,极致改装,PassiveCBAddState 行23 → 32810,属性比例,-86%,技能1426 / ColdTime,CallBack2,CommonChangePerformAttr,state/st32810.py#46
+觉醒,小玖,3308,高热核心,本体,基础攻击比例,+200%,技能1426 / Att,Action1,CommonChangePerformAttr,talent/p3308.py#19
+觉醒,小玖,3308,高热核心,本体,基础攻击比例,+200%,技能8009 / Att,Action1,CommonChangePerformAttr,talent/p3308.py#20
+觉醒,小玖,3308,高热核心,本体,基础攻击比例,+400%,技能1426 / Att,Action2,CommonChangePerformAttr,talent/p3308.py#29
+觉醒,小玖,3308,高热核心,本体,基础攻击比例,+400%,技能8009 / Att,Action2,CommonChangePerformAttr,talent/p3308.py#30
+觉醒,小玖,3308,高热核心,本体,基础攻击比例,+600%,技能1426 / Att,Action3,CommonChangePerformAttr,talent/p3308.py#39
+觉醒,小玖,3308,高热核心,本体,属性定值,2,技能1426 / Radius,Action3,CommonChangePerformAttr,talent/p3308.py#40
+觉醒,小玖,3308,高热核心,本体,基础攻击比例,+600%,技能8009 / Att,Action3,CommonChangePerformAttr,talent/p3308.py#41
+觉醒,小玖,3308,高热核心,本体,属性定值,2,技能8009 / Radius,Action3,CommonChangePerformAttr,talent/p3308.py#42
+觉醒,小玖,3309,疾风骤雨,PassiveAddTargetState 行57 → 33929,攻击方加算,动态（Func336）,未限类型,CallBack1,EventChangeDamFactor,state/st33929.py#38
+觉醒,小玖,3309,疾风骤雨,PassiveAddTargetState 行57 → 33929,技能记录加算,动态（Func402、Func336）,DAM_MASK_SRC,CallBack4,StateCBChangeSkillDamFactor,state/st33929.py#48
+觉醒,小玖,3310,肩炮升级,PassiveAddTargetState 行45 → 33897,属性定值,1,技能7151 / MaxCover,CallBack0,CommonChangePerformAttr,state/st33897.py#27
+觉醒,小玖,3310,肩炮升级,PassiveAddTargetState 行45 → 33897,属性定值,StateGetSelfCount(…),技能7151 / MaxCover,CallBack1,CommonChangePerformAttr,state/st33897.py#37
+觉醒,小玖,3311,火力回收,本体,攻击方乘算,+60%,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p3311.py#57
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,攻击方加算,动态（Func429）,元素类别,CallBack0,CommonChangeBaseDamRatio,state/st33943.py#24
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,受击方乘算,动态（Func429）,未限类型,CallBack0,CommonChangeBaseReceiveDamageRatio,state/st33943.py#25
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,攻击方加算,动态（Func429）,元素类别,CallBack1,CommonChangeBaseDamRatio,state/st33943.py#30
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,受击方乘算,动态（Func429）,未限类型,CallBack1,CommonChangeBaseReceiveDamageRatio,state/st33943.py#31
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,攻击方加算,动态（Func429）,元素类别,CallBack2,CommonChangeBaseDamRatio,state/st33943.py#37
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,受击方乘算,动态（Func429）,未限类型,CallBack2,CommonChangeBaseReceiveDamageRatio,state/st33943.py#38
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,攻击方加算,动态（Func429）,元素类别,CallBack2,CommonChangeBaseDamRatio,state/st33943.py#40
+觉醒,小玖,3312,适应装甲,PassiveAddTargetState 行45 → 33943,受击方乘算,动态（Func429）,未限类型,CallBack2,CommonChangeBaseReceiveDamageRatio,state/st33943.py#41
+觉醒,小玖,3313,快枪巧手,PassiveAddState 行40 → 32822,属性比例,+15%×状态记录等级+15%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32822.py#17
+觉醒,小玖,3313,快枪巧手,PassiveAddState 行40 → 32822,属性比例,+15%×状态记录等级+15%,武器 / AttSpeed,CallBack0,CommonChangeWeaponAttr,state/st32822.py#23
+觉醒,小玖,3313,快枪巧手,PassiveAddTargetState 行42 → 32823,属性比例,动态（Func402）,角色 / AttSpeed,StateActAction,CommonChangeAttr,state/st32823.py#17
+觉醒,小玖,3314,蓄能弹夹,PassiveAddState 行45 → 33893,另段或分摊,需另算,EventTargetDamage,CallBack0,EventTargetDamage,state/st33893.py#27
+觉醒,小玖,3315,锦上添花,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3315.py#59
+觉醒,小玖,3315,锦上添花,本体,幸运率,60 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3315.py#63
+觉醒,小玖,3315,锦上添花,PassiveCBAddState 行64 → 32769,幸运率,60 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32769.py#20
+觉醒,小玖,3316,战斗步伐,本体,攻击方加算,动态（Func308、Func362）,武器,DoCallBackAction0,EventChangeDamFactor,talent/p3316.py#40
+觉醒,小玖,3316,战斗步伐,本体,属性比例,+20%,角色 / MoveSpeed,DoCallBackAction1,CommonChangeAttr,talent/p3316.py#46
+觉醒,小玖,3316,战斗步伐,本体,属性比例,+40%,角色 / MoveSpeed,DoCallBackAction2,CommonChangeAttr,talent/p3316.py#54
+觉醒,小玖,3317,烛微洞幽,PassiveAddState 行17 → 33891,攻击方加算,+20%,弱点,CallBack0,CommonChangeBaseDamRatio,state/st33891.py#26
+觉醒,小玖,3318,特制护盾,本体,属性定值,1000,角色 / ShieldMax,Action1,CommonChangeAttr,talent/p3318.py#20
+觉醒,小玖,3318,特制护盾,本体,属性定值,2000,角色 / ShieldMax,Action2,CommonChangeAttr,talent/p3318.py#27
+觉醒,小玖,3318,特制护盾,本体,属性定值,3000,角色 / ShieldMax,Action3,CommonChangeAttr,talent/p3318.py#34
+觉醒,凛,3502,冽风压境,本体,另段或分摊,需另算,EventCBCopyCurPerformDamage,DoCallBackAction0,EventCBCopyCurPerformDamage,talent/p3502.py#44
+觉醒,凛,3503,霜刃刺骨,本体,攻击方乘算,动态（Func308）,未限类型,DoCallBackAction9,EventChangeDamFactor,talent/p3503.py#80
+觉醒,凛,3503,霜刃刺骨,本体,攻击方乘算,动态（Func611）,未限类型，键后缀 KillLine,DoCallBackAction9,EventChangeDamFactor,talent/p3503.py#81
+觉醒,凛,3503,霜刃刺骨,本体,攻击方乘算,+100%,未限类型，键后缀 Super,DoCallBackAction9,EventChangeDamFactor,talent/p3503.py#84
+觉醒,凛,3505,骤降霜威,本体,基础攻击比例,+200%,主技能 / Att,Action1,CommonChangeCareerPerformAttr,talent/p3505.py#19
+觉醒,凛,3505,骤降霜威,本体,基础攻击比例,+400%,主技能 / Att,Action2,CommonChangeCareerPerformAttr,talent/p3505.py#23
+觉醒,凛,3505,骤降霜威,本体,基础攻击比例,+600%,主技能 / Att,Action3,CommonChangeCareerPerformAttr,talent/p3505.py#27
+觉醒,凛,3506,冰脉护体,PassiveCBAddState 行29 → 33061,抗性,动态（Func594）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,CallBack0,CommonModifyDamResistance,state/st33061.py#23
+觉醒,凛,3506,冰脉护体,PassiveCBAddState 行29 → 33061,抗性,动态（Func594）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,CallBack0,CommonModifyDamResistance,state/st33061.py#25
+觉醒,凛,3507,积寒成冰,PassiveCBAddState 行128 → 32957,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st32957.py#27
+觉醒,凛,3507,积寒成冰,PassiveCBAddState 行128 → 32957,攻击方加算,动态（Func404）,技能,CallBack1,EventChangeDamFactor,state/st32957.py#32
+觉醒,凛,3509,寒霜凝蕴,PassiveAddState 行29 → 33045,另段或分摊,需另算,EventTargetDamage,CallBack4,EventTargetDamage,state/st33045.py#54
+觉醒,凛,3509,寒霜凝蕴,PassiveAddState 行29 → 33045,另段或分摊,需另算,EventTargetDamage,CallBack4,EventTargetDamage,state/st33045.py#61
+觉醒,凛,3510,疾风骤雪,本体,受击方加算,动态（Func691）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3510.py#31
+觉醒,凛,3510,疾风骤雪,本体,技能记录乘算,动态（Func308）,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p3510.py#35
+觉醒,凛,3511,捕风弄月,PassiveCBAddState 行27 → 33067,属性比例,+50%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st33067.py#16
+觉醒,凛,3513,霜华满天,本体,基础攻击比例,+200%,技能1429 / Att,Action1,CommonChangePerformAttr,talent/p3513.py#19
+觉醒,凛,3513,霜华满天,本体,基础攻击比例,+400%,技能1429 / Att,Action2,CommonChangePerformAttr,talent/p3513.py#24
+觉醒,凛,3513,霜华满天,本体,基础攻击比例,+600%,技能1429 / Att,Action3,CommonChangePerformAttr,talent/p3513.py#29
+觉醒,凛,3513,霜华满天,本体,攻击方乘算,动态（Func612）,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3513.py#36
+觉醒,凛,3514,凝时滞岁,PassiveAddTargetState 行53 → 33157,受击方加算,动态（Func650）,未限类型,CallBack0,EventChangeDamFactor,state/st33157.py#21
+觉醒,凛,3517,朔风凛冽,本体,攻击方乘算,动态（Func308）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3517.py#35
+觉醒,墨咻,3601,笔力遒劲,本体,基础攻击比例,+200%,技能1431 / Att,Action1,CommonChangePerformAttr,talent/p3601.py#19
+觉醒,墨咻,3601,笔力遒劲,本体,基础攻击比例,+400%,技能1431 / Att,Action2,CommonChangePerformAttr,talent/p3601.py#23
+觉醒,墨咻,3601,笔力遒劲,本体,基础攻击比例,+600%,技能1431 / Att,Action3,CommonChangePerformAttr,talent/p3601.py#28
+觉醒,墨咻,3601,笔力遒劲,本体,攻击方乘算,+75%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3601.py#38
+觉醒,墨咻,3602,聚墨齐挥,本体,攻击方加算,动态（Func410）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3602.py#52
+觉醒,墨咻,3603,墨幕铺陈,本体,属性比例,+15%,技能1431 / Radius,Action1,CommonChangePerformAttr,talent/p3603.py#19
+觉醒,墨咻,3603,墨幕铺陈,本体,属性比例,+30%,技能1431 / Radius,Action2,CommonChangePerformAttr,talent/p3603.py#24
+觉醒,墨咻,3603,墨幕铺陈,本体,属性比例,+45%,技能1431 / Radius,Action3,CommonChangePerformAttr,talent/p3603.py#29
+觉醒,墨咻,3603,墨幕铺陈,本体,技能记录乘算,+80%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p3603.py#41
+觉醒,墨咻,3606,水墨飘影,PassiveAddState 行19 → 33116,攻击方加算,+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33116.py#17
+觉醒,墨咻,3609,斑斓浊色,PassiveAddState 行52 → 33091,攻击方加算,动态（Func361、Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st33091.py#22
+觉醒,墨咻,3610,墨域扩张,本体,属性定值,动态（Func308）,技能1921 / Radius,DoCallBackAction0,CommonChangePerformAttr,talent/p3610.py#48
+觉醒,墨咻,3610,墨域扩张,本体,属性定值,动态（Func308）,技能1918 / Radius,DoCallBackAction0,CommonChangePerformAttr,talent/p3610.py#54
+觉醒,墨咻,3610,墨域扩张,本体,属性定值,动态（Func308）,技能1326 / Radius,DoCallBackAction0,CommonChangePerformAttr,talent/p3610.py#55
+觉醒,墨咻,3610,墨域扩张,本体,属性定值,动态（Func308）,技能1918 / Radius,DoCallBackAction1,CommonChangePerformAttr,talent/p3610.py#68
+觉醒,墨咻,3610,墨域扩张,本体,属性定值,动态（Func308）,技能1326 / Radius,DoCallBackAction1,CommonChangePerformAttr,talent/p3610.py#69
+觉醒,墨咻,3610,墨域扩张,PassiveAddState 行41 → 33274,攻击方乘算,动态（Func404、Func402）,未限类型,CallBack0,EventChangeDamFactor,state/st33274.py#26
+觉醒,墨咻,3611,珠连墨续,本体,属性定值,400,技能1325 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3611.py#21
+觉醒,墨咻,3611,珠连墨续,本体,属性定值,800,技能1325 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3611.py#30
+觉醒,墨咻,3611,珠连墨续,本体,属性定值,1200,技能1325 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3611.py#39
+觉醒,墨咻,3612,乾坤墨移,本体,攻击方加算,动态（Func636）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3612.py#29
+觉醒,墨咻,3612,乾坤墨移,本体,攻击方乘算,+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3612.py#29
+觉醒,墨咻,3612,乾坤墨移,本体,攻击方加算,动态（Func636）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3612.py#31
+觉醒,墨咻,3613,墨影幽恒,本体,攻击方加算,+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3613.py#45
+觉醒,墨咻,3613,墨影幽恒,本体,攻击方加算,+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3613.py#50
+觉醒,墨咻,3613,墨影幽恒,本体,攻击方加算,+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3613.py#55
+觉醒,墨咻,3614,远绘近染,本体,攻击方加算,动态（Func308）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3614.py#35
+觉醒,墨咻,3614,远绘近染,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3614.py#38
+觉醒,墨咻,3614,远绘近染,本体,攻击方加算,动态（Func308）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3614.py#45
+觉醒,墨咻,3614,远绘近染,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3614.py#49
+觉醒,墨咻,3614,远绘近染,本体,攻击方加算,动态（Func308）,未限类型,DoCallBackAction4,EventChangeDamFactor,talent/p3614.py#57
+觉醒,墨咻,3614,远绘近染,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction4,EventCBChangeLuckyHit,talent/p3614.py#60
+觉醒,墨咻,3614,远绘近染,本体,攻击方加算,动态（Func308）,未限类型,DoCallBackAction4,EventChangeDamFactor,talent/p3614.py#67
+觉醒,墨咻,3614,远绘近染,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction4,EventCBChangeLuckyHit,talent/p3614.py#71
+觉醒,墨咻,3615,墨染凡尘,PassiveCBAddState 行50 → 33266,攻击方加算,动态（Func402）,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33266.py#17
+觉醒,墨咻,3615,墨染凡尘,PassiveAddState 行77 → 33268,幸运率,动态（Func402） 个百分点,需幸运字段,CallBack5,EventCBChangeLuckyHit,state/st33268.py#99
+觉醒,墨咻,3616,浴墨蚀心,本体,攻击方加算,动态（Func308）,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p3616.py#60
+觉醒,墨咻,3618,栖墨生息,PassiveCBAddState 行58 → 33101,属性定值,动态（Func402）,角色 / ShieldMax,StateActAction,CommonChangeAttr,state/st33101.py#18
+觉醒,墨咻,3618,栖墨生息,PassiveCBAddState 行58 → 33101,属性定值,12000,角色 / ShieldMax,StateActAction,CommonChangeAttr,state/st33101.py#21
+觉醒,苍玦,3701,摧岳劲诀,本体,基础攻击比例,+180%,技能1434 / Att,Action1,CommonChangePerformAttr,talent/p3701.py#18
+觉醒,苍玦,3701,摧岳劲诀,本体,基础攻击比例,+180%,技能1439 / Att,Action1,CommonChangePerformAttr,talent/p3701.py#19
+觉醒,苍玦,3701,摧岳劲诀,本体,基础攻击比例,+360%,技能1434 / Att,Action2,CommonChangePerformAttr,talent/p3701.py#23
+觉醒,苍玦,3701,摧岳劲诀,本体,属性定值,1,技能1434 / Radius,Action2,CommonChangePerformAttr,talent/p3701.py#24
+觉醒,苍玦,3701,摧岳劲诀,本体,基础攻击比例,+360%,技能1439 / Att,Action2,CommonChangePerformAttr,talent/p3701.py#25
+觉醒,苍玦,3701,摧岳劲诀,本体,属性定值,1,技能1439 / Radius,Action2,CommonChangePerformAttr,talent/p3701.py#26
+觉醒,苍玦,3701,摧岳劲诀,本体,基础攻击比例,+540%,技能1434 / Att,Action3,CommonChangePerformAttr,talent/p3701.py#30
+觉醒,苍玦,3701,摧岳劲诀,本体,属性定值,2,技能1434 / Radius,Action3,CommonChangePerformAttr,talent/p3701.py#31
+觉醒,苍玦,3701,摧岳劲诀,本体,基础攻击比例,+540%,技能1439 / Att,Action3,CommonChangePerformAttr,talent/p3701.py#32
+觉醒,苍玦,3701,摧岳劲诀,本体,属性定值,2,技能1439 / Radius,Action3,CommonChangePerformAttr,talent/p3701.py#33
+觉醒,苍玦,3701,摧岳劲诀,本体,攻击方乘算,+100%,元素类别,DoCallBackAction0,EventChangeDamFactor,talent/p3701.py#39
+觉醒,苍玦,3703,云徊脉涌,PassiveAddState 行42 → 33808,基础攻击定值,动态（Func429、Func404）,技能1434 / Att,CallBack0,CommonChangePerformAttr,state/st33808.py#26
+觉醒,苍玦,3703,云徊脉涌,PassiveAddState 行42 → 33808,基础攻击定值,动态（Func429、Func404）,技能1439 / Att,CallBack0,CommonChangePerformAttr,state/st33808.py#27
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+20%,技能1434 / BulletVerticalAcc,Action1,CommonChangePerformAttr,talent/p3704.py#18
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+20%,技能1434 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3704.py#19
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+20%,技能1439 / BulletVerticalAcc,Action1,CommonChangePerformAttr,talent/p3704.py#20
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+20%,技能1439 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3704.py#21
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+20%,技能1439 / KeepTime,Action1,CommonChangePerformAttr,talent/p3704.py#22
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+40%,技能1434 / BulletVerticalAcc,Action2,CommonChangePerformAttr,talent/p3704.py#29
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+40%,技能1434 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3704.py#30
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+40%,技能1439 / BulletVerticalAcc,Action2,CommonChangePerformAttr,talent/p3704.py#31
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+40%,技能1439 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3704.py#32
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+40%,技能1439 / KeepTime,Action2,CommonChangePerformAttr,talent/p3704.py#33
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+60%,技能1434 / BulletVerticalAcc,Action3,CommonChangePerformAttr,talent/p3704.py#40
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+60%,技能1434 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3704.py#41
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+60%,技能1439 / BulletVerticalAcc,Action3,CommonChangePerformAttr,talent/p3704.py#42
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+60%,技能1439 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3704.py#43
+觉醒,苍玦,3704,天印延衍,本体,属性比例,+60%,技能1439 / KeepTime,Action3,CommonChangePerformAttr,talent/p3704.py#44
+觉醒,苍玦,3704,天印延衍,PassiveAddTargetState 行55 → 33829,攻击方加算,动态（Func429）,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33829.py#22
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1329 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#17
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1330 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#18
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1331 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#19
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1335 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#20
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1336 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#21
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1435 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#22
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1332 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#24
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1334 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#25
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1337 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#26
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+100%,技能1310 / Att,Action1,CommonChangePerformAttr,talent/p3707.py#27
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1329 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#31
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1330 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#32
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1331 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#33
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1335 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#34
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1336 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#35
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1435 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#36
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1332 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#38
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1334 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#39
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1337 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#40
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+200%,技能1310 / Att,Action2,CommonChangePerformAttr,talent/p3707.py#41
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1329 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#45
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1330 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#46
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1331 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#47
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1335 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#48
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1336 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#49
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1435 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#50
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1332 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#52
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1334 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#53
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1337 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#54
+觉醒,苍玦,3707,罡劲贯岳,本体,基础攻击比例,+300%,技能1310 / Att,Action3,CommonChangePerformAttr,talent/p3707.py#55
+觉醒,苍玦,3707,罡劲贯岳,本体,攻击方乘算,+50%,元素类别,DoCallBackAction0,EventChangeDamFactor,talent/p3707.py#62
+觉醒,苍玦,3708,疾星骤雨,本体,属性定值,1,技能1330 / AttDistance,Action1,CommonChangePerformAttr,talent/p3708.py#16
+觉醒,苍玦,3708,疾星骤雨,本体,属性定值,200,技能1330 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3708.py#19
+觉醒,苍玦,3708,疾星骤雨,本体,属性定值,1,技能1330 / AttDistance,Action2,CommonChangePerformAttr,talent/p3708.py#25
+觉醒,苍玦,3708,疾星骤雨,本体,属性定值,400,技能1330 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3708.py#30
+觉醒,苍玦,3708,疾星骤雨,本体,属性定值,1,技能1330 / AttDistance,Action3,CommonChangePerformAttr,talent/p3708.py#34
+觉醒,苍玦,3708,疾星骤雨,本体,属性定值,100000,技能1330 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3708.py#39
+觉醒,苍玦,3709,千钧破障,本体,属性定值,1,技能1336 / AttDistance,Action1,CommonChangePerformAttr,talent/p3709.py#22
+觉醒,苍玦,3709,千钧破障,本体,属性定值,1,技能1336 / AttDistance,Action2,CommonChangePerformAttr,talent/p3709.py#30
+觉醒,苍玦,3709,千钧破障,本体,属性定值,1,技能1336 / AttDistance,Action3,CommonChangePerformAttr,talent/p3709.py#41
+觉醒,苍玦,3709,千钧破障,本体,属性定值,5,技能1336 / Radius,Action3,CommonChangePerformAttr,talent/p3709.py#46
+觉醒,苍玦,3709,千钧破障,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p3709.py#55
+觉醒,苍玦,3709,千钧破障,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p3709.py#59
+觉醒,苍玦,3709,千钧破障,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p3709.py#63
+觉醒,苍玦,3710,行云势贯,本体,属性定值,25,技能1330 / ExplodeDelay,DoCallBackAction0,CommonChangePerformAttr,talent/p3710.py#28
+觉醒,苍玦,3710,行云势贯,本体,属性定值,25,技能1336 / ExplodeDelay,DoCallBackAction0,CommonChangePerformAttr,talent/p3710.py#29
+觉醒,苍玦,3711,磐岳周天,本体,属性定值,2000,角色 / HPMax,Action1,CommonChangeAttr,talent/p3711.py#19
+觉醒,苍玦,3711,磐岳周天,本体,属性定值,4000,角色 / HPMax,Action2,CommonChangeAttr,talent/p3711.py#28
+觉醒,苍玦,3711,磐岳周天,本体,属性定值,6000,角色 / HPMax,Action3,CommonChangeAttr,talent/p3711.py#37
+觉醒,苍玦,3712,惊鸿瞬华,PassiveAddState 行48 → 33835,攻击方加算,动态（Func404）,元素类别,StateActAction,CommonChangeBaseDamRatio,state/st33835.py#18
+觉醒,苍玦,3713,玄机叠数,PassiveAddState 行24 → 33741,幸运率,动态（Func429、Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33741.py#29
+觉醒,苍玦,3715,绝影锢魄,本体,攻击方加算,PassiveCBGetPFArgs(…),元素类别,DoCallBackAction0,EventChangeDamFactor,talent/p3715.py#41
+觉醒,苍玦,3716,凌虚御危,本体,攻击方加算,负值(PassiveCBGetPFArgs(…)),未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3716.py#38
+觉醒,苍玦,3716,凌虚御危,PassiveAddState 行45 → 33755,属性比例,(2000*StateGetSelfCount(…)),武器 / AttSpeed,CallBack0,CommonChangeWeaponAttr,state/st33755.py#26
+觉醒,苍玦,3717,燃元破势,PassiveAddState 行24 → 33753,攻击方加算,动态（Func404）,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33753.py#23
+觉醒,苍玦,3718,归元步影,本体,属性定值,6000,角色 / EnergyMax,Action1,CommonChangeAttr,talent/p3718.py#16
+觉醒,苍玦,3718,归元步影,PassiveAddState 行50 → 33754,属性比例,+30%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st33754.py#16
+觉醒,呦呦,3803,生意盎然,PassiveAddTargetState 行34 → 33726,技能记录乘算,动态（Func429）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33726.py#21
+觉醒,呦呦,3803,生意盎然,PassiveAddTargetState 行68 → 33725,受击方加算,动态（Func429、Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st33725.py#22
+觉醒,呦呦,3804,枝繁叶茂,PassiveAddTargetState 行38 → 33745,属性比例,+50%,角色 / AttSpeed,StateActAction,CommonChangeAttr,state/st33745.py#16
+觉醒,呦呦,3805,灵植庇护,PassiveAddState 行41 → 33784,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st33784.py#17
+觉醒,呦呦,3806,森林领域,PassiveAddTargetState 行24 → 33782,受击方加算,+20%,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st33782.py#17
+觉醒,呦呦,3810,自然轮回,PassiveAddTargetState 行61 → 33867,攻击方加算,动态（Func404、Func429）,未限类型,CallBack0,EventChangeDamFactor,state/st33867.py#24
+觉醒,呦呦,3813,深度腐蚀,本体,攻击方加算,+40%,腐蚀,Action1,CommonChangeBaseDamRatio,talent/p3813.py#17
+觉醒,呦呦,3813,深度腐蚀,本体,攻击方加算,+80%,腐蚀,Action2,CommonChangeBaseDamRatio,talent/p3813.py#21
+觉醒,呦呦,3813,深度腐蚀,本体,攻击方加算,+120%,腐蚀,Action3,CommonChangeBaseDamRatio,talent/p3813.py#25
+觉醒,呦呦,3813,深度腐蚀,本体,属性定值,60,角色 / CorrisionAbnormalFactor,Action3,CommonChangeAttr,talent/p3813.py#26
+觉醒,呦呦,3815,能源回收,PassiveAddState 行24 → 33623,幸运率,动态（Func303） 个百分点,需幸运字段,CallBack2,EventCBChangeLuckyHit,state/st33623.py#33
+觉醒,呦呦,3815,能源回收,PassiveAddState 行24 → 33623,另段或分摊,需另算,EventCBCopyCurPerformDamage,CallBack2,EventCBCopyCurPerformDamage,state/st33623.py#36
+觉醒,呦呦,3816,荆棘密布,PassiveAddTargetState 行56 → 33738,攻击方乘算,动态（Func437、Func429）,未限类型,CallBack0,EventChangeDamFactor,state/st33738.py#26
+觉醒,呦呦,3818,法力转化,本体,改写已有记录,正增幅追加 +100%,OBJ_ATTACK,DoCallBackAction2,EventAddRecordDamFactor,talent/p3818.py#37
+觉醒,呦呦,3818,法力转化,本体,改写已有记录,正增幅追加 +50%,OBJ_ATTACK,DoCallBackAction2,EventAddRecordDamFactor,talent/p3818.py#39
+觉醒,胧,3903,捉云妙手,PassiveAddState 行25 → 39788,幸运率,动态（Func404、Func429） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st39788.py#30
+觉醒,胧,3903,捉云妙手,PassiveAddState 行25 → 39788,属性比例,动态（Func429）,角色 / MoveSpeed,CallBack1,CommonChangeAttr,state/st39788.py#40
+觉醒,胧,3906,月华迸发,本体,攻击方加算,+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3906.py#44
+觉醒,胧,3906,月华迸发,本体,攻击方加算,动态（Func859）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3906.py#53
+觉醒,胧,3906,月华迸发,本体,攻击方加算,动态（Func859）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3906.py#57
+觉醒,胧,3906,月华迸发,本体,属性比例,动态（Func859）,武器 / Radius,DoCallBackAction5,EventCBChangeWeaponAttr,talent/p3906.py#64
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能1441 / Att,Action1,CommonChangePerformAttr,talent/p3907.py#17
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能8024 / Att,Action1,CommonChangePerformAttr,talent/p3907.py#18
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能8025 / Att,Action1,CommonChangePerformAttr,talent/p3907.py#19
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能1441 / Att,Action2,CommonChangePerformAttr,talent/p3907.py#23
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能8024 / Att,Action2,CommonChangePerformAttr,talent/p3907.py#24
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能8025 / Att,Action2,CommonChangePerformAttr,talent/p3907.py#25
+觉醒,胧,3907,星曜昭昭,本体,属性定值,动态（Func859）,技能1441 / Radius,Action2,CommonChangePerformAttr,talent/p3907.py#26
+觉醒,胧,3907,星曜昭昭,本体,属性定值,动态（Func859）,技能8024 / Radius,Action2,CommonChangePerformAttr,talent/p3907.py#27
+觉醒,胧,3907,星曜昭昭,本体,属性定值,动态（Func859）,技能8025 / Radius,Action2,CommonChangePerformAttr,talent/p3907.py#28
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能1441 / Att,Action3,CommonChangePerformAttr,talent/p3907.py#32
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能8024 / Att,Action3,CommonChangePerformAttr,talent/p3907.py#33
+觉醒,胧,3907,星曜昭昭,本体,基础攻击比例,动态（Func859）,技能8025 / Att,Action3,CommonChangePerformAttr,talent/p3907.py#34
+觉醒,胧,3907,星曜昭昭,本体,属性定值,动态（Func859）,技能1441 / Radius,Action3,CommonChangePerformAttr,talent/p3907.py#35
+觉醒,胧,3907,星曜昭昭,本体,属性定值,动态（Func859）,技能8024 / Radius,Action3,CommonChangePerformAttr,talent/p3907.py#36
+觉醒,胧,3907,星曜昭昭,本体,属性定值,动态（Func859）,技能8025 / Radius,Action3,CommonChangePerformAttr,talent/p3907.py#37
+觉醒,胧,3909,交相辉映,本体,属性定值,动态（Func859）,技能1445 / MaxPFBullet,Action1,CommonChangePerformAttr,talent/p3909.py#22
+觉醒,胧,3909,交相辉映,本体,属性定值,动态（Func859）,技能1445 / MaxPFBullet,Action2,CommonChangePerformAttr,talent/p3909.py#28
+觉醒,胧,3909,交相辉映,本体,属性定值,动态（Func859）,技能1445 / MaxPFBullet,Action3,CommonChangePerformAttr,talent/p3909.py#34
+觉醒,胧,3910,星河重影,本体,属性定值,动态（Func717）,技能1445 / Radius,Action1,CommonChangePerformAttr,talent/p3910.py#18
+觉醒,胧,3911,星元汇流,PassiveAddState 行32 → 34007,攻击方加算,动态（Func993、Func404）,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st34007.py#21
+觉醒,胧,3912,星云布厄,本体,属性比例,动态（Func859）,技能8024 / Radius,Action1,CommonChangePerformAttr,talent/p3912.py#18
+觉醒,胧,3912,星云布厄,本体,属性比例,动态（Func859）,技能8024 / BulletSpeed,Action1,CommonChangePerformAttr,talent/p3912.py#19
+觉醒,胧,3912,星云布厄,本体,属性比例,动态（Func859）,技能8024 / Radius,Action2,CommonChangePerformAttr,talent/p3912.py#25
+觉醒,胧,3912,星云布厄,本体,属性比例,动态（Func859）,技能8024 / BulletSpeed,Action2,CommonChangePerformAttr,talent/p3912.py#26
+觉醒,胧,3912,星云布厄,本体,属性比例,动态（Func859）,技能8024 / Radius,Action3,CommonChangePerformAttr,talent/p3912.py#32
+觉醒,胧,3912,星云布厄,本体,属性比例,动态（Func859）,技能8024 / BulletSpeed,Action3,CommonChangePerformAttr,talent/p3912.py#33
+觉醒,胧,3912,星云布厄,本体,攻击方乘算,动态（Func859）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3912.py#45
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+150%,技能8508 / Att,Action1,CommonChangePerformAttr,talent/p3913.py#18
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+150%,技能1344 / Att,Action1,CommonChangePerformAttr,talent/p3913.py#19
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+150%,技能12036 / Att,Action1,CommonChangePerformAttr,talent/p3913.py#20
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+300%,技能8508 / Att,Action2,CommonChangePerformAttr,talent/p3913.py#24
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+300%,技能1344 / Att,Action2,CommonChangePerformAttr,talent/p3913.py#25
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+300%,技能12036 / Att,Action2,CommonChangePerformAttr,talent/p3913.py#26
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+450%,技能8508 / Att,Action3,CommonChangePerformAttr,talent/p3913.py#30
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+4500%,技能1344 / Att,Action3,CommonChangePerformAttr,talent/p3913.py#31
+觉醒,胧,3913,辉月冲击,本体,基础攻击比例,+450%,技能12036 / Att,Action3,CommonChangePerformAttr,talent/p3913.py#32
+觉醒,胧,3913,辉月冲击,PassiveCBAddState 行38 → 34011,基础攻击比例,动态（Func429、Func404）,技能8508 / Att,StateCountAction,CommonChangePerformAttr,state/st34011.py#21
+觉醒,胧,3913,辉月冲击,PassiveCBAddState 行38 → 34011,基础攻击比例,动态（Func429、Func404）,技能1344 / Att,StateCountAction,CommonChangePerformAttr,state/st34011.py#22
+觉醒,胧,3913,辉月冲击,PassiveCBAddState 行38 → 34011,基础攻击比例,动态（Func429、Func404）,技能12036 / Att,StateCountAction,CommonChangePerformAttr,state/st34011.py#23
+觉醒,胧,3914,月影霓裳,本体,属性定值,动态（Func859）,技能1340 / AddStateTime,Action1,CommonChangePerformAttr,talent/p3914.py#18
+觉醒,胧,3914,月影霓裳,本体,属性定值,动态（Func859）,技能1340 / AddStateTime,Action2,CommonChangePerformAttr,talent/p3914.py#23
+觉醒,胧,3914,月影霓裳,本体,属性定值,动态（Func859）,技能1340 / AddStateTime,Action3,CommonChangePerformAttr,talent/p3914.py#28
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859）,技能1344 / TriggerTimes,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#50
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859、Func717）,技能8508 / Trajectory,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#54
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859、Func717）,技能1344 / Radius,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#55
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859）,技能1344 / TriggerTimes,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#74
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859、Func717）,技能8508 / Trajectory,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#78
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859、Func717）,技能1344 / Radius,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#79
+觉醒,胧,3915,胧月增辉,本体,属性定值,动态（Func859）,技能1344 / TriggerTimes,DoCallBackAction0,CommonChangePerformAttr,talent/p3915.py#98
+觉醒,胧,3915,胧月增辉,本体,技能记录乘算,动态（Func859、Func717）,未限类型,DoCallBackAction36,PassiveCBChangeSkillDamFactor,talent/p3915.py#109
+觉醒,胧,3918,风月流转,本体,属性定值,动态（Func859）,主技能 / MaxCover,Action1,CommonChangeCareerPerformAttr,talent/p3918.py#18
+觉醒,浪谣,2601,弦音激荡,本体,基础攻击比例,+200%,技能8509 / Att,Action1,CommonChangePerformAttr,talent/p2601.py#16
+觉醒,浪谣,2601,弦音激荡,本体,基础攻击比例,+400%,技能8509 / Att,Action2,CommonChangePerformAttr,talent/p2601.py#20
+觉醒,浪谣,2601,弦音激荡,本体,基础攻击比例,+600%,技能8509 / Att,Action3,CommonChangePerformAttr,talent/p2601.py#24
+觉醒,浪谣,2601,弦音激荡,本体,属性比例,+50%,技能8509 / Radius,Action3,CommonChangePerformAttr,talent/p2601.py#25
+觉醒,浪谣,2602,急管繁弦,本体,属性定值,动态（Func859）,技能1342 / AddStateTime,Action1,CommonChangePerformAttr,talent/p2602.py#17
+觉醒,浪谣,2602,急管繁弦,本体,属性定值,动态（Func859）,技能1342 / AddStateTime,Action2,CommonChangePerformAttr,talent/p2602.py#29
+觉醒,浪谣,2602,急管繁弦,本体,属性定值,动态（Func859）,技能1342 / AddStateTime,Action3,CommonChangePerformAttr,talent/p2602.py#41
+觉醒,浪谣,2602,急管繁弦,PassiveAddState 行43 → 34029,攻击方加算,动态（Func993）,未限类型,CallBack3,EventSetSkillDamFactor,state/st34029.py#50
+觉醒,浪谣,2603,弦酣浪涌,本体,攻击方加算,AttAddProb,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,talent/p2603.py#39
+觉醒,浪谣,2607,满弦连珠,本体,属性定值,动态（Func859）,角色 / ChargeLevelMul,DoCallBackAction0,CommonChangeAttr,talent/p2607.py#44
+觉醒,浪谣,2607,满弦连珠,本体,属性定值,1,角色 / BurstCount,DoCallBackAction0,CommonChangeAttr,talent/p2607.py#45
+觉醒,浪谣,2607,满弦连珠,本体,属性定值,动态（Func859）,角色 / ChargeLevelMul,DoCallBackAction2,CommonChangeAttr,talent/p2607.py#65
+觉醒,浪谣,2607,满弦连珠,本体,属性定值,1,角色 / BurstCount,DoCallBackAction2,CommonChangeAttr,talent/p2607.py#66
+觉醒,浪谣,2608,弦意不绝,PassiveAddState 行25 → 39809,攻击方乘算,动态（Func429）,武器,CallBack3,EventSetSkillDamFactor,state/st39809.py#37
+觉醒,浪谣,2609,急弦快射,本体,幸运率,动态（Func859） 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p2609.py#69
+觉醒,浪谣,2610,循律强击,PassiveAddState 行34 → 39810,攻击方加算,动态（Func404、Func429）,武器,StateCountAction,CommonChangeBaseDamRatio,state/st39810.py#22
+觉醒,浪谣,2612,交响华彩,PassiveAddState 行24 → 34019,属性定值,动态（Func404）,武器 / Stability,StateActAction,CommonChangeWeaponAttr,state/st34019.py#18
+觉醒,浪谣,2612,交响华彩,PassiveAddState 行24 → 34019,属性定值,动态（Func404）,武器 / Stability,CallBack0,CommonChangeWeaponAttr,state/st34019.py#24
+觉醒,浪谣,2613,弹响激音,本体,基础攻击比例,+200%,技能1442 / Att,Action1,CommonChangePerformAttr,talent/p2613.py#17
+觉醒,浪谣,2613,弹响激音,本体,基础攻击比例,+200%,技能8026 / Att,Action1,CommonChangePerformAttr,talent/p2613.py#18
+觉醒,浪谣,2613,弹响激音,本体,基础攻击比例,+400%,技能1442 / Att,Action2,CommonChangePerformAttr,talent/p2613.py#22
+觉醒,浪谣,2613,弹响激音,本体,基础攻击比例,+400%,技能8026 / Att,Action2,CommonChangePerformAttr,talent/p2613.py#23
+觉醒,浪谣,2613,弹响激音,本体,基础攻击比例,+600%,技能1442 / Att,Action3,CommonChangePerformAttr,talent/p2613.py#27
+觉醒,浪谣,2613,弹响激音,本体,基础攻击比例,+600%,技能8026 / Att,Action3,CommonChangePerformAttr,talent/p2613.py#29
+觉醒,浪谣,2614,连弦并发,本体,属性定值,动态（Func859）,技能1442 / AttDis,Action1,CommonChangePerformAttr,talent/p2614.py#18
+觉醒,浪谣,2614,连弦并发,本体,属性定值,动态（Func859）,技能1442 / AttDis,Action2,CommonChangePerformAttr,talent/p2614.py#25
+觉醒,浪谣,2614,连弦并发,本体,属性定值,动态（Func859）,技能1442 / AttDis,Action3,CommonChangePerformAttr,talent/p2614.py#32
+觉醒,浪谣,2614,连弦并发,本体,攻击方乘算,动态（Func859）,技能,DoCallBackAction1,EventSetSkillDamFactor,talent/p2614.py#41
+觉醒,浪谣,2614,连弦并发,本体,属性比例,动态（Func859）,技能1442 / Radius,DoCallBackAction2,CommonChangePerformAttr,talent/p2614.py#48
+觉醒,浪谣,2614,连弦并发,本体,属性比例,动态（Func859）,技能1442 / Radius,DoCallBackAction3,CommonChangePerformAttr,talent/p2614.py#58
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能1442 / Pierce,Action1,CommonChangePerformAttr,talent/p2615.py#17
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能1442 / TriggerTimes,Action1,CommonChangePerformAttr,talent/p2615.py#18
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能8026 / TriggerTimes,Action1,CommonChangePerformAttr,talent/p2615.py#19
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能1442 / Pierce,Action2,CommonChangePerformAttr,talent/p2615.py#23
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能1442 / TriggerTimes,Action2,CommonChangePerformAttr,talent/p2615.py#24
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能8026 / TriggerTimes,Action2,CommonChangePerformAttr,talent/p2615.py#25
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能1442 / Pierce,Action3,CommonChangePerformAttr,talent/p2615.py#29
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能1442 / TriggerTimes,Action3,CommonChangePerformAttr,talent/p2615.py#30
+觉醒,浪谣,2615,透体清音,本体,属性定值,动态（Func859）,技能8026 / TriggerTimes,Action3,CommonChangePerformAttr,talent/p2615.py#31
+觉醒,浪谣,2615,透体清音,本体,属性比例,动态（Func859）,技能1442 / KeepTime,Action3,CommonChangePerformAttr,talent/p2615.py#32
+觉醒,浪谣,2615,透体清音,本体,属性比例,动态（Func859）,技能8026 / KeepTime,Action3,CommonChangePerformAttr,talent/p2615.py#33
+觉醒,浪谣,2616,叠韵激荡,PassiveAddState 行25 → 33996,攻击方加算,动态（Func404、Func429）,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33996.py#24
+灵佑,獒乌,13502,武器全才,本体,属性比例,-50%,技能1301 / ColdTime,Action1,CommonChangePerformAttr,benediction/p13502.py#17
+灵佑,獒乌,13502,武器全才,PassiveAddTargetState 行24 → 32544,幸运率,75 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32544.py#24
+灵佑,獒乌,13503,乾坤一掷,PassiveAddTargetState 行28 → 1394,技能记录加算,+50%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1394.py#27
+灵佑,獒乌,13513,兵贵神速,PassiveAddTargetState 行42 → 32977,攻击方乘算,动态（Func303）,未限类型,CallBack0,EventChangeDamFactor,state/st32977.py#25
+灵佑,獒乌,13513,兵贵神速,PassiveAddTargetState 行42 → 32977,攻击方乘算,动态（Func303）,未限类型,CallBack0,EventChangeDamFactor,state/st32977.py#42
+灵佑,獒乌,13513,兵贵神速,PassiveAddTargetState 行42 → 32977,攻击方乘算,动态（Func303）,未限类型,CallBack1,EventChangeDamFactor,state/st32977.py#65
+灵佑,獒乌,13513,兵贵神速,PassiveAddTargetState 行42 → 32977,攻击方乘算,动态（Func303）,未限类型,CallBack1,EventChangeDamFactor,state/st32977.py#82
+灵佑,獒乌,13522,生命之力,PassiveAddState 行16 → 32667,攻击方加算,+2%×状态层数,武器,CallBack2,EventChangeDamFactor,state/st32667.py#38
+灵佑,太子,13505,烟雾弥漫,本体,属性比例,+40%,技能8001 / Radius,Action1,CommonChangePerformAttr,benediction/p13505.py#18
+灵佑,太子,13505,烟雾弥漫,本体,属性定值,500,技能8001 / KeepTime,Action1,CommonChangePerformAttr,benediction/p13505.py#19
+灵佑,太子,13505,烟雾弥漫,本体,属性比例,+40%,技能1410 / Radius,Action1,CommonChangePerformAttr,benediction/p13505.py#20
+灵佑,太子,13505,烟雾弥漫,本体,属性定值,500,技能1410 / KeepTime,Action1,CommonChangePerformAttr,benediction/p13505.py#21
+灵佑,太子,13506,元素大师,本体,攻击方乘算,+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13506.py#24
+灵佑,太子,13506,元素大师,本体,攻击方乘算,+90%,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13506.py#26
+灵佑,太子,13523,元素之球,PassiveCBAddState 行54 → 32671,攻击方加算,+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st32671.py#25
+灵佑,青燕,13509,淘汰之刃,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,benediction/p13509.py#30
+灵佑,青燕,13509,淘汰之刃,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,benediction/p13509.py#36
+灵佑,青燕,13509,淘汰之刃,本体,技能记录加算,动态（Func421、Func343）,技能,DoCallBackAction4,PassiveCBChangeSkillDamFactor,benediction/p13509.py#46
+灵佑,青燕,13514,恃强凌弱,PassiveAddState 行18 → 32722,攻击方加算,动态（Func404）,未限类型,CallBack1,EventChangeDamFactor,state/st32722.py#50
+灵佑,青燕,13514,恃强凌弱,PassiveCBAddState 行32 → 32723,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st32723.py#22
+灵佑,青燕,13535,孤注一掷,本体,技能记录加算,动态（Func304）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13535.py#26
+灵佑,青燕,13535,孤注一掷,本体,技能记录加算,动态（Func304）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13535.py#28
+灵佑,青燕,13536,避无可避,本体,另段或分摊,需另算,EventTargetSputterDamage,DoCallBackAction0,EventTargetSputterDamage,benediction/p13536.py#26
+灵佑,青燕,13536,避无可避,本体,另段或分摊,需另算,EventTargetSputterDamage,DoCallBackAction0,EventTargetSputterDamage,benediction/p13536.py#29
+灵佑,雷落,13510,电光神曜,本体,属性比例,-50%,技能1305 / ColdTime,Action1,CommonChangePerformAttr,benediction/p13510.py#18
+灵佑,雷落,13510,电光神曜,PassiveAddTargetState 行25 → 1469,技能记录乘算,+40%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1469.py#22
+灵佑,雷落,13511,雷电使者,本体,攻击方加算,+200%,未限类型,DoCallBackAction1,EventChangeDamFactor,benediction/p13511.py#33
+灵佑,雷落,13511,雷电使者,PassiveAddTargetStateWithCache 行27 → 20028,受击方加算,动态（Func417）,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#26
+灵佑,雷落,13511,雷电使者,PassiveAddTargetStateWithCache 行27 → 20028,受击方加算,动态（Func417）,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#30
+灵佑,雷落,13512,高能电弧,本体,属性定值,3,技能1412 / DamInterval,Action1,CommonChangePerformAttr,benediction/p13512.py#17
+灵佑,雷落,13512,高能电弧,本体,属性定值,3,技能1413 / DamInterval,Action1,CommonChangePerformAttr,benediction/p13512.py#18
+灵佑,雷落,13512,高能电弧,本体,属性比例,+100%,技能1412 / Radius,Action1,CommonChangePerformAttr,benediction/p13512.py#19
+灵佑,雷落,13512,高能电弧,本体,属性比例,+100%,技能1413 / Radius,Action1,CommonChangePerformAttr,benediction/p13512.py#20
+灵佑,雷落,13512,高能电弧,本体,基础攻击比例,((CommonGetPerformAttr(…)-1)*15000),技能1412 / Att,DoCallBackAction0,CommonChangePerformAttr,benediction/p13512.py#26
+灵佑,雷落,13512,高能电弧,本体,基础攻击比例,((CommonGetPerformAttr(…)-1)*15000),技能1413 / Att,DoCallBackAction0,CommonChangePerformAttr,benediction/p13512.py#27
+灵佑,雷落,13525,渐入佳境,PassiveAddState 行17 → 1524,属性定值,动态（Func404）,武器 / CrazyEff,StateCountAction,CommonChangeWeaponAttr,state/st1524.py#22
+灵佑,雷落,13525,渐入佳境,PassiveAddState 行17 → 1524,属性定值,动态（Func404）,武器 / CrazyEff,CallBack0,CommonChangeWeaponAttr,state/st1524.py#28
+灵佑,桃,13515,剑术精研,PassiveAddTargetState 行26 → 1468,属性比例,+50%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st1468.py#16
+灵佑,桃,13515,剑术精研,EventCBAddTargetStateCount 行47 → 32505,属性定值,动态（Func404）,技能1312 / Radius,StateCountAction,CommonChangePerformAttr,state/st32505.py#19
+灵佑,桃,13516,刺骨飞剑,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,benediction/p13516.py#29
+灵佑,桃,13516,刺骨飞剑,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,benediction/p13516.py#32
+灵佑,桃,13516,刺骨飞剑,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,benediction/p13516.py#41
+灵佑,桃,13516,刺骨飞剑,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,benediction/p13516.py#44
+灵佑,桃,13517,满城飞花,本体,属性定值,-6,技能8004 / DamInterval,Action1,CommonChangePerformAttr,benediction/p13517.py#17
+灵佑,桃,13517,满城飞花,PassiveAddTargetState 行24 → 32500,攻击方加算,动态（Func520）,未限类型,CallBack0,EventChangeDamFactor,state/st32500.py#30
+灵佑,桃,13518,飞花之棘,PassiveAddTargetState 行46 → 32976,基础攻击定值,动态（Func404）,技能1419 / Att,StateCountAction,CommonChangePerformAttr,state/st32976.py#22
+灵佑,桃,13518,飞花之棘,PassiveAddTargetState 行46 → 32976,基础攻击定值,动态（Func404）,技能8004 / Att,StateCountAction,CommonChangePerformAttr,state/st32976.py#23
+灵佑,千岁,13519,左右互搏,本体,攻击方加算,动态（Func410、Func361）,武器,DoCallBackAction0,EventChangeDamFactor,benediction/p13519.py#22
+灵佑,千岁,13520,海啸之拳,本体,属性定值,2,技能1323 / MaxCover,Action1,CommonChangePerformAttr,benediction/p13520.py#17
+灵佑,千岁,13520,海啸之拳,本体,攻击方乘算,+300%,武器,DoCallBackAction0,EventChangeDamFactor,benediction/p13520.py#24
+灵佑,千岁,13520,海啸之拳,本体,攻击方乘算,+300%,技能,DoCallBackAction1,EventChangeDamFactor,benediction/p13520.py#29
+灵佑,千岁,13526,覆海极渊,本体,属性比例,-50%,技能1310 / ColdTime,Action1,CommonChangePerformAttr,benediction/p13526.py#19
+灵佑,千岁,13526,覆海极渊,本体,技能记录加算,动态（Func410）,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13526.py#32
+灵佑,千岁,13526,覆海极渊,PassiveCBAddTargetStateCount 行34 → 32775,技能记录加算,动态（Func404、Func361）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32775.py#31
+灵佑,行者,13530,次元法阵,本体,属性定值,2,技能1315 / MaxCover,Action1,CommonChangePerformAttr,benediction/p13530.py#16
+灵佑,行者,13530,次元法阵,PassiveAddState 行17 → 32698,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st32698.py#25
+灵佑,行者,13531,千锤百炼,本体,攻击方加算,动态（Func526）,技能,DoCallBackAction0,EventChangeDamFactor,benediction/p13531.py#23
+灵佑,行者,13532,抱元守一,本体,幸运率,动态（Func518） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13532.py#24
+灵佑,行者,13532,抱元守一,PassiveAddState 行17 → 33688,幸运率,动态（Func437、Func526） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33688.py#31
+灵佑,璃,13527,与火共舞,PassiveCBAddState 行25 → 32954,攻击方加算,动态（Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st32954.py#21
+灵佑,璃,13527,与火共舞,PassiveAddTargetState 行28 → 32700,受击方加算,动态（Func404）,元素类别,CallBack0,EventChangeDamFactor,state/st32700.py#21
+灵佑,璃,13528,毁天灭地,本体,技能记录加算,动态（Func304）,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13528.py#23
+灵佑,璃,13529,怒焰奔腾,PassiveCBAddState 行33 → 32740,基础攻击比例,动态（Func404）,技能1316 / Att,StateCountAction,CommonChangePerformAttr,state/st32740.py#17
+灵佑,璃,13529,怒焰奔腾,PassiveCBAddState 行33 → 32740,基础攻击比例,动态（Func404）,技能1318 / Att,StateCountAction,CommonChangePerformAttr,state/st32740.py#18
+灵佑,璃,13534,内力燃烧,PassiveCBAddState 行31 → 32955,属性比例,动态（Func404）,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st32955.py#22
+灵佑,璃,13534,内力燃烧,PassiveCBAddState 行31 → 32955,属性比例,动态（Func404）,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32955.py#23
+灵佑,璃,13534,内力燃烧,PassiveCBAddState 行31 → 32955,属性比例,动态（Func404）,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st32955.py#32
+灵佑,璃,13534,内力燃烧,PassiveCBAddState 行31 → 32955,属性比例,动态（Func404）,武器 / AttSpeed,StateCountAction,CommonChangeWeaponAttr,state/st32955.py#33
+灵佑,璃,13534,内力燃烧,PassiveCBAddState 行31 → 32955,攻击方加算,动态（Func404）,未限类型,CallBack2,EventChangeDamFactor,state/st32955.py#59
+灵佑,璃,13534,内力燃烧,PassiveCBAddState 行31 → 32955,属性比例,动态（Func404）,武器 / AttSpeed,CallBack3,CommonChangeWeaponAttr,state/st32955.py#64
+灵佑,紫鸮,13543,星海罗盘,本体,属性定值,1,技能1317 / MaxCover,Action1,CommonChangePerformAttr,benediction/p13543.py#19
+灵佑,紫鸮,13543,星海罗盘,本体,技能记录乘算,+200%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13543.py#25
+灵佑,紫鸮,13544,爆裂手牌,PassiveCBAddState 行36 → 32858,技能记录乘算,动态（Func404）,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32858.py#22
+灵佑,紫鸮,13545,万用套牌,PassiveAddState 行24 → 33409,攻击方加算,(5000*StateGetSelfCount(…)),元素类别,CallBack0,EventChangeDamFactor,state/st33409.py#21
+灵佑,紫鸮,13545,万用套牌,PassiveAddState 行85 → 33410,属性定值,(StateGetSelfCount(…)*40),武器 / LuckyHit,CallBack0,EventCBChangeAllWeaponAttr,state/st33410.py#25
+灵佑,紫鸮,13545,万用套牌,PassiveAddState 行92 → 33411,属性比例,(StateGetSelfCount(…)*3000),武器 / AttSpeed,CallBack0,EventCBChangeAllWeaponAttr,state/st33411.py#25
+灵佑,紫鸮,13545,万用套牌,PassiveAddState 行99 → 33412,属性比例,(5000*StateGetSelfCount(…)),角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st33412.py#20
+灵佑,紫鸮,13545,万用套牌,PassiveAddState 行99 → 33412,属性定值,(40*StateGetSelfCount(…)),武器 / Trajectory,CallBack0,EventCBChangeAllWeaponAttr,state/st33412.py#26
+灵佑,小玖,13540,自爆装置,PassiveAddState 行16 → 33946,攻击方乘算,+200%,元素类别,CallBack0,EventChangeDamFactor,state/st33946.py#26
+灵佑,小玖,13541,火力覆盖,PassiveAddState 行18 → 33922,攻击方乘算,+4%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33922.py#25
+灵佑,小玖,13542,同舟共济,本体,另段或分摊,需另算,EventTargetSputterDamage,DoCallBackAction1,EventTargetSputterDamage,benediction/p13542.py#34
+灵佑,小玖,13542,同舟共济,本体,受击方乘算,-30%,未限类型,DoCallBackAction1,EventChangeDamFactor,benediction/p13542.py#35
+灵佑,小玖,13542,同舟共济,本体,暴击倍率,比例 +0% 后加 30000,需暴击字段，定值按万分制,DoCallBackAction2,EventChangeDamCrazyEff,benediction/p13542.py#41
+灵佑,小玖,13542,同舟共济,本体,攻击方加算,+250%,未限类型,DoCallBackAction2,EventChangeDamFactor,benediction/p13542.py#42
+灵佑,小玖,13542,同舟共济,本体,幸运率,50 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,benediction/p13542.py#43
+灵佑,凛,13550,霜赐解脱,本体,攻击方乘算,+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,benediction/p13550.py#30
+灵佑,墨咻,13554,韵影交融,本体,攻击方乘算,动态（Func638）,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13554.py#28
+灵佑,墨咻,13554,韵影交融,本体,幸运率,动态（Func638、Func361） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13554.py#29
+灵佑,墨咻,13554,韵影交融,本体,攻击方乘算,动态（Func638）,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13554.py#31
+灵佑,墨咻,13554,韵影交融,本体,幸运率,动态（Func638、Func361） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13554.py#32
+灵佑,墨咻,13556,韵溢墨涌,本体,基础攻击比例,动态（Func304）,技能1431 / Att,DoCallBackAction0,CommonChangePerformAttr,benediction/p13556.py#29
+灵佑,墨咻,13556,韵溢墨涌,本体,攻击方乘算,+300%,未限类型,DoCallBackAction3,EventChangeDamFactor,benediction/p13556.py#56
+灵佑,墨咻,13556,韵溢墨涌,本体,基础攻击比例,动态（Func304）,技能1431 / Att,DoCallBackAction6,CommonChangePerformAttr,benediction/p13556.py#66
+灵佑,墨咻,13557,驰墨涤魂,本体,攻击方乘算,动态（Func410）,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13557.py#27
+灵佑,苍玦,13564,焚元化劫,PassiveCBAddState 行39 → 33771,攻击方乘算,(150*StateGetSelfCount(…)),未限类型,CallBack0,EventChangeDamFactor,state/st33771.py#25
+灵佑,苍玦,13564,焚元化劫,PassiveCBAddState 行39 → 33771,攻击方乘算,(50*StateGetSelfCount(…)),未限类型,CallBack0,EventChangeDamFactor,state/st33771.py#27
+灵佑,苍玦,13565,万影归元,PassiveAddState 行16 → 33772,攻击方乘算,(600*StateGetSelfCount(…)),未限类型,CallBack0,EventChangeDamFactor,state/st33772.py#21
+灵佑,苍玦,13566,气循渊涌,本体,属性定值,6000,角色 / EnergyMax,Action1,CommonChangeAttr,benediction/p13566.py#16
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性定值,10000,技能7168 / DebuffProb,StateActAction,CommonChangePerformAttr,state/st33739.py#16
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性定值,10000,技能7169 / DebuffProb,StateActAction,CommonChangePerformAttr,state/st33739.py#17
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性定值,10000,技能7170 / DebuffProb,StateActAction,CommonChangePerformAttr,state/st33739.py#18
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性定值,10000,技能7171 / DebuffProb,StateActAction,CommonChangePerformAttr,state/st33739.py#19
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性定值,10000,技能7174 / DebuffProb,StateActAction,CommonChangePerformAttr,state/st33739.py#20
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性定值,10000,技能7172 / DebuffProb,StateActAction,CommonChangePerformAttr,state/st33739.py#21
+灵佑,呦呦,13560,森意灌注,PassiveAddTargetState 行35 → 33739,属性比例,+50%,角色 / AttSpeed,StateActAction,CommonChangeAttr,state/st33739.py#22
+灵佑,呦呦,13561,草木一芥,PassiveAddState 行16 → 33824,攻击方乘算,动态（Func404、Func429）,未限类型,CallBack0,EventChangeDamFactor,state/st33824.py#29
+灵佑,呦呦,13562,灵枢圣域,本体,属性比例,+100%,主技能 / Radius,Action1,CommonChangeCareerPerformAttr,benediction/p13562.py#14
+灵佑,呦呦,13562,灵枢圣域,PassiveAddState 行15 → 33750,攻击方加算,动态（Func404、Func429）,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33750.py#22
+灵佑,呦呦,13562,灵枢圣域,PassiveAddState 行15 → 33750,攻击方乘算,动态（Func404、Func429）,未限类型，键后缀 WeaponDam,CallBack0,EventChangeDamFactor,state/st33750.py#26
+灵佑,呦呦,13562,灵枢圣域,PassiveAddState 行15 → 33750,攻击方乘算,动态（Func404、Func429）,未限类型，键后缀 PerformDam,CallBack1,EventChangeDamFactor,state/st33750.py#31
+灵佑,呦呦,13567,腐蚀凋零,PassiveAddState 行16 → 33878,攻击方加算,动态（Func404、Func429）,腐蚀,StateCountAction,CommonChangeBaseDamRatio,state/st33878.py#22
+灵佑,呦呦,13567,腐蚀凋零,PassiveAddState 行17 → 33881,攻击方乘算,+1%×状态层数,腐蚀,StateCountAction,CommonChangeBaseDamRatio,state/st33881.py#21
+灵佑,呦呦,13567,腐蚀凋零,PassiveCBAddState 行32 → 33879,属性比例,动态（Func429）,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st33879.py#17
+灵佑,胧,13569,幻影星辰,本体,属性定值,动态（Func717）,技能1445 / MaxPFBullet,Action1,CommonChangePerformAttr,benediction/p13569.py#23
+灵佑,胧,13569,幻影星辰,PassiveAddState 行25 → 34043,攻击方乘算,动态（Func429）,未限类型,CallBack0,EventSetSkillDamFactor,state/st34043.py#28
+灵佑,胧,13570,皎月爆发,本体,属性比例,动态（Func717）,技能1340 / AddStateTime,Action1,CommonChangePerformAttr,benediction/p13570.py#16
+灵佑,胧,13570,皎月爆发,本体,属性定值,动态（Func717）,技能1344 / AddStateTime,Action1,CommonChangePerformAttr,benediction/p13570.py#17
+灵佑,胧,13570,皎月爆发,本体,属性定值,动态（Func717）,技能1344 / AttDistance,Action1,CommonChangePerformAttr,benediction/p13570.py#18
+灵佑,胧,13570,皎月爆发,本体,属性定值,动态（Func717）,技能1344 / ExplodeDelay,Action1,CommonChangePerformAttr,benediction/p13570.py#19
+灵佑,胧,13570,皎月爆发,CommonAddStateCount 行27 → 34002,属性比例,动态（Func993）,技能1344 / Radius,StateCountAction,CommonChangePerformAttr,state/st34002.py#28
+灵佑,胧,13570,皎月爆发,CommonAddStateCount 行27 → 34002,攻击方乘算,动态（Func429）,技能,CallBack1,EventSetSkillDamFactor,state/st34002.py#40
+灵佑,胧,13571,月华倾泻,本体,属性定值,动态（Func717）,技能8508 / AttDistance,Action1,CommonChangePerformAttr,benediction/p13571.py#20
+灵佑,浪谣,13572,余音不绝,PassiveAddState 行16 → 33967,攻击方乘算,动态（Func404、Func429）,未限类型,CallBack0,EventSetSkillDamFactor,state/st33967.py#24
+灵佑,浪谣,13573,弦音自起,PassiveAddState 行16 → 34009,攻击方加算,动态（Func404）,未限类型,CallBack1,EventChangeDamFactor,state/st34009.py#37
+灵佑,浪谣,13574,急弦快雨,本体,幸运率,动态（Func362） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13574.py#33
+灵佑,浪谣,13574,急弦快雨,本体,幸运率,动态（Func362、Func604） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13574.py#35
+灵佑,浪谣,13574,急弦快雨,本体,属性定值,动态（Func717）,角色 / ChargeLevelMul,DoCallBackAction5,CommonChangeAttr,benediction/p13574.py#49
+灵佑,浪谣,13575,长弦快奏,本体,属性比例,+100%,技能1342 / AddStateTime,Action1,CommonChangePerformAttr,benediction/p13575.py#18
+灵佑,浪谣,13575,长弦快奏,本体,属性比例,+100%,技能1342 / ColdTime,Action1,CommonChangePerformAttr,benediction/p13575.py#19
+灵佑,未限职业,13501,百战伤疤,本体,抗性,动态（Func379）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction0,CommonModifyDamResistance,benediction/p13501.py#24
+灵佑,未限职业,13533,先手优势,本体,攻击方加算,动态（Func511）,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13533.py#23
+灵佑,未限职业,13601,妖力奔涌,PassiveAddTargetState 行30 → 33227,攻击方加算,min(…),未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33227.py#26
+灵佑,未限职业,13602,妖脉神异,PassiveAddTargetState 行36 → 33248,攻击方加算,动态（Func404）,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33248.py#27
+灵佑,未限职业,13602,妖脉神异,PassiveAddTargetState 行36 → 33248,攻击方乘算,动态（Func404）,未限类型（所有者）,CallBack0,CommonChangeOwnerBaseDamRatio,state/st33248.py#28
+灵佑,未限职业,13610,鸿运威能,PassiveAddState 行14 → 33802,攻击方乘算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st33802.py#32
+灵佑,未限职业,13705,技高一筹,本体,技能记录乘算,+100%,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,benediction/p13705.py#26
+灵佑,未限职业,13705,技高一筹,本体,技能记录乘算,+200%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,benediction/p13705.py#30
+灵佑,未限职业,13706,融会贯通,本体,幸运率,动态（Func410） 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,benediction/p13706.py#32
+灵佑,未限职业,13706,融会贯通,PassiveAddState 行20 → 1352,属性比例,动态（Func404）,主技能 / ColdTime,StateCountAction,CommonChangeCareerPerformAttr,state/st1352.py#21
+灵佑,未限职业,13706,融会贯通,PassiveAddState 行20 → 1352,属性比例,动态（Func404）,技能1310 / ColdTime,StateCountAction,CommonChangePerformAttr,state/st1352.py#22
+灵佑,未限职业,13706,融会贯通,PassiveAddState 行20 → 1352,属性比例,动态（Func404）,主技能 / ColdTime,CallBack0,CommonChangeCareerPerformAttr,state/st1352.py#27
+灵佑,未限职业,13710,一个好人,PassiveAddState 行19 → 1472,属性比例,+5%×状态层数,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st1472.py#26
+灵佑,未限职业,13710,一个好人,PassiveAddState 行19 → 1472,攻击方加算,+30%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1472.py#30
+灵佑,未限职业,13714,苦痛逆转,PassiveAddTargetStateWithCache 行33 → 20028,受击方加算,动态（Func417）,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#26
+灵佑,未限职业,13714,苦痛逆转,PassiveAddTargetStateWithCache 行33 → 20028,受击方加算,动态（Func417）,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#30
+灵佑,未限职业,13714,苦痛逆转,PassiveAddTargetStateWithCache 行35 → 20026,另段或分摊,需另算,EventTargetDamage,CallBack0,EventTargetDamage,state/st20026.py#34
+灵佑,未限职业,13714,苦痛逆转,PassiveAddTargetStateWithCache 行35 → 20026,另段或分摊,需另算,EventTargetDamage,CallBack1,EventTargetDamage,state/st20026.py#41
+灵佑,未限职业,13716,超前消费,本体,攻击方加算,动态（Func216、Func226、Func227）,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13716.py#27
+灵佑,未限职业,13716,超前消费,本体,属性比例,动态（Func216、Func226、Func227）,主技能 / ColdTime,DoCallBackAction1,CommonChangeCareerPerformAttr,benediction/p13716.py#34
+灵佑,未限职业,13716,超前消费,本体,属性比例,动态（Func216、Func226、Func227）,技能1310 / ColdTime,DoCallBackAction1,CommonChangePerformAttr,benediction/p13716.py#35
+灵佑,未限职业,13718,铁匠传人,PassiveAddState 行16 → 1833,攻击方加算,动态（Func404）,未限类型,CallBack1,EventChangeDamFactor,state/st1833.py#36
+灵佑,未限职业,13720,以暴制暴,本体,属性定值,10000,武器 / CrazyEff,DoCallBackAction1,EventCBChangeAllWeaponAttr,benediction/p13720.py#28
+灵佑,未限职业,13720,以暴制暴,本体,属性定值,10000,武器 / CrazyEff,DoCallBackAction1,EventCBChangeAllWeaponAttr,benediction/p13720.py#29
+灵佑,未限职业,13721,江湖把戏,PassiveAddTargetState 行32 → 1646,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1646.py#21
+灵佑,未限职业,13722,战斗法师,本体,攻击方加算,动态（Func555）,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13722.py#24
+灵佑,未限职业,13725,威能连接,PassiveAddState 行16 → 33435,攻击方乘算,动态（Func404、Func437）,未限类型,CallBack1,EventChangeDamFactor,state/st33435.py#37
+灵佑,未限职业,13727,积少成多,本体,攻击方加算,动态（Func735）,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,benediction/p13727.py#31
+灵佑,未限职业,13727,积少成多,本体,属性定值,动态（Func735）,角色 / HPMax,DoCallBackAction0,CommonChangeAttr,benediction/p13727.py#33
+灵佑,未限职业,13727,积少成多,本体,属性定值,动态（Func735）,角色 / ShieldMax,DoCallBackAction0,CommonChangeAttr,benediction/p13727.py#35
+灵佑,未限职业,13727,积少成多,本体,属性定值,动态（Func735）,角色 / ArmorMax,DoCallBackAction0,CommonChangeAttr,benediction/p13727.py#39
+灵佑,未限职业,13728,威能令珏,PassiveAddState 行16 → 33571,攻击方乘算,+3%×状态层数+100%,元素类别,CallBack0,EventChangeDamFactor,state/st33571.py#24
+灵佑,未限职业,13731,符力回响,本体,攻击方乘算,动态（Func717）,元素类别,DoCallBackAction0,EventChangeDamFactor,benediction/p13731.py#25
+灵佑,未限职业,13736,妖魂激荡,本体,技能记录乘算,动态（Func410）,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,benediction/p13736.py#32
+灵佑,未限职业,13737,魂玉拓位,本体,攻击方乘算,动态（Func717、Func883）,未限类型,DoCallBackAction1,CommonChangeBaseDamRatio,benediction/p13737.py#38
+灵佑,未限职业,13742,点符成金,本体,攻击方乘算,动态（Func1029、Func717）,未限类型,Action1,CommonChangeBaseDamRatio,benediction/p13742.py#20
+灵佑,未限职业,13742,点符成金,本体,攻击方乘算,动态（Func1029、Func717）,未限类型,DoCallBackAction1,CommonChangeBaseDamRatio,benediction/p13742.py#37
+秘卷,通用,5701,野蛮拳套,本体,攻击方加算,+35%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5701.py#27
+秘卷,通用,5701,野蛮拳套,本体,攻击方加算,+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5701.py#31
+秘卷,通用,5702,偏折护盾,本体,受击方乘算,+90%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5702.py#31
+秘卷,通用,5702,偏折护盾,本体,受击方乘算,-90%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5702.py#33
+秘卷,通用,5702,偏折护盾,本体,受击方乘算,+90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#45
+秘卷,通用,5702,偏折护盾,本体,受击方乘算,-90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#47
+秘卷,通用,5702,偏折护盾,本体,受击方乘算,-90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#53
+秘卷,通用,5702,偏折护盾,本体,受击方乘算,+90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#55
+秘卷,通用,5708,六发夺命,PassiveCBAddState 行29 → 1076,技能记录加算,动态（Func402）,武器,CallBack0,StateCBChangeSkillDamFactor,state/st1076.py#23
+秘卷,通用,5709,改良弹夹,PassiveCBAddState 行32 → 1107,属性比例,+25%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1107.py#16
+秘卷,通用,5709,改良弹夹,PassiveCBAddState 行43 → 1462,属性比例,+25%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1462.py#16
+秘卷,通用,5709,改良弹夹,PassiveCBAddState 行43 → 1462,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1462.py#21
+秘卷,通用,5710,先声夺人,本体,攻击方加算,+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5710.py#34
+秘卷,通用,5710,先声夺人,本体,攻击方加算,+60%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5710.py#44
+秘卷,通用,5711,虚张声势,本体,攻击方加算,+25%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5711.py#27
+秘卷,通用,5711,虚张声势,本体,攻击方加算,+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5711.py#32
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行33 → 1108,属性比例,+300%,角色 / ShieldRecoverTime,StateActAction,CommonChangeAttr,state/st1108.py#16
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行33 → 1108,属性比例,+50%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1108.py#17
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行33 → 1108,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1108.py#22
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行52 → 1369,属性比例,+50%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1369.py#16
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行52 → 1369,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1369.py#21
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行64 → 1370,属性比例,+50%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1370.py#16
+秘卷,通用,5712,破釜沉舟,PassiveAddState 行64 → 1370,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1370.py#21
+秘卷,通用,5713,元素圣物,PassiveAddTargetState 行30 → 1109,攻击方加算,+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1109.py#21
+秘卷,通用,5713,元素圣物,PassiveAddTargetState 行39 → 1372,攻击方加算,+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1372.py#22
+秘卷,通用,5713,元素圣物,PassiveAddTargetState 行39 → 1372,属性定值,动态（Func404）,武器 / DebuffProb,CallBack0,CommonChangeWeaponAttr,state/st1372.py#23
+秘卷,通用,5715,元素奥能,本体,攻击方加算,+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5715.py#28
+秘卷,通用,5716,三重轮回,本体,属性比例,-50%,角色 / RShield,Action1,CommonChangeAttr,relic/p5716.py#19
+秘卷,通用,5716,三重轮回,本体,属性比例,+100%,角色 / ShieldRecoverTime,Action1,CommonChangeAttr,relic/p5716.py#20
+秘卷,通用,5717,鲜血圣物,本体,属性比例,+50%,角色 / HPMax,Action1,CommonChangeAttr,relic/p5717.py#19
+秘卷,通用,5717,鲜血圣物,本体,抗性,-50%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,Action1,CommonModifyDamResistance,relic/p5717.py#21
+秘卷,通用,5717,鲜血圣物,本体,属性比例,+50%,角色 / HPMax,Action2,CommonChangeAttr,relic/p5717.py#25
+秘卷,通用,5719,回光返照,PassiveAddTargetState 行60 → 1539,属性定值,1,主技能 / MaxCover,CallBack0,CommonChangeCareerPerformAttr,state/st1539.py#25
+秘卷,通用,5719,回光返照,PassiveAddTargetState 行60 → 1539,属性定值,1,主技能 / MaxCover,CallBack1,CommonChangeCareerPerformAttr,state/st1539.py#42
+秘卷,通用,5719,回光返照,PassiveAddTargetState 行60 → 1539,属性定值,1,主技能 / MaxCover,CallBack1,CommonChangeCareerPerformAttr,state/st1539.py#57
+秘卷,通用,5719,回光返照,PassiveAddTargetState 行60 → 1539,属性定值,1,主技能 / MaxCover,CallBack4,CommonChangeCareerPerformAttr,state/st1539.py#83
+秘卷,通用,5720,鹰眼瞄具,本体,攻击方乘算,-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5720.py#30
+秘卷,通用,5720,鹰眼瞄具,本体,属性定值,200,武器 / SnipeFov,DoCallBackAction1,EventCBChangeAllWeaponAttr,relic/p5720.py#34
+秘卷,通用,5720,鹰眼瞄具,本体,属性定值,200,武器 / SnipeFov,DoCallBackAction1,EventCBChangeAllWeaponAttr,relic/p5720.py#35
+秘卷,通用,5720,鹰眼瞄具,本体,属性定值,20000,武器 / CrazyEff,DoCallBackAction1,EventCBChangeAllWeaponAttr,relic/p5720.py#36
+秘卷,通用,5720,鹰眼瞄具,本体,属性定值,20000,武器 / CrazyEff,DoCallBackAction1,EventCBChangeAllWeaponAttr,relic/p5720.py#37
+秘卷,通用,5723,巨人杀手,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,relic/p5723.py#30
+秘卷,通用,5723,巨人杀手,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5723.py#41
+秘卷,通用,5724,阴阳魔镜,PassiveAddTargetState 行28 → 1367,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1367.py#20
+秘卷,通用,5724,阴阳魔镜,PassiveAddTargetState 行33 → 1366,抗性,+20%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1366.py#16
+秘卷,通用,5725,元素魔方,PassiveCBAddState 行74 → 1096,攻击方加算,+50%,元素,CallBack0,EventChangeDamFactor,state/st1096.py#21
+秘卷,通用,5725,元素魔方,PassiveCBAddState 行64 → 1097,攻击方加算,+50%,元素,CallBack0,EventChangeDamFactor,state/st1097.py#21
+秘卷,通用,5725,元素魔方,PassiveCBAddState 行73 → 1098,攻击方加算,+50%,元素,CallBack0,EventChangeDamFactor,state/st1098.py#21
+秘卷,通用,5726,双刃之剑,PassiveAddState 行20 → 1099,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1099.py#21
+秘卷,通用,5726,双刃之剑,PassiveAddState 行20 → 1099,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1099.py#25
+秘卷,通用,5726,双刃之剑,PassiveAddState 行36 → 1161,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1161.py#21
+秘卷,通用,5726,双刃之剑,PassiveAddState 行36 → 1161,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1161.py#25
+秘卷,通用,5727,魔鬼契约,本体,属性比例,-50%,角色 / HPMax,Action1,CommonChangeAttr,relic/p5727.py#19
+秘卷,通用,5729,雪地战靴,本体,攻击方乘算,-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5729.py#30
+秘卷,通用,5730,忍者无敌,PassiveAddState 行18 → 1102,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1102.py#25
+秘卷,通用,5730,忍者无敌,PassiveAddState 行22 → 1354,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1354.py#26
+秘卷,通用,5732,银质徽章,PassiveAddTargetState 行32 → 1364,属性比例,+50%,角色 / RShield,StateActAction,CommonChangeAttr,state/st1364.py#16
+秘卷,通用,5734,灵猫九命,本体,抗性,-100%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,Action1,CommonModifyDamResistance,relic/p5734.py#20
+秘卷,通用,5734,灵猫九命,本体,抗性,-100%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,Action2,CommonModifyDamResistance,relic/p5734.py#25
+秘卷,通用,5735,魔术弹夹,PassiveCBAddState 行42 → 1397,受击方加算,+30%,武器,CallBack0,EventChangeDamFactor,state/st1397.py#21
+秘卷,通用,5738,厄运诅咒,本体,属性比例,-75%,角色 / HPMax,Action1,CommonChangeAttr,relic/p5738.py#19
+秘卷,通用,5738,厄运诅咒,本体,攻击方加算,+75%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5738.py#28
+秘卷,通用,5740,元素汇流,PassiveAddState 行18 → 1101,攻击方加算,动态（Func404）,元素,CallBack0,EventChangeDamFactor,state/st1101.py#25
+秘卷,通用,5740,元素汇流,PassiveAddState 行22 → 1365,攻击方加算,+15%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1365.py#25
+秘卷,通用,5742,生命之源,PassiveAddState 行51 → 1379,属性定值,动态（Func404）,角色 / HPMax,CallBack0,CommonChangeAttr,state/st1379.py#22
+秘卷,通用,5743,随风而动,PassiveCBAddState 行30 → 1127,抗性,动态（Func403）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1127.py#17
+秘卷,通用,5743,随风而动,PassiveCBAddState 行43 → 1381,抗性,动态（Func403）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1381.py#17
+秘卷,通用,5743,随风而动,PassiveCBAddState 行43 → 1381,攻击方加算,动态（Func403）,未限类型,CallBack1,EventChangeDamFactor,state/st1381.py#22
+秘卷,通用,5744,为所欲为,本体,攻击方加算,动态（Func207）,武器,DoCallBackAction0,EventChangeDamFactor,relic/p5744.py#38
+秘卷,通用,5744,为所欲为,本体,攻击方加算,动态（Func207）,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5744.py#42
+秘卷,通用,5745,坚如磐石,PassiveCBAddState 行30 → 1128,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1128.py#20
+秘卷,通用,5745,坚如磐石,PassiveAddState 行39 → 1398,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1398.py#25
+秘卷,通用,5745,坚如磐石,PassiveCBAddState 行52 → 1463,攻击方加算,+80%,未限类型,CallBack0,EventChangeDamFactor,state/st1463.py#20
+秘卷,通用,5746,愈挫愈坚,本体,抗性,动态（Func379）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction0,CommonModifyDamResistance,relic/p5746.py#31
+秘卷,通用,5746,愈挫愈坚,本体,抗性,动态（Func558）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction1,CommonModifyDamResistance,relic/p5746.py#35
+秘卷,通用,5752,电磁线圈,PassiveAddState 行22 → 32953,基础攻击定值,动态（Func223）,技能1623 / Att,StateActAction,CommonChangePerformAttr,state/st32953.py#19
+秘卷,通用,5752,电磁线圈,PassiveAddState 行22 → 32953,基础攻击定值,动态（Func223）,技能1623 / Att,CallBack0,CommonChangePerformAttr,state/st32953.py#29
+秘卷,通用,5752,电磁线圈,PassiveAddState 行22 → 32953,属性定值,15,技能1623 / Radius,CallBack1,CommonChangePerformAttr,state/st32953.py#36
+秘卷,通用,5754,异能神速,PassiveAddState 行17 → 1130,属性比例,动态（Func405、Func314）,角色 / MoveSpeed,DelayAction,CommonChangeAttr,state/st1130.py#17
+秘卷,通用,5754,异能神速,PassiveAddState 行21 → 1390,属性比例,动态（Func304）,角色 / MoveSpeed,DelayAction,CommonChangeAttr,state/st1390.py#17
+秘卷,通用,5756,投币攻击,本体,技能记录加算,+60%,武器,DoCallBackAction3,PassiveCBChangeSkillDamFactor,relic/p5756.py#38
+秘卷,通用,5756,投币攻击,PassiveAddState 行18 → 1429,幸运率,30 个百分点,需幸运字段,CallBack5,EventCBChangeLuckyHit,state/st1429.py#61
+秘卷,通用,5759,凌空打击,本体,攻击方加算,+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5759.py#29
+秘卷,通用,5759,凌空打击,本体,受击方乘算,-90%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5759.py#34
+秘卷,通用,5760,高级跑鞋,本体,属性比例,-50%,技能1310 / ColdTime,Action1,CommonChangePerformAttr,relic/p5760.py#17
+秘卷,通用,5760,高级跑鞋,本体,属性比例,-50%,技能1310 / ColdTime,Action2,CommonChangePerformAttr,relic/p5760.py#21
+秘卷,通用,5761,推进装置,本体,属性定值,2,技能1310 / MaxCover,Action1,CommonChangePerformAttr,relic/p5761.py#17
+秘卷,通用,5761,推进装置,本体,属性定值,2,技能1310 / MaxCover,Action2,CommonChangePerformAttr,relic/p5761.py#21
+秘卷,通用,5761,推进装置,PassiveAddState 行22 → 1416,属性定值,3,技能1310 / Radius,StateActAction,CommonChangePerformAttr,state/st1416.py#16
+秘卷,通用,5761,推进装置,PassiveAddState 行22 → 1416,属性定值,3,技能1310 / AttDistance,StateActAction,CommonChangePerformAttr,state/st1416.py#17
+秘卷,通用,5765,战场老兵,PassiveAddState 行18 → 1139,属性定值,动态（Func404）,角色 / HPMax,StateCountAction,CommonChangeAttr,state/st1139.py#21
+秘卷,通用,5765,战场老兵,PassiveAddState 行30 → 1350,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st1350.py#21
+秘卷,通用,5765,战场老兵,PassiveAddState 行30 → 1350,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st1350.py#22
+秘卷,通用,5766,精英杀手,PassiveAddState 行29 → 1138,攻击方加算,+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1138.py#21
+秘卷,通用,5767,随缘枪法,本体,幸运率,20 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5767.py#26
+秘卷,通用,5767,随缘枪法,本体,攻击方加算,-20%,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5767.py#31
+秘卷,通用,5767,随缘枪法,本体,幸运率,20 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,relic/p5767.py#35
+秘卷,通用,5768,元素折磨,本体,幸运率,20 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5768.py#28
+秘卷,通用,5768,元素折磨,本体,幸运率,20 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,relic/p5768.py#35
+秘卷,通用,5770,疾速追杀,PassiveAddTargetState 行28 → 1141,幸运率,50 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1141.py#20
+秘卷,通用,5771,狂战之魂,本体,幸运率,动态（Func306） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5771.py#26
+秘卷,通用,5771,狂战之魂,本体,幸运率,动态（Func304） 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,relic/p5771.py#30
+秘卷,通用,5772,无情打击,本体,幸运率,50 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5772.py#27
+秘卷,通用,5772,无情打击,本体,幸运率,-50 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5772.py#29
+秘卷,通用,5772,无情打击,本体,暴击倍率,比例 +0% 后加 5000,需暴击字段，定值按万分制,DoCallBackAction1,EventChangeDamCrazyEff,relic/p5772.py#34
+秘卷,通用,5772,无情打击,本体,幸运率,50 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,relic/p5772.py#39
+秘卷,通用,5773,强化蛋壳,本体,抗性,+15%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction0,CommonModifyDamResistance,relic/p5773.py#44
+秘卷,通用,5773,强化蛋壳,本体,抗性,-15%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction0,CommonModifyDamResistance,relic/p5773.py#52
+秘卷,通用,5773,强化蛋壳,本体,抗性,+15%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction1,CommonModifyDamResistance,relic/p5773.py#65
+秘卷,通用,5773,强化蛋壳,本体,抗性,+0%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction1,CommonModifyDamResistance,relic/p5773.py#73
+秘卷,通用,5773,强化蛋壳,本体,抗性,+15%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction2,CommonModifyDamResistance,relic/p5773.py#84
+秘卷,通用,5774,战术优势,PassiveAddTargetState 行27 → 1142,属性比例,+40%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1142.py#16
+秘卷,通用,5774,战术优势,PassiveAddTargetState 行33 → 1470,属性比例,+40%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1470.py#16
+秘卷,通用,5774,战术优势,PassiveAddTargetState 行33 → 1470,属性比例,+40%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st1470.py#17
+秘卷,通用,5777,鸵鸟骑士,本体,属性比例,+50%,角色 / MoveSpeed,Action1,CommonChangeAttr,relic/p5777.py#17
+秘卷,通用,5777,鸵鸟骑士,本体,属性比例,+300%,技能1310 / ColdTime,Action1,CommonChangePerformAttr,relic/p5777.py#18
+秘卷,通用,5777,鸵鸟骑士,本体,属性比例,+60%,角色 / MoveSpeed,Action2,CommonChangeAttr,relic/p5777.py#22
+秘卷,通用,5779,火焰之环,PassiveAddState 行24 → 32951,基础攻击定值,动态（Func223）,技能1631 / Att,StateActAction,CommonChangePerformAttr,state/st32951.py#17
+秘卷,通用,5779,火焰之环,PassiveAddState 行24 → 32951,基础攻击定值,动态（Func223）,技能1631 / Att,CallBack0,CommonChangePerformAttr,state/st32951.py#27
+秘卷,通用,5779,火焰之环,PassiveAddState 行24 → 32951,属性定值,15,技能1631 / Radius,CallBack1,CommonChangePerformAttr,state/st32951.py#34
+秘卷,通用,5780,腐蚀领域,PassiveAddState 行22 → 32952,基础攻击定值,动态（Func223）,技能1627 / Att,StateActAction,CommonChangePerformAttr,state/st32952.py#19
+秘卷,通用,5780,腐蚀领域,PassiveAddState 行22 → 32952,基础攻击定值,动态（Func223）,技能1627 / Att,CallBack0,CommonChangePerformAttr,state/st32952.py#29
+秘卷,通用,5780,腐蚀领域,PassiveAddState 行22 → 32952,属性定值,15,技能1627 / Radius,CallBack1,CommonChangePerformAttr,state/st32952.py#36
+秘卷,通用,5781,火焰碎片,本体,攻击方加算,+50%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5781.py#32
+秘卷,通用,5781,火焰碎片,本体,攻击方加算,+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5781.py#34
+秘卷,通用,5781,火焰碎片,本体,攻击方加算,+75%,元素,DoCallBackAction2,EventChangeDamFactor,relic/p5781.py#41
+秘卷,通用,5782,雷电碎片,本体,攻击方加算,+50%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5782.py#32
+秘卷,通用,5782,雷电碎片,本体,攻击方加算,+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5782.py#34
+秘卷,通用,5782,雷电碎片,本体,攻击方加算,+75%,元素,DoCallBackAction2,EventChangeDamFactor,relic/p5782.py#41
+秘卷,通用,5783,腐蚀碎片,本体,攻击方加算,+50%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5783.py#34
+秘卷,通用,5783,腐蚀碎片,本体,攻击方加算,+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5783.py#36
+秘卷,通用,5783,腐蚀碎片,本体,攻击方加算,+75%,元素,DoCallBackAction2,EventChangeDamFactor,relic/p5783.py#43
+秘卷,通用,5785,噬邪法剑,PassiveCBAddState 行53 → 1499,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st1499.py#22
+秘卷,通用,5785,噬邪法剑,PassiveCBAddState 行53 → 1499,攻击方加算,动态（Func404）,技能,CallBack1,EventChangeDamFactor,state/st1499.py#26
+秘卷,通用,5785,噬邪法剑,PassiveCBAddState 行77 → 1500,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st1500.py#22
+秘卷,通用,5785,噬邪法剑,PassiveCBAddState 行77 → 1500,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1500.py#23
+秘卷,通用,5785,噬邪法剑,PassiveCBAddState 行77 → 1500,攻击方加算,动态（Func404）,技能,CallBack1,EventChangeDamFactor,state/st1500.py#27
+秘卷,通用,5786,勃勃生机,PassiveCBAddState 行33 → 1168,攻击方乘算,+75%,武器,CallBack0,EventChangeDamFactor,state/st1168.py#20
+秘卷,通用,5786,勃勃生机,PassiveCBAddState 行46 → 1811,攻击方乘算,+75%,武器,CallBack1,EventChangeDamFactor,state/st1811.py#27
+秘卷,通用,5790,事功各半,本体,技能记录乘算,+100%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,relic/p5790.py#34
+秘卷,通用,5790,事功各半,本体,技能记录乘算,+100%,技能,DoCallBackAction3,PassiveCBChangeSkillDamFactor,relic/p5790.py#46
+秘卷,通用,5790,事功各半,本体,技能记录乘算,+100%,技能,DoCallBackAction6,PassiveCBChangeSkillDamFactor,relic/p5790.py#54
+秘卷,通用,5790,事功各半,本体,技能记录乘算,+100%,技能,DoCallBackAction7,PassiveCBChangeSkillDamFactor,relic/p5790.py#62
+秘卷,通用,5791,无情连击,PassiveAddTargetState 行64 → 1190,攻击方加算,+15%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1190.py#26
+秘卷,通用,5792,快速装填,PassiveCBAddState 行37 → 1396,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1396.py#25
+秘卷,通用,5795,火焰狂热,PassiveAddTargetState 行44 → 20026,另段或分摊,需另算,EventTargetDamage,CallBack0,EventTargetDamage,state/st20026.py#34
+秘卷,通用,5795,火焰狂热,PassiveAddTargetState 行44 → 20026,另段或分摊,需另算,EventTargetDamage,CallBack1,EventTargetDamage,state/st20026.py#41
+秘卷,通用,5796,腐蚀狂热,本体,属性比例,+40%,角色 / MoveSpeed,Action2,CommonChangeAttr,relic/p5796.py#25
+秘卷,通用,5796,腐蚀狂热,本体,抗性,+10%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,Action2,CommonModifyDamResistance,relic/p5796.py#26
+秘卷,通用,5796,腐蚀狂热,本体,抗性,+10%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction5,CommonModifyDamResistance,relic/p5796.py#62
+秘卷,通用,5796,腐蚀狂热,PassiveAddFollowState 行48 → 1200,属性比例,+40%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1200.py#16
+秘卷,通用,5796,腐蚀狂热,PassiveAddFollowState 行49 → 1237,抗性,+10%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1237.py#16
+秘卷,通用,5797,雷电狂热,本体,攻击方加算,+75%,元素,DoCallBackAction1,EventChangeDamFactor,relic/p5797.py#40
+秘卷,通用,5797,雷电狂热,本体,攻击方加算,+75%,元素,DoCallBackAction3,EventChangeDamFactor,relic/p5797.py#54
+秘卷,通用,5797,雷电狂热,PassiveAddTargetState 行48 → 20028,受击方加算,动态（Func417）,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#26
+秘卷,通用,5797,雷电狂热,PassiveAddTargetState 行48 → 20028,受击方加算,动态（Func417）,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#30
+秘卷,通用,5799,背水之战,PassiveCBAddState 行87 → 1330,攻击方加算,+50%,武器,CallBack0,EventChangeDamFactor,state/st1330.py#21
+秘卷,通用,5799,背水之战,PassiveAddState 行95 → 1331,攻击方加算,+50%,武器,CallBack0,EventChangeDamFactor,state/st1331.py#21
+秘卷,通用,5803,穿云神箭,本体,攻击方加算,动态（Func322）,武器,DoCallBackAction0,EventChangeDamFactor,relic/p5803.py#26
+秘卷,通用,5803,穿云神箭,本体,攻击方加算,动态（Func322）,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5803.py#30
+秘卷,通用,5804,腐化驱动,PassiveCBAddState 行35 → 1203,属性比例,+20%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1203.py#16
+秘卷,通用,5804,腐化驱动,PassiveCBAddState 行47 → 1481,属性比例,+40%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1481.py#16
+秘卷,通用,5805,惺惺相惜,PassiveAddState 行23 → 1224,抗性,+5%×状态层数,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1224.py#21
+秘卷,通用,5805,惺惺相惜,PassiveAddState 行23 → 1224,攻击方加算,+15%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1224.py#25
+秘卷,通用,5807,极速支援,PassiveCBAddState 行30 → 1223,攻击方加算,+15%,武器,CallBack0,EventChangeDamFactor,state/st1223.py#20
+秘卷,通用,5807,极速支援,PassiveAddTargetState 行41 → 1236,攻击方加算,+15%,武器,CallBack0,EventChangeDamFactor,state/st1236.py#20
+秘卷,通用,5807,极速支援,PassiveCBAddState 行50 → 1482,攻击方加算,+30%,武器,CallBack0,EventChangeDamFactor,state/st1482.py#21
+秘卷,通用,5807,极速支援,PassiveCBAddState 行50 → 1482,攻击方加算,+30%,技能,CallBack1,EventChangeDamFactor,state/st1482.py#25
+秘卷,通用,5807,极速支援,PassiveAddTargetState 行61 → 1483,攻击方加算,+30%,武器,CallBack0,EventChangeDamFactor,state/st1483.py#21
+秘卷,通用,5807,极速支援,PassiveAddTargetState 行61 → 1483,攻击方加算,+30%,技能,CallBack1,EventChangeDamFactor,state/st1483.py#25
+秘卷,通用,5811,能力透支,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,relic/p5811.py#31
+秘卷,通用,5811,能力透支,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5811.py#44
+秘卷,通用,5811,能力透支,PassiveAddTargetState 行51 → 1410,攻击方加算,动态（Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st1410.py#22
+秘卷,通用,5812,储能核心,本体,属性定值,1,主技能 / MaxCover,Action1,CommonChangeCareerPerformAttr,relic/p5812.py#17
+秘卷,通用,5812,储能核心,本体,属性比例,+30%,主技能 / ColdTime,Action1,CommonChangeCareerPerformAttr,relic/p5812.py#18
+秘卷,通用,5812,储能核心,本体,属性定值,2,主技能 / MaxCover,Action2,CommonChangeCareerPerformAttr,relic/p5812.py#23
+秘卷,通用,5812,储能核心,本体,属性定值,1,主技能 / MaxCover,DoCallBackAction0,CommonChangeCareerPerformAttr,relic/p5812.py#28
+秘卷,通用,5812,储能核心,本体,属性比例,+30%,主技能 / ColdTime,DoCallBackAction0,CommonChangeCareerPerformAttr,relic/p5812.py#29
+秘卷,通用,5812,储能核心,本体,属性定值,2,主技能 / MaxCover,DoCallBackAction1,CommonChangeCareerPerformAttr,relic/p5812.py#33
+秘卷,通用,5813,蓄能草鞋,PassiveAddTargetState 行37 → 1234,技能记录加算,+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1234.py#23
+秘卷,通用,5813,蓄能草鞋,PassiveAddTargetState 行47 → 1411,技能记录加算,+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1411.py#23
+秘卷,通用,5814,积水成渊,PassiveAddTargetState 行38 → 1235,技能记录加算,+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1235.py#23
+秘卷,通用,5814,积水成渊,PassiveAddTargetState 行49 → 1412,技能记录加算,+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1412.py#23
+秘卷,通用,5815,孤狼只影,PassiveAddState 行17 → 1238,幸运率,25 个百分点,需幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1238.py#36
+秘卷,通用,5815,孤狼只影,PassiveAddState 行17 → 1238,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1238.py#38
+秘卷,通用,5815,孤狼只影,PassiveAddState 行21 → 1484,幸运率,50 个百分点,需幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1484.py#36
+秘卷,通用,5815,孤狼只影,PassiveAddState 行21 → 1484,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1484.py#38
+秘卷,通用,5816,余弹之辉,本体,攻击方加算,动态（Func303、Func505）,武器,DoCallBackAction0,EventChangeDamFactor,relic/p5816.py#28
+秘卷,通用,5817,备弹之光,本体,幸运率,25 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5817.py#27
+秘卷,通用,5817,备弹之光,PassiveAddState 行18 → 1269,幸运率,25 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1269.py#31
+秘卷,通用,5819,战术周旋,PassiveCBAddState 行41 → 1268,抗性,+20%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1268.py#17
+秘卷,通用,5819,战术周旋,PassiveCBAddState 行41 → 1268,属性比例,+30%,角色 / MoveSpeed,CallBack0,CommonChangeAttr,state/st1268.py#25
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行52 → 1346,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st1346.py#17
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行52 → 1346,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st1346.py#18
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行55 → 1347,幸运率,15 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1347.py#20
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行81 → 1492,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st1492.py#17
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行81 → 1492,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st1492.py#18
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行81 → 1492,属性定值,动态（Func404）,角色 / HPMax,StateCountAction,CommonChangeAttr,state/st1492.py#19
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行84 → 1493,属性比例,-30%,主技能 / ColdTime,StateActAction,CommonChangeCareerPerformAttr,state/st1493.py#17
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行84 → 1493,属性比例,-30%,技能1310 / ColdTime,StateActAction,CommonChangePerformAttr,state/st1493.py#18
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行84 → 1493,幸运率,30 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1493.py#23
+秘卷,通用,5824,亦正亦邪,PassiveCBAddState 行84 → 1493,属性比例,-30%,主技能 / ColdTime,CallBack1,CommonChangeCareerPerformAttr,state/st1493.py#28
+秘卷,通用,5825,石化皮肤,本体,抗性,+30%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,Action2,CommonModifyDamResistance,relic/p5825.py#21
+秘卷,通用,5825,石化皮肤,PassiveCBAddState 行25 → 1399,抗性,+30%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1399.py#16
+秘卷,通用,5827,灵蕴宝典,本体,攻击方加算,+120%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5827.py#28
+秘卷,通用,5827,灵蕴宝典,本体,攻击方加算,动态（Func222）,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5827.py#32
+秘卷,通用,5828,元素弹夹,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,relic/p5828.py#31
+秘卷,通用,5828,元素弹夹,本体,另段或分摊,需另算,EventTargetSputterDamage,DoCallBackAction1,EventTargetSputterDamage,relic/p5828.py#37
+秘卷,通用,5828,元素弹夹,本体,另段或分摊,需另算,EventTargetSputterDamage,DoCallBackAction2,EventTargetSputterDamage,relic/p5828.py#46
+秘卷,通用,5829,合理幸运,本体,幸运率,80 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5829.py#25
+秘卷,通用,5829,合理幸运,本体,幸运率,80 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,relic/p5829.py#30
+秘卷,通用,5831,涌能护盾,本体,属性比例,-50%,角色 / RShield,Action1,CommonChangeAttr,relic/p5831.py#19
+秘卷,通用,5831,涌能护盾,本体,属性比例,-25%,角色 / RShield,Action2,CommonChangeAttr,relic/p5831.py#25
+秘卷,通用,5832,防弹痂壳,PassiveAddState 行37 → 1425,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st1425.py#18
+秘卷,通用,5832,防弹痂壳,PassiveAddState 行37 → 1425,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st1425.py#20
+秘卷,通用,5835,意外过载,本体,攻击方乘算,+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5835.py#28
+秘卷,通用,5835,意外过载,本体,攻击方乘算,+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5835.py#35
+秘卷,通用,5835,意外过载,本体,攻击方乘算,+100%,未限类型,DoCallBackAction3,EventChangeDamFactor,relic/p5835.py#44
+秘卷,通用,5835,意外过载,本体,攻击方乘算,+200%,未限类型,DoCallBackAction4,EventChangeDamFactor,relic/p5835.py#48
+秘卷,通用,5836,趁其不备,本体,攻击方加算,+45%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5836.py#29
+秘卷,通用,5836,趁其不备,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5836.py#33
+秘卷,通用,5837,重型法师,本体,攻击方加算,动态（Func304）,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5837.py#28
+秘卷,通用,5837,重型法师,本体,攻击方加算,动态（Func304）,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5837.py#32
+秘卷,通用,5838,睚眦必报,本体,攻击方加算,+80%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5838.py#42
+秘卷,通用,5838,睚眦必报,本体,攻击方加算,+40%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5838.py#44
+秘卷,通用,5838,睚眦必报,PassiveCBAddState 行26 → 1418,攻击方加算,+40%,未限类型,CallBack0,EventChangeDamFactor,state/st1418.py#20
+秘卷,通用,5843,陈年沙漏,本体,属性比例,-50%,主技能 / ColdTime,Action1,CommonChangeCareerPerformAttr,relic/p5843.py#17
+秘卷,通用,5843,陈年沙漏,本体,属性比例,-50%,主技能 / ColdTime,Action2,CommonChangeCareerPerformAttr,relic/p5843.py#23
+秘卷,通用,5843,陈年沙漏,本体,属性比例,-50%,主技能 / ColdTime,DoCallBackAction0,CommonChangeCareerPerformAttr,relic/p5843.py#28
+秘卷,通用,5847,事不过三,本体,攻击方加算,+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5847.py#40
+秘卷,通用,5848,琉璃瞄具,PassiveAddState 行18 → 1530,属性定值,15000,武器 / CrazyEff,StateActAction,CommonChangeWeaponAttr,state/st1530.py#17
+秘卷,通用,5848,琉璃瞄具,PassiveAddState 行18 → 1530,属性定值,15000,武器 / CrazyEff,StateActAction,CommonChangeWeaponAttr,state/st1530.py#18
+秘卷,通用,5849,理性消费,PassiveAddState 行18 → 1531,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1531.py#25
+秘卷,通用,5849,理性消费,PassiveAddState 行33 → 1556,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1556.py#27
+秘卷,通用,5850,挥金如土,PassiveAddState 行17 → 1532,攻击方加算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1532.py#36
+秘卷,通用,5850,挥金如土,PassiveAddState 行21 → 1557,攻击方加算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1557.py#30
+秘卷,通用,5851,铁索连环,本体,另段或分摊,需另算,EventTargetShareDamage,DoCallBackAction0,EventTargetShareDamage,relic/p5851.py#34
+秘卷,通用,5851,铁索连环,本体,受击方乘算,-30%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5851.py#36
+秘卷,通用,5851,铁索连环,本体,受击方乘算,-100%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5851.py#42
+秘卷,通用,5851,铁索连环,本体,另段或分摊,需另算,EventTargetShareDamage,DoCallBackAction2,EventTargetShareDamage,relic/p5851.py#49
+秘卷,通用,5851,铁索连环,本体,受击方乘算,-30%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5851.py#51
+秘卷,通用,5851,铁索连环,PassiveAddState 行23 → 1809,抗性,((StateGetSelfCount(…)*500)+2500),DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1809.py#25
+秘卷,通用,5851,铁索连环,PassiveAddState 行23 → 1809,抗性,((StateGetSelfCount(…)*500)+2500),DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1809.py#32
+秘卷,通用,5851,铁索连环,PassiveAddState 行23 → 1809,抗性,((StateGetSelfCount(…)*500)+2500),DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1809.py#36
+秘卷,通用,5852,标准弹丸,本体,攻击方加算,动态（Func648）,武器,DoCallBackAction2,EventChangeDamFactor,relic/p5852.py#43
+秘卷,通用,5852,标准弹丸,本体,幸运率,(GetBulletUseByType(…)*30) 个百分点,需幸运字段,DoCallBackAction5,EventCBChangeLuckyHit,relic/p5852.py#61
+秘卷,通用,5852,标准弹丸,本体,攻击方加算,(GetBulletUseByType(…)*3000),武器,DoCallBackAction5,EventChangeDamFactor,relic/p5852.py#62
+秘卷,通用,5852,标准弹丸,本体,暴击倍率,比例 +0% 后加 (GetBulletUseByType(…)*5000),需暴击字段，定值按万分制,DoCallBackAction6,EventChangeDamCrazyEff,relic/p5852.py#67
+秘卷,通用,5853,大号弹丸,本体,暴击倍率,比例 +0% 后加 动态（Func648）,需暴击字段，定值按万分制,DoCallBackAction2,EventChangeDamCrazyEff,relic/p5853.py#40
+秘卷,通用,5853,大号弹丸,本体,幸运率,(GetBulletUseByType(…)*30) 个百分点,需幸运字段,DoCallBackAction5,EventCBChangeLuckyHit,relic/p5853.py#55
+秘卷,通用,5853,大号弹丸,本体,暴击倍率,比例 +0% 后加 (GetBulletUseByType(…)*5000),需暴击字段，定值按万分制,DoCallBackAction6,EventChangeDamCrazyEff,relic/p5853.py#60
+秘卷,通用,5854,特种弹丸,本体,幸运率,动态（Func648） 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,relic/p5854.py#40
+秘卷,通用,5854,特种弹丸,本体,幸运率,(GetBulletUseByType(…)*12) 个百分点,需幸运字段,DoCallBackAction5,EventCBChangeLuckyHit,relic/p5854.py#55
+秘卷,通用,5854,特种弹丸,本体,暴击倍率,比例 +0% 后加 (GetBulletUseByType(…)*5000),需暴击字段，定值按万分制,DoCallBackAction6,EventChangeDamCrazyEff,relic/p5854.py#60
+秘卷,通用,5855,心意相通,本体,基础攻击比例,动态（Func239）,武器 / Att,DoCallBackAction0,EventCBChangeAllWeaponAttr,relic/p5855.py#39
+秘卷,通用,5855,心意相通,本体,基础攻击比例,动态（Func239）,武器 / Att,DoCallBackAction1,EventCBChangeAllWeaponAttr,relic/p5855.py#44
+秘卷,通用,5855,心意相通,本体,基础攻击比例,动态（Func239）,武器 / Att,DoCallBackAction2,EventCBChangeAllWeaponAttr,relic/p5855.py#49
+秘卷,通用,5855,心意相通,本体,属性定值,动态（Func239）,武器 / LuckyHit,DoCallBackAction2,EventCBChangeAllWeaponAttr,relic/p5855.py#50
+秘卷,通用,5855,心意相通,本体,属性定值,动态（Func239）,武器 / CrazyEff,DoCallBackAction2,EventCBChangeAllWeaponAttr,relic/p5855.py#51
+秘卷,通用,5855,心意相通,本体,基础攻击比例,动态（Func239）,武器 / Att,DoCallBackAction3,EventCBChangeAllWeaponAttr,relic/p5855.py#56
+秘卷,通用,5855,心意相通,本体,属性定值,动态（Func239）,武器 / LuckyHit,DoCallBackAction3,EventCBChangeAllWeaponAttr,relic/p5855.py#57
+秘卷,通用,5855,心意相通,本体,属性定值,动态（Func239）,武器 / CrazyEff,DoCallBackAction3,EventCBChangeAllWeaponAttr,relic/p5855.py#58
+秘卷,通用,5855,心意相通,本体,基础攻击比例,动态（Func239）,武器 / Att,DoCallBackAction4,EventCBChangeAllWeaponAttr,relic/p5855.py#65
+秘卷,通用,5855,心意相通,本体,基础攻击比例,动态（Func239）,武器 / Att,DoCallBackAction5,EventCBChangeAllWeaponAttr,relic/p5855.py#73
+秘卷,通用,5855,心意相通,本体,属性定值,动态（Func239）,武器 / LuckyHit,DoCallBackAction5,EventCBChangeAllWeaponAttr,relic/p5855.py#74
+秘卷,通用,5855,心意相通,本体,属性定值,动态（Func239）,武器 / CrazyEff,DoCallBackAction5,EventCBChangeAllWeaponAttr,relic/p5855.py#75
+秘卷,通用,5856,涅槃之力,PassiveCBAddState 行34 → 1794,另段或分摊,需另算,EventTargetDamage,CallBack1,EventTargetDamage,state/st1794.py#38
+秘卷,通用,5856,涅槃之力,PassiveAddTargetState 行36 → 1793,属性比例,+15%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1793.py#16
+秘卷,通用,5856,涅槃之力,PassiveAddTargetState 行36 → 1793,属性比例,-30%,角色 / SaveTime,StateActAction,CommonChangeAttr,state/st1793.py#17
+秘卷,通用,5857,顺水推舟,PassiveAddTargetState 行28 → 1789,攻击方加算,(StateGetSelfCount(…)*1000),武器,CallBack5,EventChangeDamFactor,state/st1789.py#39
+秘卷,通用,5857,顺水推舟,PassiveAddTargetState 行35 → 1800,攻击方加算,(StateGetSelfCount(…)*1000),武器,CallBack5,EventChangeDamFactor,state/st1800.py#39
+秘卷,通用,5858,水满则溢,PassiveCBAddState 行35 → 1801,攻击方加算,+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1801.py#21
+秘卷,通用,5862,破法子弹,本体,攻击方加算,+40%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5862.py#42
+秘卷,通用,5862,破法子弹,本体,攻击方加算,+40%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5862.py#49
+秘卷,通用,5862,破法子弹,PassiveAddTargetState 行71 → 1782,受击方加算,+40%,未限类型,CallBack0,EventChangeDamFactor,state/st1782.py#22
+秘卷,通用,5865,殊途同归,PassiveAddState 行19 → 1785,攻击方加算,+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1785.py#37
+秘卷,通用,5865,殊途同归,PassiveAddState 行19 → 1785,攻击方加算,-25%,未限类型,CallBack0,EventChangeDamFactor,state/st1785.py#41
+秘卷,通用,5865,殊途同归,PassiveAddState 行19 → 1785,攻击方加算,+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1785.py#45
+秘卷,通用,5865,殊途同归,PassiveAddState 行19 → 1785,攻击方加算,-20%,未限类型,CallBack4,EventChangeDamFactor,state/st1785.py#55
+秘卷,通用,5865,殊途同归,PassiveAddState 行19 → 1785,攻击方加算,+40%,未限类型,CallBack4,EventChangeDamFactor,state/st1785.py#59
+秘卷,通用,5865,殊途同归,PassiveAddState 行19 → 1785,攻击方加算,+80%,未限类型,CallBack4,EventChangeDamFactor,state/st1785.py#63
+秘卷,通用,5865,殊途同归,PassiveAddState 行68 → 1807,攻击方加算,+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1807.py#21
+秘卷,通用,5865,殊途同归,PassiveAddState 行59 → 1806,攻击方加算,+80%,未限类型,CallBack0,EventChangeDamFactor,state/st1806.py#20
+秘卷,通用,5867,神兵聚能,PassiveAddState 行17 → 1874,攻击方加算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1874.py#34
+秘卷,通用,5867,神兵聚能,PassiveAddState 行21 → 1883,攻击方加算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1883.py#36
+秘卷,通用,5869,趁势而为,PassiveCBAddState 行30 → 1878,攻击方加算,动态（Func437）,技能,CallBack0,EventChangeDamFactor,state/st1878.py#24
+秘卷,通用,5869,趁势而为,PassiveCBAddState 行39 → 1884,攻击方加算,动态（Func437）,技能,CallBack0,EventChangeDamFactor,state/st1884.py#24
+秘卷,通用,5876,有始有终,PassiveCBAddState 行51 → 1873,攻击方加算,+40%,武器,CallBack0,EventChangeDamFactor,state/st1873.py#20
+秘卷,通用,5876,有始有终,PassiveCBAddState 行56 → 1885,攻击方加算,+60%,武器,CallBack0,EventChangeDamFactor,state/st1885.py#20
+秘卷,通用,5878,见机行事,本体,技能记录加算,+60%,技能,DoCallBackAction5,PassiveCBChangeSkillDamFactor,relic/p5878.py#47
+秘卷,通用,5878,见机行事,本体,技能记录加算,+100%,技能,DoCallBackAction6,PassiveCBChangeSkillDamFactor,relic/p5878.py#52
+秘卷,通用,5880,愈行愈速,PassiveAddState 行23 → 32373,属性比例,动态（Func429、Func404）,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st32373.py#26
+秘卷,通用,5880,愈行愈速,PassiveAddState 行23 → 32373,属性比例,+0.5%×状态层数,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st32373.py#29
+秘卷,通用,5882,熔炉赐福,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5882.py#55
+秘卷,通用,5882,熔炉赐福,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5882.py#59
+秘卷,通用,5884,争分夺秒,PassiveCBAddState 行53 → 32404,属性比例,-40%,主技能 / ColdTime,StateActAction,CommonChangeCareerPerformAttr,state/st32404.py#17
+秘卷,通用,5884,争分夺秒,PassiveCBAddState 行53 → 32404,属性比例,+40%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32404.py#18
+秘卷,通用,5884,争分夺秒,PassiveCBAddState 行53 → 32404,属性比例,+20%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st32404.py#21
+秘卷,通用,5884,争分夺秒,PassiveCBAddState 行53 → 32404,属性比例,+40%,武器 / AttSpeed,CallBack0,CommonChangeWeaponAttr,state/st32404.py#27
+秘卷,通用,5896,灵巧作战,PassiveAddState 行28 → 1918,属性定值,动态（Func404）,技能1310 / MaxCover,StateCountAction,CommonChangePerformAttr,state/st1918.py#21
+秘卷,通用,5898,元素专精,本体,攻击方加算,动态（Func859、Func410、Func518、Func717）,元素,DoCallBackAction3,CommonChangeBaseDamRatio,relic/p5898.py#48
+秘卷,通用,5898,元素专精,PassiveAddState 行27 → 1924,攻击方加算,动态（Func404、Func429）,元素,StateCountAction,CommonChangeBaseDamRatio,state/st1924.py#24
+秘卷,通用,5898,元素专精,PassiveAddState 行32 → 1926,攻击方加算,动态（Func404、Func429）,元素,StateCountAction,CommonChangeBaseDamRatio,state/st1926.py#24
+秘卷,通用,5898,元素专精,PassiveAddState 行37 → 1925,攻击方加算,动态（Func404、Func429）,元素,StateCountAction,CommonChangeBaseDamRatio,state/st1925.py#24
+秘卷,通用,5909,劣质弹夹,本体,属性比例,-20%,武器 / MaxBullet,Action1,CommonChangeWeaponAttr,relic/p5909.py#17
+秘卷,通用,5909,劣质弹夹,本体,属性比例,-20%,武器 / MaxBullet,Action1,CommonChangeWeaponAttr,relic/p5909.py#18
+秘卷,通用,5909,劣质弹夹,本体,属性比例,-20%,武器 / MaxBullet,DoCallBackAction0,CommonChangeWeaponAttr,relic/p5909.py#23
+秘卷,通用,5909,劣质弹夹,本体,属性比例,-20%,武器 / MaxBullet,DoCallBackAction0,CommonChangeWeaponAttr,relic/p5909.py#24
+秘卷,通用,5920,猫眼瞄具,本体,属性定值,-10000,武器 / CrazyEff,DoCallBackAction0,EventCBChangeAllWeaponAttr,relic/p5920.py#22
+秘卷,通用,5920,猫眼瞄具,本体,属性定值,-10000,武器 / CrazyEff,DoCallBackAction0,EventCBChangeAllWeaponAttr,relic/p5920.py#23
+秘卷,通用,5929,老旧战靴,本体,攻击方加算,+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5929.py#25
+秘卷,通用,5939,破碎子弹,本体,攻击方加算,-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5939.py#24
+秘卷,通用,5946,脆弱之躯,本体,抗性,动态（Func379）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,Action1,CommonModifyDamResistance,relic/p5946.py#20
+秘卷,通用,5946,脆弱之躯,本体,抗性,动态（Func379）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction0,CommonModifyDamResistance,relic/p5946.py#24
+秘卷,通用,5951,突然哑火,本体,攻击方乘算,-100%,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5951.py#25
+秘卷,通用,5951,突然哑火,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5951.py#27
+秘卷,通用,5953,欺软怕硬,本体,攻击方乘算,-30%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5953.py#24
+秘卷,通用,5955,谨慎射击,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5955.py#34
+秘卷,通用,5955,谨慎射击,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5955.py#37
+秘卷,通用,5955,谨慎射击,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction4,EventTargetDamage,relic/p5955.py#47
+秘卷,通用,5955,谨慎射击,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction4,EventTargetDamage,relic/p5955.py#50
+秘卷,通用,5961,误人庸医,本体,属性比例,+30%,角色 / SaveTime,Action1,CommonChangeAttr,relic/p5961.py#17
+秘卷,通用,5968,枷锁缠身,本体,属性比例,-10%,角色 / MoveSpeed,Action1,CommonChangeAttr,relic/p5968.py#18
+秘卷,通用,15901,振奋光环,PassiveAddTargetState 行27 → 1921,属性比例,动态（Func429）,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st1921.py#20
+秘卷,通用,15901,振奋光环,PassiveAddTargetState 行27 → 1921,抗性,动态（Func429）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1921.py#21
+秘卷,通用,15902,以退为进,PassiveAddState 行25 → 1922,受击方乘算,动态（Func429）,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st1922.py#18
+觉醒,獒乌,2045,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2045.py#37
+觉醒,獒乌,2045,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2045.py#43
+觉醒,獒乌,2045,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2045.py#50
+觉醒,獒乌,2045,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction3,PassiveCBChangeSkillDamFactor,talent/p2045.py#56
+觉醒,獒乌,2045,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction4,PassiveCBChangeSkillDamFactor,talent/p2045.py#63
+觉醒,獒乌,2045,定点爆破,本体,技能记录乘算,+15%×效果等级+15%,未限类型,DoCallBackAction5,PassiveCBChangeSkillDamFactor,talent/p2045.py#69
+觉醒,獒乌,5002,久经沙场,本体,攻击方加算,动态（Func305）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5002.py#26
+觉醒,獒乌,5002,久经沙场,本体,抗性,动态（Func379）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,DoCallBackAction1,CommonModifyDamResistance,talent/p5002.py#31
+觉醒,獒乌,5003,节奏射击,PassiveAddFollowState 行22 → 32053,技能记录加算,+50%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32053.py#26
+觉醒,獒乌,5401,终末余辉,PassiveCBAddState 行47 → 32314,攻击方加算,+40%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32314.py#22
+觉醒,獒乌,5402,持续火力,PassiveCBAddState 行33 → 32047,攻击方加算,动态（Func520）,武器,CallBack0,EventChangeDamFactor,state/st32047.py#22
+觉醒,獒乌,5402,持续火力,PassiveCBAddState 行33 → 32047,攻击方加算,动态（Func520）,技能,CallBack1,EventChangeDamFactor,state/st32047.py#26
+觉醒,獒乌,5403,肾上腺素,PassiveCBAddState 行33 → 32033,抗性,+5%×状态记录等级+5%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,CallBack0,CommonModifyDamResistance,state/st32033.py#26
+觉醒,獒乌,5405,超频弹夹,本体,属性比例,-20%,武器 / FillTime,Action1,CommonChangeWeaponAttr,talent/p5405.py#20
+觉醒,獒乌,5405,超频弹夹,本体,属性比例,-35%,武器 / FillTime,Action2,CommonChangeWeaponAttr,talent/p5405.py#27
+觉醒,獒乌,5405,超频弹夹,本体,属性比例,-50%,武器 / FillTime,Action3,CommonChangeWeaponAttr,talent/p5405.py#34
+觉醒,獒乌,5405,超频弹夹,本体,属性比例,-20%,武器 / FillTime,DoCallBackAction4,CommonChangeWeaponAttr,talent/p5405.py#51
+觉醒,獒乌,5405,超频弹夹,本体,属性比例,-35%,武器 / FillTime,DoCallBackAction5,CommonChangeWeaponAttr,talent/p5405.py#55
+觉醒,獒乌,5405,超频弹夹,本体,属性比例,-50%,武器 / FillTime,DoCallBackAction6,CommonChangeWeaponAttr,talent/p5405.py#59
+觉醒,獒乌,5405,超频弹夹,PassiveCBAddState 行47 → 32048,攻击方加算,动态（Func402）,武器,CallBack0,EventChangeDamFactor,state/st32048.py#22
+觉醒,獒乌,5405,超频弹夹,PassiveCBAddState 行47 → 32048,攻击方加算,+100%,武器,CallBack0,EventChangeDamFactor,state/st32048.py#24
+觉醒,太子,5004,无距之球,本体,属性比例,-50%,技能1302 / BulletSpeed,Action1,CommonChangePerformAttr,talent/p5004.py#18
+觉醒,太子,5004,无距之球,本体,属性定值,99,技能1302 / Pierce,Action1,CommonChangePerformAttr,talent/p5004.py#19
+觉醒,太子,5004,无距之球,本体,技能记录乘算,+100%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p5004.py#24
+觉醒,太子,5005,毒性爆发,本体,技能记录乘算,+30%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p5005.py#23
+觉醒,太子,5006,源力屏障,本体,属性比例,+500%,角色 / RShield,Action1,CommonChangeAttr,talent/p5006.py#17
+觉醒,太子,5406,火上浇油,PassiveAddState 行37 → 32103,属性比例,+10%×状态记录等级+30%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32103.py#17
+觉醒,太子,5406,火上浇油,PassiveAddState 行37 → 32103,属性比例,+10%×状态记录等级+30%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32103.py#18
+觉醒,太子,5407,元素之怒,本体,攻击方加算,+30%×效果等级,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5407.py#34
+觉醒,太子,5407,元素之怒,本体,攻击方加算,+120%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p5407.py#41
+觉醒,太子,5408,火焰支配,本体,属性定值,100,角色 / FireAbnormalFactor,Action3,CommonChangeAttr,talent/p5408.py#28
+觉醒,太子,5408,火焰支配,本体,攻击方加算,+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p5408.py#33
+觉醒,太子,5409,雷电支配,本体,攻击方加算,+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p5409.py#33
+觉醒,太子,5409,雷电支配,本体,攻击方加算,+120%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p5409.py#40
+觉醒,太子,5409,雷电支配,本体,攻击方加算,+120%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p5409.py#45
+觉醒,太子,5409,雷电支配,本体,攻击方加算,+240%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p5409.py#50
+觉醒,青燕,2219,残羹盛宴,PassiveAddState 行18 → 32730,基础攻击定值,动态（Func404）,技能1411 / Att,StateCountAction,CommonChangePerformAttr,state/st32730.py#22
+觉醒,青燕,2219,残羹盛宴,PassiveAddState 行18 → 32730,技能记录乘算,动态（Func333）,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32730.py#27
+觉醒,青燕,5008,劈山裂海,PassiveAddTargetState 行35 → 1595,属性定值,动态（Func404）,技能1411 / Radius,StateCountAction,CommonChangePerformAttr,state/st1595.py#17
+觉醒,青燕,5008,劈山裂海,PassiveAddTargetState 行35 → 1595,基础攻击比例,+20%×状态层数,技能1411 / Att,StateCountAction,CommonChangePerformAttr,state/st1595.py#18
+觉醒,青燕,5009,蓄势待发,PassiveAddState 行18 → 1596,技能记录加算,+10%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st1596.py#25
+觉醒,青燕,5410,巨神领域,本体,攻击方加算,+40%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5410.py#33
+觉醒,青燕,5410,巨神领域,本体,攻击方加算,+80%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5410.py#40
+觉醒,青燕,5410,巨神领域,本体,攻击方加算,+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p5410.py#47
+觉醒,青燕,5411,子弹风暴,本体,攻击方加算,+30%×效果等级,武器,DoCallBackAction0,EventChangeDamFactor,talent/p5411.py#44
+觉醒,青燕,5411,子弹风暴,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p5411.py#45
+觉醒,青燕,5411,子弹风暴,本体,攻击方加算,+100%,武器,DoCallBackAction2,EventChangeDamFactor,talent/p5411.py#55
+觉醒,青燕,5411,子弹风暴,本体,幸运率,动态（Func308） 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p5411.py#56
+觉醒,青燕,5412,乘势追击,PassiveCBAddState 行109 → 32848,攻击方加算,+60%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32848.py#26
+觉醒,青燕,5412,乘势追击,PassiveCBAddState 行97 → 32847,攻击方加算,+40%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32847.py#26
+觉醒,青燕,5412,乘势追击,PassiveCBAddState 行85 → 32846,攻击方加算,+20%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32846.py#26
+觉醒,青燕,5425,背水一战,PassiveAddTargetState 行83 → 32240,属性比例,动态（Func331）,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32240.py#18
+觉醒,青燕,5425,背水一战,PassiveAddTargetState 行83 → 32240,抗性,动态（Func331）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32240.py#19
+觉醒,青燕,5425,背水一战,PassiveAddTargetState 行83 → 32240,攻击方加算,动态（Func331）,未限类型,CallBack0,EventChangeDamFactor,state/st32240.py#24
+觉醒,青燕,5425,背水一战,PassiveAddTargetState 行89 → 32218,抗性,+20%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32218.py#17
+觉醒,青燕,5425,背水一战,PassiveAddTargetState 行89 → 32218,属性比例,+50%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32218.py#18
+觉醒,青燕,5425,背水一战,PassiveAddTargetState 行89 → 32218,攻击方加算,+100%,未限类型,CallBack0,EventChangeDamFactor,state/st32218.py#23
+觉醒,雷落,5010,耐心猎手,PassiveCBAddState 行21 → 32279,攻击方加算,+100%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32279.py#29
+觉醒,雷落,5010,耐心猎手,PassiveCBAddState 行21 → 32279,技能记录加算,动态（Func336）,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32279.py#42
+觉醒,雷落,5010,耐心猎手,PassiveCBAddState 行21 → 32279,技能记录加算,+100%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32279.py#52
+觉醒,雷落,5010,耐心猎手,PassiveCBAddState 行21 → 32279,另段或分摊,需另算,EventTargetSputterDamage,CallBack2,EventTargetSputterDamage,state/st32279.py#63
+觉醒,雷落,5011,天雷之劫,PassiveCBAddState 行26 → 1597,攻击方加算,动态（Func404）,雷,CallBack0,EventChangeDamFactor,state/st1597.py#21
+觉醒,雷落,5011,天雷之劫,PassiveAddTargetState 行29 → 1598,受击方加算,动态（Func404）,元素类别,CallBack0,EventChangeDamFactor,state/st1598.py#22
+觉醒,雷落,5414,摧神毁志,PassiveAddTargetState 行32 → 32261,受击方乘算,+20%,未限类型,CallBack0,EventChangeDamFactor,state/st32261.py#24
+觉醒,雷落,5414,摧神毁志,PassiveAddTargetState 行32 → 32261,受击方乘算,+10%,未限类型,CallBack0,EventChangeDamFactor,state/st32261.py#27
+觉醒,雷落,5414,摧神毁志,PassiveAddTargetState 行38 → 32262,受击方乘算,+30%,未限类型,CallBack0,EventChangeDamFactor,state/st32262.py#24
+觉醒,雷落,5414,摧神毁志,PassiveAddTargetState 行38 → 32262,受击方乘算,+15%,未限类型,CallBack0,EventChangeDamFactor,state/st32262.py#27
+觉醒,雷落,5414,摧神毁志,PassiveAddTargetState 行44 → 32263,受击方乘算,+40%,未限类型,CallBack0,EventChangeDamFactor,state/st32263.py#23
+觉醒,狂狼,2404,神灵护佑,本体,幸运率,动态（Func433） 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p2404.py#33
+觉醒,狂狼,2404,神灵护佑,本体,幸运率,动态（Func433） 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,talent/p2404.py#38
+觉醒,狂狼,2404,神灵护佑,本体,幸运率,动态（Func433） 个百分点,需幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p2404.py#44
+觉醒,狂狼,2405,以血换血,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,talent/p2405.py#47
+觉醒,狂狼,2405,以血换血,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction5,EventTargetDamage,talent/p2405.py#73
+觉醒,狂狼,2407,强力冲击,本体,攻击方加算,+200%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p2407.py#31
+觉醒,狂狼,2407,强力冲击,本体,攻击方加算,+300%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p2407.py#36
+觉醒,狂狼,2407,强力冲击,本体,攻击方乘算,+100%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p2407.py#36
+觉醒,狂狼,2407,强力冲击,本体,攻击方加算,+300%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p2407.py#40
+觉醒,狂狼,2407,强力冲击,本体,攻击方加算,+400%,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2407.py#46
+觉醒,狂狼,2407,强力冲击,本体,攻击方乘算,+200%,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2407.py#46
+觉醒,狂狼,2407,强力冲击,本体,攻击方加算,+400%,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2407.py#50
+觉醒,狂狼,2408,首当其冲,PassiveCBAddState 行31 → 32308,攻击方乘算,+150%,技能,CallBack0,EventChangeDamFactor,state/st32308.py#26
+觉醒,狂狼,2408,首当其冲,PassiveCBAddState 行31 → 32308,另段或分摊,需另算,EventTargetDamage,CallBack0,EventTargetDamage,state/st32308.py#31
+觉醒,狂狼,2410,战斗狂热,PassiveCBAddState 行37 → 32337,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st32337.py#21
+觉醒,狂狼,2410,战斗狂热,PassiveCBAddState 行50 → 32338,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st32338.py#21
+觉醒,狂狼,2410,战斗狂热,PassiveCBAddState 行63 → 32339,攻击方加算,动态（Func404）,武器,CallBack0,EventChangeDamFactor,state/st32339.py#21
+觉醒,狂狼,2414,怒不可遏,本体,属性定值,400,主技能 / AddStateTime,Action1,CommonChangeCareerPerformAttr,talent/p2414.py#18
+觉醒,狂狼,2414,怒不可遏,本体,属性定值,400,主技能 / AddStateTime,Action2,CommonChangeCareerPerformAttr,talent/p2414.py#22
+觉醒,狂狼,2414,怒不可遏,本体,属性定值,600,主技能 / AddStateTime,Action3,CommonChangeCareerPerformAttr,talent/p2414.py#27
+觉醒,狂狼,2415,坚韧不屈,本体,技能记录乘算,动态（Func333）,元素类别,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2415.py#31
+觉醒,狂狼,2415,坚韧不屈,本体,技能记录乘算,动态（Func333）,元素类别,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2415.py#35
+觉醒,狂狼,2415,坚韧不屈,本体,技能记录乘算,动态（Func333）,元素类别,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2415.py#39
+觉醒,卫士（旧）,2501,扩充核心,本体,属性定值,20000,角色 / EnergyMax,Action1,CommonChangeAttr,talent/p2501.py#17
+觉醒,卫士（旧）,2501,扩充核心,本体,属性定值,40000,角色 / EnergyMax,Action2,CommonChangeAttr,talent/p2501.py#21
+觉醒,卫士（旧）,2501,扩充核心,本体,属性定值,60000,角色 / EnergyMax,Action3,CommonChangeAttr,talent/p2501.py#25
+觉醒,卫士（旧）,2502,能量震荡,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2502.py#37
+觉醒,卫士（旧）,2502,能量震荡,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2502.py#39
+觉醒,卫士（旧）,2502,能量震荡,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2502.py#41
+觉醒,卫士（旧）,2502,能量震荡,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2502.py#50
+觉醒,卫士（旧）,2502,能量震荡,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2502.py#52
+觉醒,卫士（旧）,2502,能量震荡,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2502.py#54
+觉醒,卫士（旧）,2503,巨型屏障,PassiveAddTargetState 行33 → 32457,受击方乘算,动态（Func402）,未限类型,CallBack0,EventChangeDamFactor,state/st32457.py#21
+觉醒,卫士（旧）,2506,反射光墙,PassiveAddTargetState 行28 → 32401,攻击方加算,+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32401.py#22
+觉醒,卫士（旧）,2509,神奇子弹,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction3,EventTargetDamage,talent/p2509.py#56
+觉醒,卫士（旧）,2509,神奇子弹,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction4,EventTargetDamage,talent/p2509.py#65
+觉醒,卫士（旧）,2509,神奇子弹,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction5,EventTargetDamage,talent/p2509.py#74
+觉醒,卫士（旧）,2512,进退自如,PassiveCBAddState 行23 → 32395,属性比例,-30%,武器 / FillTime,StateActAction,CommonChangeWeaponAttr,state/st32395.py#16
+觉醒,卫士（旧）,2512,进退自如,PassiveCBAddState 行30 → 32396,属性比例,+30%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st32396.py#16
+觉醒,卫士（旧）,2513,暴烈药剂,本体,基础攻击定值,2000,技能1415 / Att,Action1,CommonChangePerformAttr,talent/p2513.py#19
+觉醒,卫士（旧）,2513,暴烈药剂,本体,基础攻击定值,3500,技能1415 / Att,Action2,CommonChangePerformAttr,talent/p2513.py#23
+觉醒,卫士（旧）,2513,暴烈药剂,本体,基础攻击定值,5000,技能1415 / Att,Action3,CommonChangePerformAttr,talent/p2513.py#27
+觉醒,卫士（旧）,2513,暴烈药剂,PassiveCBAddState 行32 → 32385,幸运率,动态（Func404） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32385.py#23
+觉醒,卫士（旧）,2514,钢铁合剂,PassiveAddTargetState 行42 → 32384,受击方加算,动态（Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st32384.py#23
+觉醒,卫士（旧）,2514,钢铁合剂,PassiveCBAddState 行33 → 32386,属性定值,动态（Func404）,角色 / ShieldMax,StateActAction,CommonChangeAttr,state/st32386.py#20
+觉醒,卫士（旧）,2514,钢铁合剂,PassiveCBAddState 行33 → 32386,属性定值,动态（Func404）,角色 / ArmorMax,StateActAction,CommonChangeAttr,state/st32386.py#22
+觉醒,卫士（旧）,2514,钢铁合剂,PassiveCBAddState 行44 → 32418,属性定值,动态（Func402）,角色 / EnergyMax,StateActAction,CommonChangeAttr,state/st32418.py#17
+觉醒,卫士（旧）,2517,持久药剂,本体,属性定值,200,技能1415 / AddStateTime,Action1,CommonChangePerformAttr,talent/p2517.py#19
+觉醒,卫士（旧）,2517,持久药剂,本体,属性定值,300,技能1415 / AddStateTime,Action2,CommonChangePerformAttr,talent/p2517.py#29
+觉醒,卫士（旧）,2517,持久药剂,本体,属性定值,400,技能1415 / AddStateTime,Action3,CommonChangePerformAttr,talent/p2517.py#39
+觉醒,卫士（旧）,2517,持久药剂,PassiveCBAddState 行49 → 32398,属性定值,动态（Func514）,角色 / REnergy,StateActAction,CommonChangeAttr,state/st32398.py#17
+觉醒,卫士（旧）,2518,厚重药剂,PassiveCBAddState 行31 → 32399,属性比例,动态（Func514）,角色 / EnergyMax,StateActAction,CommonChangeAttr,state/st32399.py#17
+觉醒,卫士（旧）,2518,厚重药剂,PassiveCBAddState 行35 → 32400,属性比例,动态（Func514）,角色 / EnergyMax,StateActAction,CommonChangeAttr,state/st32400.py#17
+觉醒,卫士（旧）,2518,厚重药剂,PassiveCBAddState 行35 → 32400,属性比例,+50%,角色 / REnergy,StateActAction,CommonChangeAttr,state/st32400.py#18
+觉醒,妖星,2802,妖星A2,本体,属性定值,200,技能1417 / AddStateTime,Action1,CommonChangePerformAttr,talent/p2802.py#18
+觉醒,妖星,2802,妖星A2,本体,属性定值,400,技能1417 / AddStateTime,Action2,CommonChangePerformAttr,talent/p2802.py#22
+觉醒,妖星,2802,妖星A2,本体,属性定值,600,技能1417 / AddStateTime,Action3,CommonChangePerformAttr,talent/p2802.py#26
+觉醒,妖星,2802,妖星A2,本体,受击方乘算,+15%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2802.py#34
+觉醒,妖星,2803,妖星A3,本体,基础攻击定值,20000,技能1417 / Att,Action1,CommonChangePerformAttr,talent/p2803.py#19
+觉醒,妖星,2803,妖星A3,本体,基础攻击定值,40000,技能1417 / Att,Action2,CommonChangePerformAttr,talent/p2803.py#24
+觉醒,妖星,2803,妖星A3,本体,基础攻击定值,60000,技能1417 / Att,Action3,CommonChangePerformAttr,talent/p2803.py#29
+觉醒,妖星,2806,妖星A6,本体,受击方加算,动态（Func414）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2806.py#33
+觉醒,妖星,2806,妖星A6,本体,受击方加算,动态（Func414）,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2806.py#39
+觉醒,妖星,2806,妖星A6,本体,受击方加算,动态（Func414）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2806.py#45
+觉醒,妖星,2814,妖星C2,本体,属性定值,6000,角色 / EnergyMax,Action1,CommonChangeAttr,talent/p2814.py#17
+觉醒,妖星,2814,妖星C2,本体,属性定值,12000,角色 / EnergyMax,Action2,CommonChangeAttr,talent/p2814.py#21
+觉醒,妖星,2814,妖星C2,本体,属性定值,18000,角色 / EnergyMax,Action3,CommonChangeAttr,talent/p2814.py#25
+觉醒,妖星,2815,妖星C3,PassiveAddFollowState 行33 → 32449,属性比例,+10%×状态记录等级+10%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32449.py#17
+觉醒,妖星,2815,妖星C3,PassiveAddFollowState 行33 → 32449,属性比例,动态（Func402）,武器 / FillTime,StateActAction,CommonChangeWeaponAttr,state/st32449.py#18
+觉醒,妖星,2816,妖星C4,PassiveAddTargetState 行34 → 32427,另段或分摊,需另算,EventTargetDamage,CallBack3,EventTargetDamage,state/st32427.py#62
+觉醒,妖星,2816,妖星C4,PassiveAddTargetState 行34 → 32427,另段或分摊,需另算,EventTargetDamage,CallBack3,EventTargetDamage,state/st32427.py#79
+觉醒,妖星,2817,妖星C5,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,talent/p2817.py#33
+觉醒,妖星,2817,妖星C5,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,talent/p2817.py#39
+觉醒,妖星,2817,妖星C5,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction2,EventTargetDamage,talent/p2817.py#45
+觉醒,妖星,2818,妖星C6,本体,攻击方加算,动态（Func413）,武器,DoCallBackAction0,EventChangeDamFactor,talent/p2818.py#34
+觉醒,妖星,2818,妖星C6,本体,攻击方加算,动态（Func413）,武器,DoCallBackAction1,EventChangeDamFactor,talent/p2818.py#40
+觉醒,妖星,2818,妖星C6,本体,攻击方加算,动态（Func413）,武器,DoCallBackAction2,EventChangeDamFactor,talent/p2818.py#46
+觉醒,妖星,2818,妖星C6,本体,攻击方乘算,动态（Func413）,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p2818.py#52
+觉醒,桃,5013,重回巅峰,PassiveCBAddTargetStateCount 行30 → 32505,属性定值,动态（Func404）,技能1312 / Radius,StateCountAction,CommonChangePerformAttr,state/st32505.py#19
+觉醒,桃,5015,剑意通神,PassiveAddTargetState 行65 → 1600,攻击方加算,+5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1600.py#26
+觉醒,桃,5417,移花接木,PassiveCBAddState 行37 → 32694,攻击方加算,动态（Func331）,武器,CallBack2,EventChangeDamFactor,state/st32694.py#32
+觉醒,桃,5417,移花接木,PassiveCBAddState 行48 → 32685,攻击方加算,+100%,武器,CallBack2,EventChangeDamFactor,state/st32685.py#32
+觉醒,千岁,5016,内力循环,EventCBAddTargetStateCountAndEffectiveTime 行25 → 32775,技能记录加算,动态（Func404、Func361）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32775.py#31
+觉醒,千岁,5017,破浪勇者,本体,属性比例,-50%,技能1310 / ColdTime,Action1,CommonChangePerformAttr,talent/p5017.py#18
+觉醒,千岁,5017,破浪勇者,PassiveCBAddState 行24 → 32923,技能记录乘算,+300%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32923.py#22
+觉醒,千岁,5018,刚柔并济,PassiveCBAddState 行36 → 32921,攻击方乘算,+120%,未限类型,CallBack0,EventChangeDamFactor,state/st32921.py#21
+觉醒,千岁,5018,刚柔并济,PassiveCBAddState 行38 → 32922,攻击方乘算,+120%,未限类型,CallBack0,EventChangeDamFactor,state/st32922.py#20
+觉醒,千岁,5418,踏浪前行,PassiveAddState 行34 → 1848,属性比例,动态（Func331、Func404）,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1848.py#18
+觉醒,千岁,5418,踏浪前行,PassiveAddState 行34 → 1848,属性比例,动态（Func331、Func404）,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st1848.py#22
+觉醒,千岁,5418,踏浪前行,PassiveAddState 行34 → 1848,攻击方加算,动态（Func331、Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st1848.py#26
+觉醒,千岁,5419,固若金汤,PassiveAddState 行25 → 32795,抗性,+1%×状态层数,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32795.py#22
+觉醒,行者,5019,棒击大地,本体,属性定值,6,技能1315 / DamInterval,Action1,CommonChangePerformAttr,talent/p5019.py#17
+觉醒,行者,5020,镇魔锁妖,PassiveAddTargetState 行24 → 1602,基础攻击定值,动态（Func404）,技能1422 / Att,StateCountAction,CommonChangePerformAttr,state/st1602.py#17
+觉醒,行者,5421,真气护体,PassiveAddState 行28 → 32629,属性定值,动态（Func404、Func331）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32629.py#27
+觉醒,行者,5421,真气护体,PassiveAddState 行28 → 32629,属性定值,动态（Func404、Func331）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st32629.py#29
+觉醒,行者,5421,真气护体,PassiveAddState 行28 → 32629,抗性,动态（Func404、Func331）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32629.py#30
+觉醒,行者,5421,真气护体,PassiveAddState 行38 → 32630,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32630.py#27
+觉醒,行者,5421,真气护体,PassiveAddState 行38 → 32630,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st32630.py#29
+觉醒,行者,5421,真气护体,PassiveAddState 行38 → 32630,抗性,+9%×状态层数,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32630.py#30
+觉醒,行者,5422,荡尽八方,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5422.py#31
+觉醒,行者,5422,荡尽八方,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p5422.py#35
+觉醒,行者,5422,荡尽八方,本体,攻击方加算,动态（Func531）,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p5422.py#39
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction10,EventChangeDamFactor,talent/p3119.py#40
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction10,EventChangeDamFactor,talent/p3119.py#48
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#66
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+300%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#67
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#68
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#70
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#71
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#72
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#84
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+300%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#85
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#86
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#88
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#89
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#90
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+300%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#109
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#111
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+300%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#123
+觉醒,璃,3119,降世之焱,本体,攻击方乘算,+200%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#125
+觉醒,璃,3120,璃测试用新天赋,PassiveAddState 行25 → 33398,属性比例,动态（Func304、Func361）,武器 / DebuffProb,CallBack0,CommonChangeWeaponAttr,state/st33398.py#34
+觉醒,璃,3120,璃测试用新天赋,PassiveAddState 行25 → 33398,属性比例,动态（Func304、Func361）,武器 / DebuffProb,CallBack1,EventCBChangeWeaponAttr,state/st33398.py#41
+觉醒,璃,3120,璃测试用新天赋,PassiveAddState 行25 → 33398,攻击方加算,StateCBGetSelfStateStatistics(…),未限类型,CallBack3,EventChangeDamFactor,state/st33398.py#61
+觉醒,璃,3120,璃测试用新天赋,PassiveAddState 行25 → 33398,幸运率,StateCBGetSelfStateStatistics(…) 个百分点,需幸运字段,CallBack3,EventCBChangeLuckyHit,state/st33398.py#62
+觉醒,璃,3120,璃测试用新天赋,PassiveAddState 行25 → 33398,属性比例,动态（Func304）,武器 / DebuffProb,CallBack4,CommonChangeWeaponAttr,state/st33398.py#68
+觉醒,璃,5023,流星火陨,本体,攻击方加算,+500%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p5023.py#23
+觉醒,璃,5423,幸运火焰,本体,攻击方加算,动态（Func308）,火,DoCallBackAction0,EventChangeDamFactor,talent/p5423.py#31
+觉醒,璃,5423,幸运火焰,本体,攻击方加算,+120%,火,DoCallBackAction1,EventChangeDamFactor,talent/p5423.py#36
+觉醒,璃,5423,幸运火焰,本体,攻击方乘算,+33%,火,DoCallBackAction1,EventChangeDamFactor,talent/p5423.py#36
+觉醒,璃,5423,幸运火焰,本体,攻击方加算,+120%,火,DoCallBackAction1,EventChangeDamFactor,talent/p5423.py#38
+觉醒,璃,5424,浴火护符,PassiveCBAddState 行51 → 32695,受击方乘算,-100%,未限类型,CallBack0,EventChangeDamFactor,state/st32695.py#20
+觉醒,小玖,5025,自我进化,PassiveAddTargetState 行26 → 32879,属性定值,动态（Func404）,角色 / HPMax,StateCountAction,CommonChangeAttr,state/st32879.py#21
+觉醒,小玖,5025,自我进化,PassiveAddTargetState 行26 → 32879,基础攻击比例,动态（Func404）,角色 / Att,StateCountAction,CommonChangeAttr,state/st32879.py#22
+觉醒,小玖,5025,自我进化,PassiveAddTargetState 行26 → 32879,基础攻击比例,动态（Func404）,技能1426 / Att,StateCountAction,CommonChangePerformAttr,state/st32879.py#23
+觉醒,小玖,5027,步坦协同,本体,攻击方加算,+200%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p5027.py#43
+觉醒,小玖,5027,步坦协同,本体,幸运率,100 个百分点,需幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,talent/p5027.py#44
+觉醒,小玖,5426,快枪巧手,PassiveAddState 行38 → 32822,属性比例,+15%×状态记录等级+15%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32822.py#17
+觉醒,小玖,5426,快枪巧手,PassiveAddState 行38 → 32822,属性比例,+15%×状态记录等级+15%,武器 / AttSpeed,CallBack0,CommonChangeWeaponAttr,state/st32822.py#23
+觉醒,小玖,5429,战斗步伐,本体,攻击方加算,动态（Func308、Func362）,武器,DoCallBackAction0,EventChangeDamFactor,talent/p5429.py#40
+觉醒,小玖,5429,战斗步伐,本体,属性比例,+20%,角色 / MoveSpeed,DoCallBackAction1,CommonChangeAttr,talent/p5429.py#45
+觉醒,小玖,5429,战斗步伐,本体,属性比例,+40%,角色 / MoveSpeed,DoCallBackAction2,CommonChangeAttr,talent/p5429.py#52
+觉醒,千岁（另版）,3401,江河之力,本体,属性定值,200,主技能 / AddStateTime,Action1,CommonChangeCareerPerformAttr,talent/p3401.py#18
+觉醒,千岁（另版）,3401,江河之力,本体,属性定值,400,主技能 / AddStateTime,Action2,CommonChangeCareerPerformAttr,talent/p3401.py#27
+觉醒,千岁（另版）,3401,江河之力,本体,属性定值,600,主技能 / AddStateTime,Action3,CommonChangeCareerPerformAttr,talent/p3401.py#36
+觉醒,千岁（另版）,3403,大海无量,本体,基础攻击比例,+150%,技能1310 / Att,Action1,CommonChangePerformAttr,talent/p3403.py#18
+觉醒,千岁（另版）,3403,大海无量,本体,基础攻击比例,+300%,技能1310 / Att,Action2,CommonChangePerformAttr,talent/p3403.py#23
+觉醒,千岁（另版）,3403,大海无量,本体,基础攻击比例,+450%,技能1310 / Att,Action3,CommonChangePerformAttr,talent/p3403.py#28
+觉醒,千岁（另版）,3404,盛气凌人,PassiveAddTargetState 行35 → 32783,攻击方加算,-20%×状态记录等级,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32783.py#18
+觉醒,千岁（另版）,3404,盛气凌人,PassiveAddTargetState 行35 → 32783,受击方加算,动态（Func402）,未限类型,CallBack0,EventChangeDamFactor,state/st32783.py#23
+觉醒,千岁（另版）,3404,盛气凌人,PassiveAddTargetState 行35 → 32783,受击方加算,动态（Func402）,未限类型,CallBack0,EventChangeDamFactor,state/st32783.py#25
+觉醒,千岁（另版）,3406,固若金汤,PassiveAddState 行28 → 32795,抗性,+1%×状态层数,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st32795.py#22
+觉醒,千岁（另版）,3407,拳拳到肉,本体,基础攻击比例,+100%,技能1427 / Att,Action1,CommonChangePerformAttr,talent/p3407.py#18
+觉醒,千岁（另版）,3407,拳拳到肉,本体,基础攻击比例,+100%,技能1428 / Att,Action1,CommonChangePerformAttr,talent/p3407.py#20
+觉醒,千岁（另版）,3407,拳拳到肉,本体,基础攻击比例,+200%,技能1427 / Att,Action2,CommonChangePerformAttr,talent/p3407.py#25
+觉醒,千岁（另版）,3407,拳拳到肉,本体,基础攻击比例,+200%,技能1428 / Att,Action2,CommonChangePerformAttr,talent/p3407.py#27
+觉醒,千岁（另版）,3407,拳拳到肉,本体,基础攻击比例,+300%,技能1427 / Att,Action3,CommonChangePerformAttr,talent/p3407.py#32
+觉醒,千岁（另版）,3407,拳拳到肉,本体,基础攻击比例,+300%,技能1428 / Att,Action3,CommonChangePerformAttr,talent/p3407.py#35
+觉醒,千岁（另版）,3411,逐积跬步,本体,属性定值,2,技能1310 / Radius,Action1,CommonChangePerformAttr,talent/p3411.py#19
+觉醒,千岁（另版）,3411,逐积跬步,本体,属性定值,2,技能1310 / AttDistance,Action1,CommonChangePerformAttr,talent/p3411.py#20
+觉醒,千岁（另版）,3411,逐积跬步,本体,属性定值,3,技能1310 / Radius,Action2,CommonChangePerformAttr,talent/p3411.py#26
+觉醒,千岁（另版）,3411,逐积跬步,本体,属性定值,3,技能1310 / AttDistance,Action2,CommonChangePerformAttr,talent/p3411.py#27
+觉醒,千岁（另版）,3411,逐积跬步,本体,属性定值,4,技能1310 / Radius,Action3,CommonChangePerformAttr,talent/p3411.py#33
+觉醒,千岁（另版）,3411,逐积跬步,本体,属性定值,4,技能1310 / AttDistance,Action3,CommonChangePerformAttr,talent/p3411.py#34
+觉醒,千岁（另版）,3411,逐积跬步,EventCBAddTargetStateCountAndEffectiveTime 行48 → 32775,技能记录加算,动态（Func404、Func361）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32775.py#31
+觉醒,千岁（另版）,3413,踏浪前行,PassiveAddTargetState 行49 → 1737,属性比例,动态（Func331、Func404）,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st1737.py#18
+觉醒,千岁（另版）,3413,踏浪前行,PassiveAddTargetState 行49 → 1737,属性比例,动态（Func331、Func404）,角色 / MoveSpeed,StateCountAction,CommonChangeAttr,state/st1737.py#22
+觉醒,千岁（另版）,3413,踏浪前行,PassiveAddTargetState 行49 → 1737,攻击方加算,动态（Func331、Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st1737.py#26
+觉醒,千岁（另版）,3415,绵延不绝,PassiveAddState 行30 → 32908,攻击方加算,动态（Func404、Func402）,武器,CallBack0,EventChangeDamFactor,state/st32908.py#24
+觉醒,千岁（另版）,3416,冲击之潮,PassiveAddState 行30 → 32838,攻击方加算,动态（Func404、Func331）,未限类型,CallBack0,EventChangeDamFactor,state/st32838.py#23
+觉醒,千岁（另版）,3417,涨落有时,PassiveAddState 行31 → 32852,属性比例,动态（Func404、Func331）,角色 / MoveSpeed,CallBack0,CommonChangeAttr,state/st32852.py#28
+觉醒,千岁（另版）,3417,涨落有时,PassiveAddState 行31 → 32852,攻击方加算,动态（Func404、Func331）,武器,CallBack1,EventChangeDamFactor,state/st32852.py#32
+觉醒,千岁（另版）,3417,涨落有时,EventCBAddTargetStateCountAndEffectiveTime 行39 → 32775,技能记录加算,动态（Func404、Func361）,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32775.py#31
+觉醒,千岁（另版）,3418,潮起潮落,PassiveAddState 行19 → 32798,属性比例,+2%×状态层数,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st32798.py#17
+觉醒,凛,5032,天霜御魂,PassiveAddState 行18 → 33277,基础攻击比例,+1%×状态层数,技能1324 / Att,StateCountAction,CommonChangePerformAttr,state/st33277.py#17
+觉醒,凛,5032,天霜御魂,PassiveAddState 行18 → 33277,属性定值,动态（Func404）,技能1324 / Radius,StateCountAction,CommonChangePerformAttr,state/st33277.py#18
+觉醒,凛,5034,三重霜冻,本体,属性比例,+100%,技能1429 / Radius,Action1,CommonChangePerformAttr,talent/p5034.py#18
+觉醒,墨咻,5031,墨舞激荡,本体,攻击方乘算,-60%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5031.py#27
+觉醒,墨咻,5031,墨舞激荡,本体,技能记录乘算,+200%,元素类别,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p5031.py#32
+觉醒,墨咻,5035,素墨清韵,PassiveCBAddState 行40 → 33303,攻击方乘算,动态（Func404）,未限类型,CallBack0,EventChangeDamFactor,state/st33303.py#22
+觉醒,墨咻,5036,激浊扬清,PassiveAddState 行19 → 33306,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st33306.py#17
+觉醒,墨咻,5036,激浊扬清,PassiveCBAddState 行67 → 33307,属性比例,+30%,技能1431 / Radius,StateActAction,CommonChangePerformAttr,state/st33307.py#17
+觉醒,墨咻,5036,激浊扬清,PassiveCBAddState 行67 → 33307,攻击方乘算,+200%,未限类型,CallBack0,EventChangeDamFactor,state/st33307.py#22
+觉醒,墨咻,5430,墨染凡尘,PassiveCBAddState 行49 → 33308,攻击方加算,动态（Func402）,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33308.py#17
+觉醒,墨咻,5430,墨染凡尘,PassiveAddState 行75 → 33309,幸运率,动态（Func402） 个百分点,需幸运字段,CallBack5,EventCBChangeLuckyHit,state/st33309.py#99
+觉醒,苍玦,5040,破空拳影,PassiveAddState 行18 → 33868,攻击方乘算,+25%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33868.py#25
+觉醒,苍玦,5040,破空拳影,PassiveAddState 行18 → 33868,属性定值,75,技能1330 / ExplodeDelay,CallBack1,CommonChangePerformAttr,state/st33868.py#46
+觉醒,苍玦,5040,破空拳影,PassiveAddState 行18 → 33868,属性定值,100,技能1330 / DamInterval,CallBack1,CommonChangePerformAttr,state/st33868.py#47
+觉醒,苍玦,5040,破空拳影,PassiveAddState 行18 → 33868,属性定值,50,技能1330 / Pierce,CallBack1,CommonChangePerformAttr,state/st33868.py#48
+觉醒,苍玦,5041,昙华天诀,本体,攻击方乘算,动态（Func824）,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5041.py#26
+觉醒,苍玦,5042,云囚镇渊,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction2,EventTargetDamage,talent/p5042.py#45
+觉醒,苍玦,5434,凌虚御危,本体,攻击方加算,负值(PassiveCBGetPFArgs(…)),未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5434.py#39
+觉醒,苍玦,5434,凌虚御危,PassiveAddState 行46 → 33942,属性比例,(2000*StateGetSelfCount(…)),武器 / AttSpeed,CallBack0,CommonChangeWeaponAttr,state/st33942.py#26
+觉醒,呦呦,5037,狂野生长,PassiveAddTargetState 行23 → 33854,基础攻击比例,动态（Func404）,角色 / Att,StateCountAction,CommonChangeAttr,state/st33854.py#21
+觉醒,呦呦,5037,狂野生长,PassiveAddTargetState 行23 → 33854,属性比例,动态（Func404）,角色 / AttSpeed,StateCountAction,CommonChangeAttr,state/st33854.py#22
+觉醒,呦呦,5039,领域扩张,PassiveAddState 行16 → 33826,攻击方加算,动态（Func404、Func429）,武器,StateCountAction,CommonChangeBaseDamRatio,state/st33826.py#23
+觉醒,呦呦,5039,领域扩张,PassiveAddState 行16 → 33826,属性定值,(0.1*StateGetSelfCount(…)),主技能 / Radius,StateCountAction,CommonChangeCareerPerformAttr,state/st33826.py#24
+觉醒,呦呦,5039,领域扩张,PassiveAddState 行16 → 33826,另段或分摊,需另算,EventTargetDamage,CallBack2,EventTargetDamage,state/st33826.py#44
+觉醒,呦呦,5431,深度腐蚀,本体,攻击方加算,+40%,腐蚀,Action1,CommonChangeBaseDamRatio,talent/p5431.py#17
+觉醒,呦呦,5431,深度腐蚀,本体,攻击方加算,+80%,腐蚀,Action2,CommonChangeBaseDamRatio,talent/p5431.py#21
+觉醒,呦呦,5431,深度腐蚀,本体,攻击方加算,+120%,腐蚀,Action3,CommonChangeBaseDamRatio,talent/p5431.py#25
+觉醒,呦呦,5431,深度腐蚀,本体,属性定值,60,角色 / CorrisionAbnormalFactor,Action3,CommonChangeAttr,talent/p5431.py#26
+觉醒,呦呦,5433,能源回收,PassiveAddState 行24 → 33937,幸运率,动态（Func303） 个百分点,需幸运字段,CallBack2,EventCBChangeLuckyHit,state/st33937.py#33
+觉醒,呦呦,5433,能源回收,PassiveAddState 行24 → 33937,另段或分摊,需另算,EventCBCopyCurPerformDamage,CallBack2,EventCBCopyCurPerformDamage,state/st33937.py#36
+觉醒,胧,5046,双影虚月,本体,属性定值,动态（Func859）,技能1344 / ExplodeDelay,Action1,CommonChangePerformAttr,talent/p5046.py#19
+觉醒,胧,5046,双影虚月,本体,属性定值,动态（Func859）,技能1344 / AddStateTime,Action1,CommonChangePerformAttr,talent/p5046.py#20
+觉醒,胧,5046,双影虚月,本体,属性定值,动态（Func859）,技能1344 / AttDistance,Action1,CommonChangePerformAttr,talent/p5046.py#21
+觉醒,胧,5046,双影虚月,本体,属性定值,1,技能1344 / CommonMaxCount,Action1,CommonChangePerformAttr,talent/p5046.py#22
+觉醒,胧,5046,双影虚月,PassiveAddState 行18 → 34046,属性定值,动态（Func429）,技能1344 / DamInterval,StateActAction,CommonChangePerformAttr,state/st34046.py#18
+觉醒,胧,5046,双影虚月,PassiveAddState 行18 → 34046,属性定值,动态（Func429）,技能1344 / MaxCover,StateActAction,CommonChangePerformAttr,state/st34046.py#19
+觉醒,胧,5046,双影虚月,PassiveAddState 行18 → 34046,属性定值,动态（Func429）,技能1344 / Trajectory,StateCountAction,CommonChangePerformAttr,state/st34046.py#25
+觉醒,胧,5046,双影虚月,PassiveAddState 行18 → 34046,属性比例,动态（Func429）,技能1344 / Radius,StateCountAction,CommonChangePerformAttr,state/st34046.py#26
+觉醒,胧,5046,双影虚月,PassiveAddState 行18 → 34046,攻击方乘算,动态（Func404、Func429）,技能,CallBack0,EventSetSkillDamFactor,state/st34046.py#31
+觉醒,胧,5048,玄月散华,PassiveAddState 行19 → 34051,攻击方乘算,动态（Func404）,未限类型,CallBack0,EventSetSkillDamFactor,state/st34051.py#22
+觉醒,浪谣,5045,金韵回音,PassiveAddState 行16 → 34060,攻击方加算,动态（Func404）,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#43
+觉醒,浪谣,5045,金韵回音,PassiveAddState 行16 → 34060,攻击方加算,动态（Func404）,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#45
+觉醒,浪谣,5045,金韵回音,PassiveAddState 行16 → 34060,攻击方加算,动态（Func404）,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#52
+觉醒,浪谣,5045,金韵回音,PassiveAddState 行16 → 34060,攻击方加算,动态（Func404）,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#54
+觉醒,未指定,2201,巨型爆破,本体,属性定值,2,技能1304 / Radius,Action1,CommonChangePerformAttr,talent/p2201.py#18
+觉醒,未指定,2201,巨型爆破,本体,属性比例,-20%,技能1304 / ColdTime,Action1,CommonChangePerformAttr,talent/p2201.py#19
+觉醒,未指定,2201,巨型爆破,本体,属性定值,4,技能1304 / Radius,Action2,CommonChangePerformAttr,talent/p2201.py#24
+觉醒,未指定,2201,巨型爆破,本体,属性比例,-40%,技能1304 / ColdTime,Action2,CommonChangePerformAttr,talent/p2201.py#25
+觉醒,未指定,2201,巨型爆破,本体,属性定值,6,技能1304 / Radius,Action3,CommonChangePerformAttr,talent/p2201.py#30
+觉醒,未指定,2201,巨型爆破,本体,属性比例,-60%,技能1304 / ColdTime,Action3,CommonChangePerformAttr,talent/p2201.py#31
+觉醒,未指定,2204,被甲逐锋,PassiveAddTargetState 行35 → 32225,属性定值,动态（Func402）,角色 / ArmorMax,StateActAction,CommonChangeAttr,state/st32225.py#17
+觉醒,未指定,2204,被甲逐锋,PassiveAddTargetState 行35 → 32225,属性比例,+10%×状态记录等级,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st32225.py#18
+觉醒,未指定,2204,被甲逐锋,PassiveAddTargetState 行42 → 32226,属性定值,动态（Func402）,角色 / ArmorMax,StateActAction,CommonChangeAttr,state/st32226.py#17
+觉醒,未指定,2204,被甲逐锋,PassiveAddTargetState 行42 → 32226,属性比例,+30%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st32226.py#18
+觉醒,未指定,2206,执锐披坚,PassiveCBAddState 行39 → 32203,攻击方加算,+25%×状态记录等级+50%,武器,CallBack0,EventChangeDamFactor,state/st32203.py#23
+觉醒,未指定,2206,执锐披坚,PassiveCBAddState 行39 → 32203,攻击方加算,+25%×状态记录等级+50%,技能,CallBack1,EventChangeDamFactor,state/st32203.py#27
+觉醒,未指定,2206,执锐披坚,PassiveCBAddState 行44 → 32228,攻击方加算,+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32228.py#23
+觉醒,未指定,2206,执锐披坚,PassiveCBAddState 行44 → 32228,攻击方加算,+50%×状态记录等级,技能,CallBack1,EventChangeDamFactor,state/st32228.py#27
+觉醒,未指定,2209,燕过留痕,PassiveAddTargetState 行61 → 32229,受击方加算,+20%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32229.py#22
+觉醒,未指定,2209,燕过留痕,PassiveAddTargetState 行78 → 32234,属性比例,+5%×状态记录等级+15%,角色 / MoveSpeed,StateActAction,CommonChangeAttr,state/st32234.py#17
+觉醒,未指定,2213,背水一战,PassiveAddTargetState 行42 → 32230,抗性,动态（Func331）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32230.py#18
+觉醒,未指定,2213,背水一战,PassiveAddTargetState 行42 → 32230,属性比例,动态（Func331）,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32230.py#19
+觉醒,未指定,2213,背水一战,PassiveAddTargetState 行42 → 32230,攻击方加算,动态（Func331）,未限类型,CallBack0,EventChangeDamFactor,state/st32230.py#24
+觉醒,未指定,2213,背水一战,PassiveAddTargetState 行47 → 32218,抗性,+20%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st32218.py#17
+觉醒,未指定,2213,背水一战,PassiveAddTargetState 行47 → 32218,属性比例,+50%,武器 / AttSpeed,StateActAction,CommonChangeWeaponAttr,state/st32218.py#18
+觉醒,未指定,2213,背水一战,PassiveAddTargetState 行47 → 32218,攻击方加算,+100%,未限类型,CallBack0,EventChangeDamFactor,state/st32218.py#23
+觉醒,未指定,2215,破盾新星,PassiveAddTargetState 行40 → 32220,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st32220.py#17
+觉醒,未指定,2218,乘势追击,PassiveCBAddState 行75 → 32231,攻击方加算,+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32231.py#21
+觉醒,未指定,2218,乘势追击,PassiveCBAddState 行98 → 32232,攻击方加算,+150%,武器,CallBack0,EventChangeDamFactor,state/st32232.py#20
+觉醒,未指定,3319,极致改装,PassiveCBAddState 行27 → 32810,属性比例,-86%,技能1426 / ColdTime,StateActAction,CommonChangePerformAttr,state/st32810.py#23
+觉醒,未指定,3319,极致改装,PassiveCBAddState 行27 → 32810,属性比例,-86%,技能1426 / ColdTime,CallBack2,CommonChangePerformAttr,state/st32810.py#46
+觉醒,未指定,5201,武艺专精,本体,攻击方乘算,+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5201.py#23
+觉醒,未指定,5201,武艺专精,本体,攻击方乘算,-50%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5201.py#27
+觉醒,未指定,5202,技艺超群,本体,攻击方乘算,-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5202.py#23
+觉醒,未指定,5202,技艺超群,本体,攻击方乘算,+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5202.py#27
+觉醒,未指定,5203,元素禁制,本体,攻击方乘算,+125%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5203.py#23
+觉醒,未指定,5203,元素禁制,本体,攻击方乘算,-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5203.py#25
+觉醒,未指定,5204,元素增幅,本体,攻击方乘算,+125%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5204.py#24
+觉醒,未指定,5205,精湛武艺,本体,暴击倍率,比例 +0% 后加 20000,需暴击字段，定值按万分制,DoCallBackAction0,EventChangeDamCrazyEff,talent/p5205.py#25
+觉醒,未指定,5205,精湛武艺,本体,幸运率,75 个百分点,需幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p5205.py#27
+觉醒,未指定,5206,灼热之力,本体,属性定值,200,角色 / FireAbnormalFactor,Action1,CommonChangeAttr,talent/p5206.py#17
+觉醒,未指定,5207,腐蚀之触,本体,属性定值,50,角色 / CorrisionAbnormalFactor,Action1,CommonChangeAttr,talent/p5207.py#18
+觉醒,未指定,5207,腐蚀之触,本体,受击方乘算,-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5207.py#26
+觉醒,未指定,5208,雷电之威,本体,属性定值,100,角色 / ThunderAbnormalFactor,Action1,CommonChangeAttr,talent/p5208.py#18
+觉醒,未指定,5208,雷电之威,本体,攻击方加算,+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5208.py#26
+觉醒,未指定,5209,玻璃大炮,本体,属性比例,-50%,角色 / HPMax,Action1,CommonChangeAttr,talent/p5209.py#19
+觉醒,未指定,5209,玻璃大炮,本体,属性比例,-50%,角色 / ShieldMax,Action1,CommonChangeAttr,talent/p5209.py#20
+觉醒,未指定,5209,玻璃大炮,本体,属性比例,-50%,角色 / ArmorMax,Action1,CommonChangeAttr,talent/p5209.py#21
+觉醒,未指定,5209,玻璃大炮,本体,攻击方乘算,+200%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5209.py#25
+觉醒,未指定,5210,不动如山,PassiveCBAddState 行35 → 1603,抗性,+50%,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateActAction,CommonModifyDamResistance,state/st1603.py#17
+觉醒,未指定,5210,不动如山,PassiveCBAddState 行35 → 1603,攻击方加算,+75%,未限类型,CallBack0,EventChangeDamFactor,state/st1603.py#21
+觉醒,未指定,5213,急火攻心,本体,属性比例,-80%,主技能 / ColdTime,Action1,CommonChangeCareerPerformAttr,talent/p5213.py#19
+觉醒,未指定,5213,急火攻心,本体,攻击方乘算,-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5213.py#24
+觉醒,未指定,5213,急火攻心,本体,属性比例,-80%,主技能 / ColdTime,DoCallBackAction1,CommonChangeCareerPerformAttr,talent/p5213.py#29
+觉醒,未指定,5215,破浪勇者,本体,属性比例,-50%,技能1310 / ColdTime,Action1,CommonChangePerformAttr,talent/p5215.py#18
+觉醒,未指定,5215,破浪勇者,PassiveCBAddState 行25 → 32923,技能记录乘算,+300%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32923.py#22
+觉醒,未指定,5216,刚柔并济,PassiveCBAddState 行24 → 32921,攻击方乘算,+120%,未限类型,CallBack0,EventChangeDamFactor,state/st32921.py#21
+觉醒,未指定,5216,刚柔并济,PassiveCBAddState 行29 → 32922,攻击方乘算,+120%,未限类型,CallBack0,EventChangeDamFactor,state/st32922.py#20
+觉醒,未指定,5420,斗转星移,PassiveAddState 行36 → 32622,幸运率,动态（Func331） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32622.py#33
+觉醒,未指定,5420,斗转星移,PassiveAddState 行36 → 32622,幸运率,动态（Func331） 个百分点,需幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32622.py#51
+觉醒,未指定,5427,弹夹改造,本体,攻击方乘算,+20%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5427.py#35
+觉醒,未指定,5428,测试用天赋,本体,攻击方乘算,+20%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5428.py#35
+灵佑,青燕,13507,势不可挡,PassiveAddState 行17 → 1380,基础攻击比例,+100%×状态层数,技能1304 / Att,StateCountAction,CommonChangePerformAttr,state/st1380.py#23
+灵佑,小玖,13546,自爆装置,PassiveAddState 行16 → 33946,攻击方乘算,+200%,元素类别,CallBack0,EventChangeDamFactor,state/st33946.py#26
+灵佑,千岁（另版）,13538,海啸之拳,本体,属性定值,2,技能1323 / MaxCover,Action1,CommonChangePerformAttr,benediction/p13538.py#17
+灵佑,凛,13558,处决第四条灵佑,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,benediction/p13558.py#35
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,属性定值,动态（Func404）,角色 / HPMax,StateCountAction,CommonChangeAttr,state/st33432.py#27
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,属性比例,动态（Func437）,主技能 / ColdTime,StateCountAction,CommonChangeCareerPerformAttr,state/st33432.py#29
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,属性比例,动态（Func437）,技能1310 / ColdTime,StateCountAction,CommonChangePerformAttr,state/st33432.py#30
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st33432.py#33
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st33432.py#35
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,攻击方加算,(1500*StateGetSelfCount(…)),未限类型,CallBack1,EventChangeDamFactor,state/st33432.py#44
+灵佑,未指定,13724,无为自化,PassiveAddState 行21 → 33432,属性比例,动态（Func437）,主技能 / ColdTime,CallBack2,CommonChangeCareerPerformAttr,state/st33432.py#49
+灵佑,未指定,13732,S7-格子,本体,攻击方加算,动态（Func717）,未限类型,DoCallBackAction2,EventChangeDamFactor,benediction/p13732.py#33
+秘卷,通用,5891,绝处逢生,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction0,EventTargetDamage,relic/p5891.py#50
+秘卷,通用,5891,绝处逢生,本体,另段或分摊,需另算,EventTargetDamage,DoCallBackAction1,EventTargetDamage,relic/p5891.py#69
+秘卷,通用,5956,精疲力竭,本体,属性比例,+30%,技能1310 / ColdTime,Action1,CommonChangePerformAttr,relic/p5956.py#17
+秘卷,通用,5956,精疲力竭,本体,属性比例,+30%,主技能 / ColdTime,Action1,CommonChangeCareerPerformAttr,relic/p5956.py#18
+秘卷,通用,5956,精疲力竭,本体,属性比例,+30%,主技能 / ColdTime,DoCallBackAction0,CommonChangeCareerPerformAttr,relic/p5956.py#23
+秘卷,通用,5958,破旧衣物,本体,属性比例,-50%,角色 / ArmorMax,Action1,CommonChangeAttr,relic/p5958.py#17
+秘卷,通用,5958,破旧衣物,本体,属性比例,-50%,角色 / ShieldMax,Action1,CommonChangeAttr,relic/p5958.py#18
+秘卷,通用,5958,破旧衣物,本体,属性定值,3000,角色 / HPMax,Action1,CommonChangeAttr,relic/p5958.py#19
+秘卷,通用,5960,元素敏感,本体,受击方加算,+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5960.py#22
+秘卷,通用,15701,挥金如土,PassiveAddState 行17 → 1616,攻击方加算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1616.py#34
+秘卷,通用,15701,挥金如土,PassiveAddState 行21 → 1617,攻击方加算,+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1617.py#34
+秘卷,通用,15702,元素圣物,PassiveAddTargetState 行29 → 1109,攻击方加算,+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1109.py#21
+秘卷,通用,15702,元素圣物,PassiveAddTargetState 行39 → 1372,攻击方加算,+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1372.py#22
+秘卷,通用,15702,元素圣物,PassiveAddTargetState 行39 → 1372,属性定值,动态（Func404）,武器 / DebuffProb,CallBack0,CommonChangeWeaponAttr,state/st1372.py#23
+秘卷,通用,15706,双刃之剑,PassiveAddState 行18 → 1475,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1475.py#22
+秘卷,通用,15706,双刃之剑,PassiveAddState 行18 → 1475,攻击方加算,+0.5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1475.py#26
+秘卷,通用,15706,双刃之剑,PassiveAddState 行26 → 1487,抗性,动态（Func404）,DAM_MASK_CLASS / DAM_MASK_ELEMENT,StateCountAction,CommonModifyDamResistance,state/st1487.py#22
+秘卷,通用,15706,双刃之剑,PassiveAddState 行26 → 1487,攻击方加算,+0.5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1487.py#26
+秘卷,通用,15707,战场老兵,PassiveAddState 行17 → 1139,属性定值,动态（Func404）,角色 / HPMax,StateCountAction,CommonChangeAttr,state/st1139.py#21
+秘卷,通用,15707,战场老兵,PassiveAddState 行26 → 1350,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st1350.py#21
+秘卷,通用,15707,战场老兵,PassiveAddState 行26 → 1350,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st1350.py#22
+秘卷,通用,15708,魔鬼契约,本体,属性比例,-50%,角色 / HPMax,Action1,CommonChangeAttr,relic/p15708.py#18
+秘卷,通用,15709,理性消费,PassiveAddState 行17 → 1852,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1852.py#25
+秘卷,通用,15709,理性消费,PassiveAddState 行21 → 1853,攻击方加算,+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1853.py#26
+秘卷,通用,15800,吞天秘卷,PassiveAddState 行17 → 33418,属性定值,动态（Func404）,角色 / ShieldMax,StateCountAction,CommonChangeAttr,state/st33418.py#22
+秘卷,通用,15800,吞天秘卷,PassiveAddState 行17 → 33418,属性定值,动态（Func404）,角色 / ArmorMax,StateCountAction,CommonChangeAttr,state/st33418.py#24

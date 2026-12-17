@@ -1,0 +1,1577 @@
+﻿类别,ID,代码名称,关联动作等级线索,所属组,写入项,类型筛选,动作或回调,写入函数,PC脚本与行号,证据,监听事件线索,同函数前置检查线索（含其他分支）
+秘卷,5701,野蛮拳套,等级 1,攻击方,加算+35%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5701.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckHitWeakness
+秘卷,5701,野蛮拳套,等级 2,攻击方,加算+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5701.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5702,偏折护盾,等级 1,受击方,乘算+90%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5702.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckTargetDist
+秘卷,5702,偏折护盾,等级 1,受击方,乘算-90%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5702.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckTargetDist
+秘卷,5702,偏折护盾,等级 2,受击方,乘算+90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#45,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckTargetDist
+秘卷,5702,偏折护盾,等级 2,受击方,乘算-90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#47,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckTargetDist
+秘卷,5702,偏折护盾,等级 2,受击方,乘算-90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#53,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckTargetDist
+秘卷,5702,偏折护盾,等级 2,受击方,乘算+90%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5702.py#55,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckTargetDist
+秘卷,5710,先声夺人,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5710.py#34,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+秘卷,5710,先声夺人,等级 2,攻击方,加算+60%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5710.py#44,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5711,虚张声势,等级 1,攻击方,加算+25%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5711.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5711,虚张声势,等级 2,攻击方,加算+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5711.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5715,元素奥能,等级 1/2,攻击方,加算+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5715.py#28,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5720,鹰眼瞄具,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5720.py#30,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckHitWeakness、CheckFromWeapon
+秘卷,5729,雪地战靴,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5729.py#30,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFightType、CheckTargetPointBaseSummon、CheckReason
+秘卷,5738,厄运诅咒,等级 1/2,攻击方,加算+75%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5738.py#28,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5744,为所欲为,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,relic/p5744.py#38,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5744,为所欲为,等级 2,攻击方,加算动态,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5744.py#42,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+秘卷,5756,投币攻击,等级 2,技能记录,加算+60%,武器,DoCallBackAction3,PassiveCBChangeSkillDamFactor,relic/p5756.py#38,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5759,凌空打击,等级 1/2,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5759.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACK、MSG_WAR_PERFORM,CheckMoveStatusList、CheckFromPointPerform
+秘卷,5759,凌空打击,等级 2,受击方,乘算-90%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5759.py#34,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckMoveStatusList、CheckFromPointPerform
+秘卷,5767,随缘枪法,等级 1,幸运一击,概率+20 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5767.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5767,随缘枪法,等级 1,攻击方,加算-20%,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5767.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTriggerLuckyHit
+秘卷,5767,随缘枪法,等级 2,幸运一击,概率+20 个百分点,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,relic/p5767.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5768,元素折磨,等级 1,幸运一击,概率+20 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5768.py#28,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState
+秘卷,5768,元素折磨,等级 2,幸运一击,概率+20 个百分点,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,relic/p5768.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState
+秘卷,5771,狂战之魂,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5771.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5771,狂战之魂,等级 2,幸运一击,概率动态,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,relic/p5771.py#30,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5772,无情打击,等级 1,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5772.py#27,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness
+秘卷,5772,无情打击,等级 1,幸运一击,概率-50 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5772.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness
+秘卷,5772,无情打击,等级 2,暴击倍率,原倍率×1+0.5,须有暴击倍率字段,DoCallBackAction1,EventChangeDamCrazyEff,relic/p5772.py#34,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTriggerLuckyHit
+秘卷,5772,无情打击,等级 2,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,relic/p5772.py#39,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness
+秘卷,5781,火焰碎片,等级 1,攻击方,加算+50%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5781.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5781,火焰碎片,等级 1,攻击方,加算+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5781.py#34,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5781,火焰碎片,等级 2,攻击方,加算+75%,元素,DoCallBackAction2,EventChangeDamFactor,relic/p5781.py#41,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+秘卷,5782,雷电碎片,等级 1,攻击方,加算+50%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5782.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5782,雷电碎片,等级 1,攻击方,加算+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5782.py#34,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5782,雷电碎片,等级 2,攻击方,加算+75%,元素,DoCallBackAction2,EventChangeDamFactor,relic/p5782.py#41,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+秘卷,5783,腐蚀碎片,等级 1,攻击方,加算+50%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5783.py#34,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5783,腐蚀碎片,等级 1,攻击方,加算+25%,元素,DoCallBackAction0,EventChangeDamFactor,relic/p5783.py#36,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5783,腐蚀碎片,等级 2,攻击方,加算+75%,元素,DoCallBackAction2,EventChangeDamFactor,relic/p5783.py#43,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+秘卷,5790,事功各半,等级 1,技能记录,乘算+100%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,relic/p5790.py#34,参数可追溯，触发条件另核,MSG_WAR_PERFORM_START,CheckFromPointPerform、CheckRandom
+秘卷,5790,事功各半,等级 2,技能记录,乘算+100%,技能,DoCallBackAction3,PassiveCBChangeSkillDamFactor,relic/p5790.py#46,参数可追溯，触发条件另核,MSG_WAR_PERFORM_START,CheckFromPointPerform、CheckRandom
+秘卷,5790,事功各半,,技能记录,乘算+100%,技能,DoCallBackAction6,PassiveCBChangeSkillDamFactor,relic/p5790.py#54,参数可追溯，触发条件另核,,CheckInPointPerform、CheckRandom
+秘卷,5790,事功各半,,技能记录,乘算+100%,技能,DoCallBackAction7,PassiveCBChangeSkillDamFactor,relic/p5790.py#62,参数可追溯，触发条件另核,,CheckInPointPerform、CheckRandom
+秘卷,5797,雷电狂热,等级 1,攻击方,加算+75%,元素,DoCallBackAction1,EventChangeDamFactor,relic/p5797.py#40,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、PassiveCBCheckTargetHasState
+秘卷,5797,雷电狂热,等级 2,攻击方,加算+75%,元素,DoCallBackAction3,EventChangeDamFactor,relic/p5797.py#54,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+秘卷,5803,穿云神箭,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,relic/p5803.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5803,穿云神箭,等级 2,攻击方,加算动态,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5803.py#30,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5816,余弹之辉,等级 1/2,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,relic/p5816.py#28,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5817,备弹之光,等级 2,幸运一击,概率+25 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5817.py#27,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5827,灵蕴宝典,等级 1,攻击方,加算+120%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5827.py#28,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+秘卷,5827,灵蕴宝典,等级 2,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5827.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+秘卷,5829,合理幸运,等级 1,幸运一击,概率+80 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,relic/p5829.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5829,合理幸运,等级 2,幸运一击,概率+80 个百分点,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,relic/p5829.py#30,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5835,意外过载,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5835.py#28,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckRandom
+秘卷,5835,意外过载,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5835.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckEventWeaponType、CheckRandom
+秘卷,5835,意外过载,,攻击方,乘算+100%,未限类型,DoCallBackAction3,EventChangeDamFactor,relic/p5835.py#44,参数可追溯，触发条件另核,,
+秘卷,5835,意外过载,,攻击方,乘算+200%,未限类型,DoCallBackAction4,EventChangeDamFactor,relic/p5835.py#48,参数可追溯，触发条件另核,,
+秘卷,5836,趁其不备,等级 1,攻击方,加算+45%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5836.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+秘卷,5836,趁其不备,等级 2,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5836.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+秘卷,5837,重型法师,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5837.py#28,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+秘卷,5837,重型法师,等级 2,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5837.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+秘卷,5838,睚眦必报,等级 2,攻击方,加算+80%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5838.py#42,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+秘卷,5838,睚眦必报,等级 2,攻击方,加算+40%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5838.py#44,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+秘卷,5847,事不过三,等级 1/2,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5847.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+秘卷,5851,铁索连环,等级 1,受击方,乘算-30%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5851.py#36,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckIsShareDamage、EventCBCheckTargetCDByMark
+秘卷,5851,铁索连环,等级 2,受击方,乘算-100%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5851.py#42,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckIsShareDamage
+秘卷,5851,铁索连环,等级 2,受击方,乘算-30%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5851.py#51,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckIsShareDamage、EventCBCheckTargetCDByMark
+秘卷,5852,标准弹丸,等级 1,攻击方,加算动态,武器,DoCallBackAction2,EventChangeDamFactor,relic/p5852.py#43,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckEventWeaponBulletType
+秘卷,5854,特种弹丸,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,relic/p5854.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckEventWeaponBulletType
+秘卷,5862,破法子弹,等级 1,攻击方,加算+40%,未限类型,DoCallBackAction1,EventChangeDamFactor,relic/p5862.py#42,参数可追溯，触发条件另核,MSG_WAR_PERFORM,PassiveCBCheckTargetHasState
+秘卷,5862,破法子弹,等级 1,攻击方,加算+40%,未限类型,DoCallBackAction2,EventChangeDamFactor,relic/p5862.py#49,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,PassiveCBCheckTargetHasState
+秘卷,5878,见机行事,等级 1,技能记录,加算+60%,技能,DoCallBackAction5,PassiveCBChangeSkillDamFactor,relic/p5878.py#47,参数可追溯，触发条件另核,MSG_WAR_USE_THROWPF,
+秘卷,5878,见机行事,等级 2,技能记录,加算+100%,技能,DoCallBackAction6,PassiveCBChangeSkillDamFactor,relic/p5878.py#52,参数可追溯，触发条件另核,MSG_WAR_USE_THROWPF,
+秘卷,5929,老旧战靴,等级 1,攻击方,加算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5929.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFightType
+秘卷,5939,破碎子弹,等级 1,攻击方,加算-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5939.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckShieldOrArmor
+秘卷,5951,突然哑火,,攻击方,乘算-100%,武器,DoCallBackAction1,EventChangeDamFactor,relic/p5951.py#25,参数可追溯，触发条件另核,,
+秘卷,5953,欺软怕硬,等级 1,攻击方,乘算-30%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5953.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckVictimFightType
+秘卷,5960,元素敏感,等级 1,受击方,加算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,relic/p5960.py#22,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHasState
+觉醒,2025,双持大师,等级 1,攻击方,加算+100%,武器,DoCallBackAction0,EventChangeDamFactor,talent/p2025.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2025,双持大师,等级 2,攻击方,加算+125%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p2025.py#38,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2025,双持大师,等级 3,攻击方,加算+150%,武器,DoCallBackAction2,EventChangeDamFactor,talent/p2025.py#43,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2035,幸运弹药,等级 1/2,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p2035.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2035,幸运弹药,等级 3,幸运一击,概率+40 个百分点,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,talent/p2035.py#38,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2037,强化爆炸,等级 1,攻击方,加算+30%,未限类型,DoCallBackAction20,EventChangeDamFactor,talent/p2037.py#58,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponType
+觉醒,2037,强化爆炸,等级 2,攻击方,加算+45%,未限类型,DoCallBackAction21,EventChangeDamFactor,talent/p2037.py#63,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponType
+觉醒,2037,强化爆炸,等级 3,攻击方,加算+100%,未限类型,DoCallBackAction22,EventChangeDamFactor,talent/p2037.py#68,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponType
+觉醒,2039,爆炸狂魔,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2039.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponType
+觉醒,2039,爆炸狂魔,等级 2,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2039.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponType
+觉醒,2039,爆炸狂魔,等级 3,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2039.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponType
+觉醒,2039,爆炸狂魔,,攻击方,加算动态、乘算+100%,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p2039.py#50,参数可追溯，触发条件另核,,
+觉醒,2043,定点爆破,等级 1/2,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2043.py#37,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckHitVictimCnt
+觉醒,2043,定点爆破,等级 1/2,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2043.py#43,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckHitVictimCnt
+觉醒,2043,定点爆破,等级 3,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2043.py#50,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckHitVictimCnt
+觉醒,2043,定点爆破,等级 3,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction3,PassiveCBChangeSkillDamFactor,talent/p2043.py#56,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckHitVictimCnt
+觉醒,2045,定点爆破,等级 1,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2045.py#37,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2045,定点爆破,等级 1,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2045.py#43,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,
+觉醒,2045,定点爆破,等级 2,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2045.py#50,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2045,定点爆破,等级 2,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction3,PassiveCBChangeSkillDamFactor,talent/p2045.py#56,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,
+觉醒,2045,定点爆破,等级 3,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction4,PassiveCBChangeSkillDamFactor,talent/p2045.py#63,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2045,定点爆破,等级 3,技能记录,乘算+15%×效果等级+15%,未限类型,DoCallBackAction5,PassiveCBChangeSkillDamFactor,talent/p2045.py#69,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,
+觉醒,2103,超巨光球,等级 3,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2103.py#33,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2111,元素之怒,等级 1/2,攻击方,加算+30%×效果等级,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2111.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+觉醒,2111,元素之怒,等级 3,攻击方,加算+120%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2111.py#39,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+觉醒,2125,火焰支配,等级 1/2/3,攻击方,加算+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p2125.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,2126,雷电支配,等级 1/2,攻击方,加算+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p2126.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,2126,雷电支配,等级 3,攻击方,加算+120%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p2126.py#39,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState
+觉醒,2126,雷电支配,等级 3,攻击方,加算+120%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p2126.py#44,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,2126,雷电支配,等级 3,攻击方,加算+240%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p2126.py#48,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、CheckFromWeapon、CheckTargetHasState
+觉醒,2127,腐蚀支配,等级 1/2/3,攻击方,加算+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p2127.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,2207,绝对优势,等级 1,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2207.py#35,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2207,绝对优势,等级 2,技能记录,加算动态,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2207.py#40,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2207,绝对优势,等级 3,技能记录,加算动态,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2207.py#45,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2214,巨神领域,等级 1,攻击方,加算+40%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2214.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+觉醒,2214,巨神领域,等级 2,攻击方,加算+80%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2214.py#38,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+觉醒,2214,巨神领域,等级 3,攻击方,加算+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2214.py#44,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+觉醒,2216,子弹风暴,等级 1/2,攻击方,加算+30%×效果等级,武器,DoCallBackAction0,EventChangeDamFactor,talent/p2216.py#44,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,2216,子弹风暴,等级 1/2,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p2216.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,2216,子弹风暴,等级 3,攻击方,加算+100%,武器,DoCallBackAction2,EventChangeDamFactor,talent/p2216.py#55,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,2216,子弹风暴,等级 3,幸运一击,概率动态,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p2216.py#56,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,2220,巨型爆破,等级 3,技能记录,乘算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2220.py#33,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2301,御雷要术,等级 1,技能记录,加算+200%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2301.py#33,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2301,御雷要术,等级 2,技能记录,加算+300%,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2301.py#40,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2301,御雷要术,等级 3,技能记录,加算+400%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2301.py#47,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2301,御雷要术,等级 3,技能记录,加算+400%、乘算+50%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2301.py#50,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、PassiveCBCheckTargetHasState
+觉醒,2312,电激雷引,等级 1,技能记录,加算+50%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2312.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckHasState
+觉醒,2404,神灵护佑,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p2404.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2404,神灵护佑,等级 2,幸运一击,概率动态,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,talent/p2404.py#38,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,2407,强力冲击,等级 1,攻击方,加算+200%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p2407.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+觉醒,2407,强力冲击,等级 2,攻击方,加算+300%、乘算+100%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p2407.py#36,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+觉醒,2407,强力冲击,等级 2,攻击方,加算+300%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p2407.py#40,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+觉醒,2407,强力冲击,等级 3,攻击方,加算+400%、乘算+200%,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2407.py#46,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+觉醒,2407,强力冲击,等级 3,攻击方,加算+400%,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2407.py#50,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+觉醒,2415,坚韧不屈,等级 1,技能记录,乘算动态,元素类别,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p2415.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+觉醒,2415,坚韧不屈,等级 2,技能记录,乘算动态,元素类别,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2415.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+觉醒,2415,坚韧不屈,等级 3,技能记录,乘算动态,元素类别,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2415.py#39,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+觉醒,2609,急弦快射,等级 1/2/3,幸运一击,概率动态,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p2609.py#69,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckSkillCollectInfo
+觉醒,2614,连弦并发,等级 1/2/3,攻击方,乘算动态,技能,DoCallBackAction1,EventSetSkillDamFactor,talent/p2614.py#41,参数可追溯，触发条件另核,MSG_WAR_TRIGGERCARTOON,
+觉醒,2705,凝光剑气,,技能记录,乘算+100%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,talent/p2705.py#40,参数可追溯，触发条件另核,,
+觉醒,2705,凝光剑气,,技能记录,乘算+200%,技能,DoCallBackAction3,PassiveCBChangeSkillDamFactor,talent/p2705.py#45,参数可追溯，触发条件另核,,
+觉醒,2716,蕴剑藏神,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2716.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,2802,妖星A2,等级 3,受击方,乘算+15%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2802.py#34,参数可追溯，触发条件另核,MSG_WAR_ATTACK、MSG_WAR_PERFORM,CheckHasStateFromSelf
+觉醒,2806,妖星A6,等级 1,受击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p2806.py#33,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2806,妖星A6,等级 2,受击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p2806.py#39,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2806,妖星A6,等级 3,受击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p2806.py#45,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,2818,妖星C6,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,talent/p2818.py#34,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetHasState
+觉醒,2818,妖星C6,等级 2,攻击方,加算动态,武器,DoCallBackAction1,EventChangeDamFactor,talent/p2818.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetHasState
+觉醒,2818,妖星C6,等级 3,攻击方,加算动态,武器,DoCallBackAction2,EventChangeDamFactor,talent/p2818.py#46,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetHasState
+觉醒,2818,妖星C6,等级 3,攻击方,乘算动态,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p2818.py#52,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetHasState
+觉醒,2901,江河之力,等级 1/2/3,攻击方,加算动态,技能,DoCallBackAction3,EventChangeDamFactor,talent/p2901.py#57,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,2902,反击之潮,等级 3,攻击方,加算动态,技能,DoCallBackAction2,EventChangeDamFactor,talent/p2902.py#51,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,2907,拳拳到肉,等级 3,攻击方,乘算+50%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p2907.py#36,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,2908,破浪一击,等级 1,技能记录,乘算动态,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p2908.py#25,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,3006,灰飞烟灭,等级 1,攻击方,乘算+100%,武器,DoCallBackAction0,EventChangeDamFactor,talent/p3006.py#27,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、CheckStateStatistics
+觉醒,3007,魂飞魄散,等级 3,攻击方,乘算+100%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3007.py#34,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckFromPointPerform、CheckRandom
+觉醒,3011,篆纹宝具,等级 1,攻击方,加算动态,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3011.py#35,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,3011,篆纹宝具,等级 2,攻击方,加算动态,技能,DoCallBackAction1,EventChangeDamFactor,talent/p3011.py#40,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,3011,篆纹宝具,等级 3,攻击方,加算动态,技能,DoCallBackAction2,EventChangeDamFactor,talent/p3011.py#45,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,3018,荡尽八方,等级 1,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3018.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,3018,荡尽八方,等级 2,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3018.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,3018,荡尽八方,等级 3,攻击方,加算动态,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p3018.py#39,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,3105,降世之焱,等级 1,攻击方,乘算+100%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3105.py#31,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+觉醒,3105,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p3105.py#41,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckRandom
+觉醒,3105,降世之焱,等级 2,攻击方,乘算+100%,技能,DoCallBackAction1,EventChangeDamFactor,talent/p3105.py#43,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckRandom
+觉醒,3105,降世之焱,等级 3,攻击方,乘算+300%,技能,DoCallBackAction3,EventChangeDamFactor,talent/p3105.py#54,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckRandom
+觉醒,3105,降世之焱,等级 3,攻击方,乘算+200%,技能,DoCallBackAction3,EventChangeDamFactor,talent/p3105.py#56,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckRandom
+觉醒,3107,燃烧子弹,等级 1/2/3,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3107.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckSkillCollectInfo
+觉醒,3108,幸运火焰,等级 1/2,攻击方,加算动态,火,DoCallBackAction0,EventChangeDamFactor,talent/p3108.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,3108,幸运火焰,等级 3,攻击方,加算+120%、乘算+33%,火,DoCallBackAction1,EventChangeDamFactor,talent/p3108.py#36,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckShieldOrArmor
+觉醒,3108,幸运火焰,等级 3,攻击方,加算+120%,火,DoCallBackAction1,EventChangeDamFactor,talent/p3108.py#38,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckShieldOrArmor
+觉醒,3113,燎原烈火,等级 1/2/3,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p3113.py#38,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,3114,火焰解放,等级 3,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p3114.py#36,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,3117,燎原之心,等级 1,技能记录,加算动态,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p3117.py#27,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,
+觉醒,3119,降世之焱,等级 1,攻击方,乘算+100%,技能,DoCallBackAction10,EventChangeDamFactor,talent/p3119.py#40,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent
+觉醒,3119,降世之焱,等级 1,攻击方,乘算+100%,技能,DoCallBackAction10,EventChangeDamFactor,talent/p3119.py#48,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#66,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+300%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#67,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#68,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#70,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#71,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#72,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#84,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+300%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#85,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#86,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#88,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+200%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#89,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 2,攻击方,乘算+100%,技能,DoCallBackAction14,EventChangeDamFactor,talent/p3119.py#90,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 3,攻击方,乘算+300%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#109,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 3,攻击方,乘算+200%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#111,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 3,攻击方,乘算+300%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#123,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3119,降世之焱,等级 3,攻击方,乘算+200%,技能,DoCallBackAction19,EventChangeDamFactor,talent/p3119.py#125,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckTalent、CheckRandom
+觉醒,3207,贯穿星辰,等级 2,攻击方,加算+45%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3207.py#34,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,3207,贯穿星辰,等级 3,攻击方,加算+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3207.py#41,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、CheckRandom
+觉醒,3207,贯穿星辰,等级 3,攻击方,加算+90%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3207.py#43,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、CheckRandom
+觉醒,3209,无尽星空,等级 1,攻击方,加算动态、乘算+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3209.py#40,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckStateStatistics、EventCBCheckPerformMode、CheckFromPointPerform
+觉醒,3209,无尽星空,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3209.py#42,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckStateStatistics、EventCBCheckPerformMode、CheckFromPointPerform
+觉醒,3209,无尽星空,等级 2,攻击方,加算动态、乘算+60%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3209.py#50,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckStateStatistics、EventCBCheckPerformMode、CheckFromPointPerform
+觉醒,3209,无尽星空,等级 2,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3209.py#52,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckStateStatistics、EventCBCheckPerformMode、CheckFromPointPerform
+觉醒,3209,无尽星空,等级 3,攻击方,加算动态、乘算+100%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3209.py#60,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckStateStatistics、EventCBCheckPerformMode、CheckFromPointPerform
+觉醒,3209,无尽星空,等级 3,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3209.py#62,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckStateStatistics、EventCBCheckPerformMode、CheckFromPointPerform
+觉醒,3311,火力回收,等级 3,攻击方,乘算+60%,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p3311.py#57,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckSkillCollectInfo、CheckInPointPerform
+觉醒,3315,锦上添花,等级 1/2/3,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3315.py#59,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness、CheckEventWeaponTypeInPointType
+觉醒,3315,锦上添花,等级 1/2/3,幸运一击,概率+60 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3315.py#63,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness、CheckEventWeaponTypeInPointType、CheckHasState
+觉醒,3316,战斗步伐,等级 1/2/3,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,talent/p3316.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+觉醒,3503,霜刃刺骨,等级 1/2/3,攻击方,乘算动态,未限类型,DoCallBackAction9,EventChangeDamFactor,talent/p3503.py#80,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,3503,霜刃刺骨,等级 1/2/3,攻击方,乘算动态,未限类型,DoCallBackAction9,EventChangeDamFactor,talent/p3503.py#81,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,3503,霜刃刺骨,等级 1/2/3,攻击方,乘算+100%,未限类型,DoCallBackAction9,EventChangeDamFactor,talent/p3503.py#84,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+觉醒,3510,疾风骤雪,等级 1/2/3,受击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3510.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,3510,疾风骤雪,等级 1/2/3,技能记录,乘算动态,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p3510.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,EventCBCheckBreakFlaw
+觉醒,3513,霜华满天,等级 3,攻击方,乘算动态,技能,DoCallBackAction0,EventChangeDamFactor,talent/p3513.py#36,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,3517,朔风凛冽,等级 1/2/3,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3517.py#35,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,3601,笔力遒劲,等级 3,攻击方,乘算+75%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3601.py#38,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform、CheckTargetDist
+觉醒,3602,聚墨齐挥,等级 1/2/3,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3602.py#52,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,3603,墨幕铺陈,等级 3,技能记录,乘算+80%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p3603.py#41,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckSkillCollectInfo、CheckInPointPerform
+觉醒,3612,乾坤墨移,等级 1,攻击方,加算动态、乘算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3612.py#29,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetInInkArea
+觉醒,3612,乾坤墨移,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3612.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetInInkArea
+觉醒,3613,墨影幽恒,等级 1,攻击方,加算+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3613.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromMinorPerform、CheckHasState
+觉醒,3613,墨影幽恒,等级 2,攻击方,加算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p3613.py#50,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromMinorPerform、CheckHasState
+觉醒,3613,墨影幽恒,等级 3,攻击方,加算+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3613.py#55,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromMinorPerform、CheckHasState
+觉醒,3614,远绘近染,等级 1/2,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3614.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,3614,远绘近染,等级 1/2,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3614.py#38,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,3614,远绘近染,等级 1/2,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3614.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState、CheckTargetDist
+觉醒,3614,远绘近染,等级 1/2,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p3614.py#49,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState、CheckTargetDist
+觉醒,3614,远绘近染,等级 3,攻击方,加算动态,未限类型,DoCallBackAction4,EventChangeDamFactor,talent/p3614.py#57,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,3614,远绘近染,等级 3,幸运一击,概率动态,须有幸运字段,DoCallBackAction4,EventCBChangeLuckyHit,talent/p3614.py#60,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+觉醒,3614,远绘近染,等级 3,攻击方,加算动态,未限类型,DoCallBackAction4,EventChangeDamFactor,talent/p3614.py#67,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState、CheckTargetDist
+觉醒,3614,远绘近染,等级 3,幸运一击,概率动态,须有幸运字段,DoCallBackAction4,EventCBChangeLuckyHit,talent/p3614.py#71,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState、CheckTargetDist
+觉醒,3616,浴墨蚀心,等级 2/3,攻击方,加算动态,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p3616.py#60,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,3701,摧岳劲诀,等级 3,攻击方,乘算+100%,元素类别,DoCallBackAction0,EventChangeDamFactor,talent/p3701.py#39,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,3707,罡劲贯岳,等级 3,攻击方,乘算+50%,元素类别,DoCallBackAction0,EventChangeDamFactor,talent/p3707.py#62,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFightType
+觉醒,3813,深度腐蚀,等级 1,攻击方,加算+40%,腐蚀,Action1,CommonChangeBaseDamRatio,talent/p3813.py#17,参数可追溯，触发条件另核,,
+觉醒,3813,深度腐蚀,等级 2,攻击方,加算+80%,腐蚀,Action2,CommonChangeBaseDamRatio,talent/p3813.py#21,参数可追溯，触发条件另核,,
+觉醒,3813,深度腐蚀,等级 3,攻击方,加算+120%,腐蚀,Action3,CommonChangeBaseDamRatio,talent/p3813.py#25,参数可追溯，触发条件另核,,
+觉醒,3906,月华迸发,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p3906.py#44,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckWeaponType
+觉醒,3906,月华迸发,等级 2/3,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3906.py#53,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckWeaponType
+觉醒,3906,月华迸发,等级 2/3,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p3906.py#57,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckWeaponType
+觉醒,3915,胧月增辉,,技能记录,乘算动态,未限类型,DoCallBackAction36,PassiveCBChangeSkillDamFactor,talent/p3915.py#109,参数可追溯，触发条件另核,,CheckFromPointPerform
+觉醒,5002,久经沙场,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5002.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5004,无距之球,等级 1,技能记录,乘算+100%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p5004.py#24,参数可追溯，触发条件另核,MSG_WAR_PERFORM,
+觉醒,5005,毒性爆发,等级 1,技能记录,乘算+30%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,talent/p5005.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+觉醒,5023,流星火陨,等级 1,攻击方,加算+500%,技能,DoCallBackAction0,EventChangeDamFactor,talent/p5023.py#23,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckSkillCollectInfo
+觉醒,5027,步坦协同,等级 1,攻击方,加算+200%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p5027.py#43,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState
+觉醒,5027,步坦协同,等级 1,幸运一击,概率+100 个百分点,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,talent/p5027.py#44,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState
+觉醒,5031,墨舞激荡,等级 1,攻击方,乘算-60%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5031.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckTargetDist
+觉醒,5031,墨舞激荡,等级 1,技能记录,乘算+200%,元素类别,DoCallBackAction1,PassiveCBChangeSkillDamFactor,talent/p5031.py#32,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformIsInkPerform
+觉醒,5041,昙华天诀,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5041.py#26,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+觉醒,5201,武艺专精,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5201.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+觉醒,5201,武艺专精,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5201.py#27,参数可追溯，触发条件另核,MSG_WAR_PERFORM,
+觉醒,5202,技艺超群,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5202.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+觉醒,5202,技艺超群,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5202.py#27,参数可追溯，触发条件另核,MSG_WAR_PERFORM,
+觉醒,5203,元素禁制,等级 1,攻击方,乘算+125%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5203.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,5203,元素禁制,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5203.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,5204,元素增幅,等级 1,攻击方,乘算+125%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5204.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,5205,精湛武艺,等级 1,暴击倍率,原倍率×1+2,须有暴击倍率字段,DoCallBackAction0,EventChangeDamCrazyEff,talent/p5205.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACK、MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+觉醒,5205,精湛武艺,等级 1,幸运一击,概率+75 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p5205.py#27,参数可追溯，触发条件另核,MSG_WAR_ATTACK、MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+觉醒,5207,腐蚀之触,等级 1,受击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5207.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckTargetHasState
+觉醒,5208,雷电之威,等级 1,攻击方,加算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5208.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetHasState
+觉醒,5209,玻璃大炮,等级 1,攻击方,乘算+200%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5209.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5213,急火攻心,等级 1,攻击方,乘算-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5213.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5407,元素之怒,等级 1/2,攻击方,加算+30%×效果等级,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5407.py#34,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+觉醒,5407,元素之怒,等级 3,攻击方,加算+120%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p5407.py#41,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+觉醒,5408,火焰支配,等级 1/2/3,攻击方,加算+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p5408.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,5409,雷电支配,等级 1/2,攻击方,加算+40%×效果等级,元素,DoCallBackAction0,EventChangeDamFactor,talent/p5409.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,5409,雷电支配,等级 3,攻击方,加算+120%,武器,DoCallBackAction1,EventChangeDamFactor,talent/p5409.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState
+觉醒,5409,雷电支配,等级 3,攻击方,加算+120%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p5409.py#45,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+觉醒,5409,雷电支配,等级 3,攻击方,加算+240%,元素,DoCallBackAction2,EventChangeDamFactor,talent/p5409.py#50,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、CheckFromWeapon、CheckTargetHasState
+觉醒,5410,巨神领域,等级 1,攻击方,加算+40%,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5410.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+觉醒,5410,巨神领域,等级 2,攻击方,加算+80%,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5410.py#40,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+觉醒,5410,巨神领域,等级 3,攻击方,加算+150%,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p5410.py#47,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+觉醒,5411,子弹风暴,等级 1/2,攻击方,加算+30%×效果等级,武器,DoCallBackAction0,EventChangeDamFactor,talent/p5411.py#44,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,5411,子弹风暴,等级 1/2,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,talent/p5411.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,5411,子弹风暴,等级 3,攻击方,加算+100%,武器,DoCallBackAction2,EventChangeDamFactor,talent/p5411.py#55,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,5411,子弹风暴,等级 3,幸运一击,概率动态,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,talent/p5411.py#56,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckWeaponBulletCnt
+觉醒,5422,荡尽八方,等级 1,攻击方,加算动态,未限类型,DoCallBackAction1,EventChangeDamFactor,talent/p5422.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5422,荡尽八方,等级 2,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,talent/p5422.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5422,荡尽八方,等级 3,攻击方,加算动态,未限类型,DoCallBackAction3,EventChangeDamFactor,talent/p5422.py#39,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5423,幸运火焰,等级 1/2,攻击方,加算动态,火,DoCallBackAction0,EventChangeDamFactor,talent/p5423.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+觉醒,5423,幸运火焰,等级 3,攻击方,加算+120%、乘算+33%,火,DoCallBackAction1,EventChangeDamFactor,talent/p5423.py#36,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckShieldOrArmor
+觉醒,5423,幸运火焰,等级 3,攻击方,加算+120%,火,DoCallBackAction1,EventChangeDamFactor,talent/p5423.py#38,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckShieldOrArmor
+觉醒,5427,弹夹改造,等级 1/2/3,攻击方,乘算+20%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5427.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness
+觉醒,5428,测试用天赋,等级 1/2/3,攻击方,乘算+20%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,talent/p5428.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness
+觉醒,5429,战斗步伐,等级 1/2/3,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,talent/p5429.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+觉醒,5431,深度腐蚀,等级 1,攻击方,加算+40%,腐蚀,Action1,CommonChangeBaseDamRatio,talent/p5431.py#17,参数可追溯，触发条件另核,,
+觉醒,5431,深度腐蚀,等级 2,攻击方,加算+80%,腐蚀,Action2,CommonChangeBaseDamRatio,talent/p5431.py#21,参数可追溯，触发条件另核,,
+觉醒,5431,深度腐蚀,等级 3,攻击方,加算+120%,腐蚀,Action3,CommonChangeBaseDamRatio,talent/p5431.py#25,参数可追溯，触发条件另核,,
+灵佑,13506,元素大师,等级 1,攻击方,乘算+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13506.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,EventCBGetTargetAbnormalStateNum
+灵佑,13506,元素大师,等级 1,攻击方,乘算+90%,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13506.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,EventCBGetTargetAbnormalStateNum
+灵佑,13509,淘汰之刃,等级 1,技能记录,加算动态,技能,DoCallBackAction4,PassiveCBChangeSkillDamFactor,benediction/p13509.py#46,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckVictimFightType、CheckInPointPerform
+灵佑,13511,雷电使者,等级 1,攻击方,加算+200%,未限类型,DoCallBackAction1,EventChangeDamFactor,benediction/p13511.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+灵佑,13519,左右互搏,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,benediction/p13519.py#22,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+灵佑,13520,海啸之拳,等级 1,攻击方,乘算+300%,武器,DoCallBackAction0,EventChangeDamFactor,benediction/p13520.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform
+灵佑,13520,海啸之拳,等级 1,攻击方,乘算+300%,技能,DoCallBackAction1,EventChangeDamFactor,benediction/p13520.py#29,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+灵佑,13526,覆海极渊,等级 1,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13526.py#32,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、EventCBCheckPerformMode、CheckSkillCollectInfo
+灵佑,13528,毁天灭地,等级 1,技能记录,加算动态,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13528.py#23,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+灵佑,13531,千锤百炼,等级 1,攻击方,加算动态,技能,DoCallBackAction0,EventChangeDamFactor,benediction/p13531.py#23,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+灵佑,13532,抱元守一,,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13532.py#24,参数可追溯，触发条件另核,,
+灵佑,13533,先手优势,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13533.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+灵佑,13535,孤注一掷,等级 1,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13535.py#26,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、CheckHasState
+灵佑,13535,孤注一掷,等级 1,技能记录,加算动态,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13535.py#28,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、CheckHasState
+灵佑,13542,同舟共济,等级 1,受击方,乘算-30%,未限类型,DoCallBackAction1,EventChangeDamFactor,benediction/p13542.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+灵佑,13542,同舟共济,等级 1,暴击倍率,原倍率×1+3,须有暴击倍率字段,DoCallBackAction2,EventChangeDamCrazyEff,benediction/p13542.py#41,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromWeapon、PassiveCBCheckTargetHasState
+灵佑,13542,同舟共济,等级 1,攻击方,加算+250%,未限类型,DoCallBackAction2,EventChangeDamFactor,benediction/p13542.py#42,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromWeapon、PassiveCBCheckTargetHasState
+灵佑,13542,同舟共济,等级 1,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,benediction/p13542.py#43,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromWeapon、PassiveCBCheckTargetHasState
+灵佑,13543,星海罗盘,等级 1,技能记录,乘算+200%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,benediction/p13543.py#25,参数可追溯，触发条件另核,MSG_WAR_PERFORM_START,CheckFromPointPerform
+灵佑,13550,霜赐解脱,等级 1,攻击方,乘算+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,benediction/p13550.py#30,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+灵佑,13554,韵影交融,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13554.py#28,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+灵佑,13554,韵影交融,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13554.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+灵佑,13554,韵影交融,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13554.py#31,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+灵佑,13554,韵影交融,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13554.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHasState
+灵佑,13556,韵溢墨涌,等级 1,攻击方,乘算+300%,未限类型,DoCallBackAction3,EventChangeDamFactor,benediction/p13556.py#56,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform、CheckSkillCollectInfo
+灵佑,13557,驰墨涤魂,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13557.py#27,参数可追溯，触发条件另核,MSG_WAR_PERFORM,EventCBCheckTargetCDByMark、CheckInPointPerform
+灵佑,13574,急弦快雨,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13574.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+灵佑,13574,急弦快雨,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,benediction/p13574.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+灵佑,13705,技高一筹,,技能记录,乘算+100%,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,benediction/p13705.py#26,参数可追溯，触发条件另核,,
+灵佑,13705,技高一筹,,技能记录,乘算+200%,技能,DoCallBackAction2,PassiveCBChangeSkillDamFactor,benediction/p13705.py#30,参数可追溯，触发条件另核,,
+灵佑,13706,融会贯通,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,benediction/p13706.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+灵佑,13716,超前消费,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13716.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+灵佑,13722,战斗法师,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,benediction/p13722.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+灵佑,13727,积少成多,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,benediction/p13727.py#31,参数可追溯，触发条件另核,MSG_WAR_ACTIVE_SEASONSUIT、MSG_WAR_REMOVE_SEASONSUIT,
+灵佑,13731,符力回响,等级 1,攻击方,乘算动态,元素类别,DoCallBackAction0,EventChangeDamFactor,benediction/p13731.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,EventCBCheckPerfromInActivePerformTag
+灵佑,13732,S7-格子,等级 1,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,benediction/p13732.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+灵佑,13736,妖魂激荡,等级 1,技能记录,乘算动态,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,benediction/p13736.py#32,参数可追溯，触发条件另核,MSG_WAR_PERFORM,EventCBCheckPerfromInActivePerformTag、CheckPerformType
+灵佑,13737,魂玉拓位,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction1,CommonChangeBaseDamRatio,benediction/p13737.py#38,参数可追溯，触发条件另核,MSG_WAR_S8_CONTAINER_OPERATION,
+灵佑,13742,点符成金,等级 1,攻击方,乘算动态,未限类型,Action1,CommonChangeBaseDamRatio,benediction/p13742.py#20,参数可追溯，触发条件另核,,CheckHasSavedData
+灵佑,13742,点符成金,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction1,CommonChangeBaseDamRatio,benediction/p13742.py#37,参数可追溯，触发条件另核,MSG_WAR_S9_CONTAINER_OPERATION,
+铭刻,4807,烈焰强化,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4807.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,4808,腐蚀强化,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4808.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,4809,闪电强化,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4809.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,4820,元素亲和,等级 1,攻击方,乘算+65%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4820.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,4826,抵近攻击,等级 1,攻击方,乘算+35%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4826.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+铭刻,4827,遇强则强,等级 1,攻击方,乘算+40%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4827.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckVictimFightType
+铭刻,4854,不动如山,等级 1,技能记录,加算-50%,元素类别,DoCallBackAction0,PassiveCBChangeSkillDamFactor,inscription/p4854.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckShootStatus
+铭刻,4898,诅咒精灵,等级 1,受击方,加算-100%,未限类型,DoCallBackAction1,EventChangeDamFactor,inscription/p4898.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+铭刻,4905,噬星者,等级 1,技能记录,乘算动态,武器,DoCallBackAction0,PassiveCBChangeSkillDamFactor,inscription/p4905.py#23,参数可追溯，触发条件另核,MSG_WAR_DP,
+铭刻,4920,狂猎,等级 1,幸运一击,概率+80 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p4920.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetDist
+铭刻,4921,青铜虎炮,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4921.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,4923,狂鲨,等级 1,攻击方,乘算动态,武器,DoCallBackAction1,EventChangeDamFactor,inscription/p4923.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,4924,锐鸣炮,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p4924.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,4925,狱裂骨龙,等级 1,攻击方,乘算+100%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4925.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、CheckVictimEPFPosDist
+铭刻,4929,火焰狂龙,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4929.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,4930,贯日者,等级 1,技能记录,乘算动态,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,inscription/p4930.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckPerformType、CheckDirectDamage、CheckSkillCollectInfo
+铭刻,4936,棱镜,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,inscription/p4936.py#29,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,4955,寒霜,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4955.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckSkillCollectInfo
+铭刻,4963,自动追踪,等级 1,攻击方,加算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p4963.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,4964,磁暴线圈专属1,等级 1,攻击方,乘算动态,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p4964.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、CheckStateStatistics
+铭刻,4968,骤雨专属1,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p4968.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,4970,狱裂骨龙2,等级 1,攻击方,乘算+100%,武器,DoCallBackAction1,EventChangeDamFactor,inscription/p4970.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform
+铭刻,4977,爆炸3,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p4977.py#22,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckWeaponType
+铭刻,4987,爆炸6,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p4987.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,EventCheckDirectHit
+铭刻,4988,爆炸7,等级 1,攻击方,加算+75%,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p4988.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckHitVictimCnt
+铭刻,13006,烈焰强化-近战,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13006.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,13007,腐蚀强化-近战,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13007.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,13008,闪电强化-近战,等级 1,攻击方,乘算+50%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13008.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,13009,遇强则强-近战,等级 1,攻击方,乘算+40%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13009.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckVictimFightType
+铭刻,13011,元素亲和-近战,等级 1,攻击方,乘算+65%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13011.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+铭刻,13016,火锏,等级 1,幸运一击,概率+100 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13016.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform
+铭刻,13017,鸩鬼-普攻,等级 1,幸运一击,概率+100 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13017.py#31,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform
+铭刻,13028,彩虹,等级 1,攻击方,乘算动态,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13028.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,13043,织云,等级 1,暴击倍率,原倍率×1+1,须有暴击倍率字段,DoCallBackAction0,EventChangeDamCrazyEff,inscription/p13043.py#28,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform、PassiveCBCheckTargetHasState
+铭刻,13044,织云,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p13044.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,13045,迭代雷刹专属1,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13045.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、PassiveCBCheckTargetHasState
+铭刻,13052,弹夹连结2,等级 1,攻击方,乘算动态,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13052.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckRandom
+铭刻,13053,爆炸连袭（废弃）,等级 1,攻击方,乘算+150%,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p13053.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,
+铭刻,13080,法杖专属词条4,等级 1,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,inscription/p13080.py#31,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,13084,第一批法杖专属词条4,等级 1,攻击方,乘算+50%,武器,DoCallBackAction1,EventChangeDamFactor,inscription/p13084.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,EventCBCheckTargetCDByMark
+铭刻,13089,弹速伤害,等级 1,攻击方,加算+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,inscription/p13089.py#22,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+铭刻,13090,远近攻击,等级 1,攻击方,加算+35%,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13090.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetDist
+铭刻,13090,远近攻击,等级 1,幸运一击,概率+30 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13090.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetDist
+铭刻,13092,奖励幸运,等级 1,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13092.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,13097,幸运加速,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13097.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,13101,六方专属一,等级 1,幸运一击,概率+100 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13101.py#36,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckTargetHasState
+铭刻,13129,迭代雷刹专属1,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,inscription/p13129.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、PassiveCBCheckTargetHasState
+铭刻,13134,激光炮台专属1,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13134.py#22,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+铭刻,13140,迭代萤火专属1,等级 1,幸运一击,概率+60 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13140.py#37,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、CheckHitWeakness、CheckSkillCollectInfo、CheckInPointPerform、PassiveCheckInColdTime
+铭刻,13140,迭代萤火专属1,等级 1,幸运一击,概率+60 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,inscription/p13140.py#42,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、CheckHitWeakness、CheckSkillCollectInfo、CheckInPointPerform、PassiveCheckInColdTime
+秘卷相关天赋,50008,元素交融,等级 1/2/3,攻击方,乘算动态,技能,DoCallBackAction0,EventChangeDamFactor,relictalent/p50008.py#40,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+秘卷相关天赋,50008,元素交融,等级 1/2/3,攻击方,乘算动态,技能,DoCallBackAction0,EventChangeDamFactor,relictalent/p50008.py#42,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+秘卷相关天赋,50012,元素亲和,等级 1/2/3,技能记录,加算动态,火,DoCallBackAction4,PassiveCBChangeSkillDamFactor,relictalent/p50012.py#84,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、CheckHasState
+秘卷相关天赋,50012,元素亲和,等级 1/2/3,技能记录,加算动态,腐蚀,DoCallBackAction4,PassiveCBChangeSkillDamFactor,relictalent/p50012.py#87,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、CheckHasState
+秘卷相关天赋,50012,元素亲和,等级 1/2/3,技能记录,加算动态,雷,DoCallBackAction4,PassiveCBChangeSkillDamFactor,relictalent/p50012.py#90,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType、CheckHasState
+秘卷相关天赋,50017,剧毒针刺,等级 1,技能记录,乘算+250%,技能,DoCallBackAction0,PassiveCBChangeSkillDamFactor,relictalent/p50017.py#24,参数可追溯，触发条件另核,MSG_WAR_PERFORM_START,CheckFromPointPerform、CheckSelfAllBagBulletRatio
+状态,1015,换弹幸运一击,,幸运一击,概率动态,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st1015.py#22,参数可追溯，触发条件另核,,
+状态,1071,1402RX易伤状态,,受击方,乘算+4%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1071.py#25,参数可追溯，触发条件另核,,StateCheckFromSameItem、CheckFromPointPerform、CheckWeaponHasInscription
+状态,1071,1402RX易伤状态,,受击方,乘算+2%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1071.py#28,参数可追溯，触发条件另核,,StateCheckFromSameItem、CheckFromPointPerform、CheckWeaponHasInscription
+状态,1076,六发夺命,,技能记录,加算动态,武器,CallBack0,StateCBChangeSkillDamFactor,state/st1076.py#23,参数可追溯，触发条件另核,,
+状态,1082,铭刻,,攻击方,加算+10%×状态层数,武器,CallBack1,EventChangeDamFactor,state/st1082.py#29,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1094,阴阳魔镜：阳,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1094.py#20,参数可追溯，触发条件另核,,
+状态,1095,铭刻,,攻击方,加算+10%×状态层数,武器,CallBack1,EventChangeDamFactor,state/st1095.py#24,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1096,元素魔方：火焰,,攻击方,加算+50%,元素,CallBack0,EventChangeDamFactor,state/st1096.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1097,元素魔方：雷电,,攻击方,加算+50%,元素,CallBack0,EventChangeDamFactor,state/st1097.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1098,元素魔方：腐蚀,,攻击方,加算+50%,元素,CallBack0,EventChangeDamFactor,state/st1098.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1099,双刃之剑,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1099.py#25,参数可追溯，触发条件另核,,
+状态,1101,元素汇流,,攻击方,加算动态,元素,CallBack0,EventChangeDamFactor,state/st1101.py#25,参数可追溯，触发条件另核,,
+状态,1102,忍者无敌,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1102.py#25,参数可追溯，触发条件另核,,
+状态,1105,迅猛连击,,技能记录,乘算动态,武器,CallBack0,StateCBChangeSkillDamFactor,state/st1105.py#22,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1108,破釜沉舟,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1108.py#22,参数可追溯，触发条件另核,,
+状态,1109,元素圣物,,攻击方,加算+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1109.py#21,参数可追溯，触发条件另核,,
+状态,1112,武器减伤,,攻击方,加算-25%,武器,CallBack0,EventChangeDamFactor,state/st1112.py#20,参数可追溯，触发条件另核,,
+状态,1113,技能减伤,,攻击方,加算-25%,技能,CallBack0,EventChangeDamFactor,state/st1113.py#21,参数可追溯，触发条件另核,,
+状态,1122,军火商人,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st1122.py#21,参数可追溯，触发条件另核,,
+状态,1126,高级双持,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1126.py#20,参数可追溯，触发条件另核,,
+状态,1128,坚如磐石,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1128.py#20,参数可追溯，触发条件另核,,
+状态,1138,精英杀手,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1138.py#21,参数可追溯，触发条件另核,,
+状态,1141,疾速追杀,,幸运一击,概率+50 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1141.py#20,参数可追溯，触发条件另核,,
+状态,1144,短暂祝福【御】,,受击方,加算-90%,未限类型,CallBack0,EventChangeDamFactor,state/st1144.py#20,参数可追溯，触发条件另核,,
+状态,1147,短暂祝福【攻】,,攻击方,加算+200%,未限类型,CallBack0,EventChangeDamFactor,state/st1147.py#20,参数可追溯，触发条件另核,,
+状态,1150,铭刻4858计数加幸运一击,,幸运一击,概率动态,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1150.py#41,参数可追溯，触发条件另核,,
+状态,1152,铭刻4863易伤,,受击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1152.py#20,参数可追溯，触发条件另核,,
+状态,1161,双刃之剑,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1161.py#25,参数可追溯，触发条件另核,,
+状态,1168,勃勃生机,,攻击方,乘算+75%,武器,CallBack0,EventChangeDamFactor,state/st1168.py#20,参数可追溯，触发条件另核,,
+状态,1190,无情连击,,攻击方,加算+15%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1190.py#26,参数可追溯，触发条件另核,,
+状态,1202,伤害免疫,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1202.py#20,参数可追溯，触发条件另核,,
+状态,1215,铭刻4889,,攻击方,乘算+15%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1215.py#22,参数可追溯，触发条件另核,,CheckFromWeapon
+状态,1221,伤害加深,,受击方,乘算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1221.py#21,参数可追溯，触发条件另核,,
+状态,1223,极速支援,,攻击方,加算+15%,武器,CallBack0,EventChangeDamFactor,state/st1223.py#20,参数可追溯，触发条件另核,,
+状态,1224,惺惺相惜,,攻击方,加算+15%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1224.py#25,参数可追溯，触发条件另核,,
+状态,1234,蓄能草鞋,,技能记录,加算+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1234.py#23,参数可追溯，触发条件另核,,
+状态,1235,积水成渊,,技能记录,加算+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1235.py#23,参数可追溯，触发条件另核,,
+状态,1236,极速支援,,攻击方,加算+15%,武器,CallBack0,EventChangeDamFactor,state/st1236.py#20,参数可追溯，触发条件另核,,
+状态,1238,孤狼只影,,幸运一击,概率+25 个百分点,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1238.py#36,参数可追溯，触发条件另核,,
+状态,1238,孤狼只影,,幸运一击,概率动态,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1238.py#38,参数可追溯，触发条件另核,,
+状态,1251,祸福难料,,攻击方,加算+50%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1251.py#28,参数可追溯，触发条件另核,,
+状态,1269,备弹之光,,幸运一击,概率+25 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1269.py#31,参数可追溯，触发条件另核,,
+状态,1275,怪力爆发,,攻击方,加算+20%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1275.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#26,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#31,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#36,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#45,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#55,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#60,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1279,善恶二象,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1279.py#69,参数可追溯，触发条件另核,,CheckFromMinorPerform、CheckTargetHasState
+状态,1284,夺灵狂欢-幸运一击,,幸运一击,概率+100 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1284.py#28,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1287,元素世界,,攻击方,加算+0.1%×状态层数,火,CallBack1,EventChangeDamFactor,state/st1287.py#27,参数可追溯，触发条件另核,,
+状态,1288,元素世界,,攻击方,加算+0.1%×状态层数,腐蚀,CallBack1,EventChangeDamFactor,state/st1288.py#27,参数可追溯，触发条件另核,,
+状态,1289,元素世界,,攻击方,加算+0.1%×状态层数,雷,CallBack1,EventChangeDamFactor,state/st1289.py#27,参数可追溯，触发条件另核,,
+状态,1290,元素世界,,攻击方,乘算-100%,火,CallBack0,EventChangeDamFactor,state/st1290.py#21,参数可追溯，触发条件另核,,
+状态,1290,元素世界,,受击方,乘算-100%,火,CallBack1,EventChangeDamFactor,state/st1290.py#25,参数可追溯，触发条件另核,,
+状态,1291,元素世界,,攻击方,乘算-100%,腐蚀,CallBack0,EventChangeDamFactor,state/st1291.py#21,参数可追溯，触发条件另核,,
+状态,1291,元素世界,,受击方,乘算-100%,腐蚀,CallBack1,EventChangeDamFactor,state/st1291.py#25,参数可追溯，触发条件另核,,
+状态,1292,元素世界,,攻击方,乘算-100%,雷,CallBack0,EventChangeDamFactor,state/st1292.py#21,参数可追溯，触发条件另核,,
+状态,1292,元素世界,,受击方,乘算-100%,雷,CallBack1,EventChangeDamFactor,state/st1292.py#25,参数可追溯，触发条件另核,,
+状态,1293,元素世界,,受击方,加算+50%,火,CallBack0,EventChangeDamFactor,state/st1293.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1294,元素世界,,受击方,加算+50%,腐蚀,CallBack0,EventChangeDamFactor,state/st1294.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1295,元素世界,,受击方,加算+50%,雷,CallBack0,EventChangeDamFactor,state/st1295.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1306,反戈重击,,攻击方,乘算+75%,武器,CallBack0,EventChangeDamFactor,state/st1306.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1308,铭刻4950-迅锋切裂,,攻击方,乘算+50%,武器,CallBack0,EventChangeDamFactor,state/st1308.py#21,参数可追溯，触发条件另核,,CheckFromMinorPerform
+状态,1311,电剑专属铭刻,,攻击方,乘算+10%×状态层数+5%,武器,CallBack0,EventChangeDamFactor,state/st1311.py#23,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1327,每日挑战4672怪物无敌状态,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1327.py#20,参数可追溯，触发条件另核,,
+状态,1329,每日挑战6784玩家连接状态,,攻击方,乘算-70%,未限类型,CallBack0,EventChangeDamFactor,state/st1329.py#29,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1330,背水之战,,攻击方,加算+50%,武器,CallBack0,EventChangeDamFactor,state/st1330.py#21,参数可追溯，触发条件另核,,
+状态,1331,背水之战,,攻击方,加算+50%,武器,CallBack0,EventChangeDamFactor,state/st1331.py#21,参数可追溯，触发条件另核,,
+状态,1333,仁者无敌,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1333.py#20,参数可追溯，触发条件另核,,
+状态,1343,元素世界,,受击方,加算+40%,火,CallBack0,EventChangeDamFactor,state/st1343.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1344,元素世界,,受击方,加算+40%,腐蚀,CallBack0,EventChangeDamFactor,state/st1344.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1345,元素世界,,受击方,加算+40%,雷,CallBack0,EventChangeDamFactor,state/st1345.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1347,亦正亦邪,,幸运一击,概率+15 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1347.py#20,参数可追溯，触发条件另核,,
+状态,1353,【强化】虚张声势,,攻击方,加算+25%,未限类型,CallBack0,EventChangeDamFactor,state/st1353.py#22,参数可追溯，触发条件另核,,GetShieldRatio
+状态,1354,忍者无敌,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1354.py#26,参数可追溯，触发条件另核,,
+状态,1355,元素大师,,攻击方,加算+100%,元素,CallBack1,EventChangeDamFactor,state/st1355.py#28,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1363,庇护灵石无敌,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1363.py#24,参数可追溯，触发条件另核,,
+状态,1365,元素汇流,,攻击方,加算+15%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1365.py#25,参数可追溯，触发条件另核,,
+状态,1367,阴阳魔镜：阳,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1367.py#20,参数可追溯，触发条件另核,,
+状态,1369,破釜沉舟,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1369.py#21,参数可追溯，触发条件另核,,
+状态,1370,破釜沉舟,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1370.py#21,参数可追溯，触发条件另核,,
+状态,1372,元素圣物,,攻击方,加算+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1372.py#22,参数可追溯，触发条件另核,,
+状态,1381,随风而动,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st1381.py#22,参数可追溯，触发条件另核,,
+状态,1385,无光之盾,,攻击方,加算+75%,未限类型,CallBack0,EventChangeDamFactor,state/st1385.py#20,参数可追溯，触发条件另核,,
+状态,1394,乾坤一掷,,技能记录,加算+50%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1394.py#27,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1396,快速装填,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1396.py#25,参数可追溯，触发条件另核,,
+状态,1397,魔术弹夹,,受击方,加算+30%,武器,CallBack0,EventChangeDamFactor,state/st1397.py#21,参数可追溯，触发条件另核,,
+状态,1398,坚如磐石,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1398.py#25,参数可追溯，触发条件另核,,
+状态,1410,能力透支,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1410.py#22,参数可追溯，触发条件另核,,
+状态,1411,蓄能草鞋,,技能记录,加算+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1411.py#23,参数可追溯，触发条件另核,,
+状态,1412,积水成渊,,技能记录,加算+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1412.py#23,参数可追溯，触发条件另核,,
+状态,1413,战术周旋,,受击方,乘算-100%,未限类型,CallBack1,EventChangeDamFactor,state/st1413.py#29,参数可追溯，触发条件另核,,
+状态,1415,铭刻-13021计数,,攻击方,加算+3%×状态层数,武器,CallBack1,EventChangeDamFactor,state/st1415.py#29,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1418,睚眦必报,,攻击方,加算+40%,未限类型,CallBack0,EventChangeDamFactor,state/st1418.py#20,参数可追溯，触发条件另核,,
+状态,1427,13022-监听击杀,,攻击方,乘算+50%×状态层数,武器,CallBack1,EventChangeDamFactor,state/st1427.py#36,参数可追溯，触发条件另核,,StateCheckFromSameItem、CheckWeaponHasInscription
+状态,1428,13022-监听造成伤害,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1428.py#23,参数可追溯，触发条件另核,,StateCheckFromSameItem、CheckWeaponHasInscription
+状态,1428,13022-监听造成伤害,,攻击方,乘算+100%,武器,CallBack1,EventChangeDamFactor,state/st1428.py#30,参数可追溯，触发条件另核,,StateCheckFromSameItem、CheckWeaponHasInscription
+状态,1429,新投币攻击,,幸运一击,概率+30 个百分点,须有幸运字段,CallBack5,EventCBChangeLuckyHit,state/st1429.py#61,参数可追溯，触发条件另核,,
+状态,1431,每日试炼定点火力,,攻击方,乘算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1431.py#22,参数可追溯，触发条件另核,,
+状态,1460,浸血弹药,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1460.py#21,参数可追溯，触发条件另核,,
+状态,1462,改良弹夹,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1462.py#21,参数可追溯，触发条件另核,,
+状态,1463,坚如磐石,,攻击方,加算+80%,未限类型,CallBack0,EventChangeDamFactor,state/st1463.py#20,参数可追溯，触发条件另核,,
+状态,1469,电光神曜,,技能记录,乘算+40%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1469.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1472,一个好人计数,,攻击方,加算+30%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1472.py#30,参数可追溯，触发条件另核,,
+状态,1475,双刃之剑（灵界狂潮）,,攻击方,加算+0.5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1475.py#26,参数可追溯，触发条件另核,,
+状态,1482,极速支援,,攻击方,加算+30%,武器,CallBack0,EventChangeDamFactor,state/st1482.py#21,参数可追溯，触发条件另核,,
+状态,1482,极速支援,,攻击方,加算+30%,技能,CallBack1,EventChangeDamFactor,state/st1482.py#25,参数可追溯，触发条件另核,,
+状态,1483,强化·极速支援,,攻击方,加算+30%,武器,CallBack0,EventChangeDamFactor,state/st1483.py#21,参数可追溯，触发条件另核,,
+状态,1483,强化·极速支援,,攻击方,加算+30%,技能,CallBack1,EventChangeDamFactor,state/st1483.py#25,参数可追溯，触发条件另核,,
+状态,1484,孤狼只影,,幸运一击,概率+50 个百分点,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1484.py#36,参数可追溯，触发条件另核,,
+状态,1484,孤狼只影,,幸运一击,概率动态,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st1484.py#38,参数可追溯，触发条件另核,,
+状态,1487,双刃之剑（灵界狂潮）,,攻击方,加算+0.5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1487.py#26,参数可追溯，触发条件另核,,
+状态,1493,亦正亦邪,,幸运一击,概率+30 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1493.py#23,参数可追溯，触发条件另核,,
+状态,1499,噬邪法剑,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st1499.py#22,参数可追溯，触发条件另核,,
+状态,1499,噬邪法剑,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st1499.py#26,参数可追溯，触发条件另核,,
+状态,1500,噬邪法剑,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st1500.py#22,参数可追溯，触发条件另核,,
+状态,1500,噬邪法剑,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1500.py#23,参数可追溯，触发条件另核,,
+状态,1500,噬邪法剑,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st1500.py#27,参数可追溯，触发条件另核,,
+状态,1514,霸道斩击,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st1514.py#22,参数可追溯，触发条件另核,,CheckPerformType
+状态,1516,虚弱——武器,,攻击方,乘算动态,武器,CallBack0,EventChangeDamFactor,state/st1516.py#21,参数可追溯，触发条件另核,,
+状态,1518,虚弱——技能,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1518.py#22,参数可追溯，触发条件另核,,
+状态,1522,燃烧子弹,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1522.py#31,参数可追溯，触发条件另核,,CheckFightType、CheckEventWeaponType
+状态,1531,理性消费,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1531.py#25,参数可追溯，触发条件另核,,
+状态,1532,挥金如土,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1532.py#36,参数可追溯，触发条件另核,,
+状态,1542,复活节,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1542.py#22,参数可追溯，触发条件另核,,
+状态,1544,顶级军火状态,,幸运一击,概率+50 个百分点,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st1544.py#35,参数可追溯，触发条件另核,,
+状态,1545,团队之光状态,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st1545.py#26,参数可追溯，触发条件另核,,
+状态,1546,长跑健将状态,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st1546.py#22,参数可追溯，触发条件另核,,
+状态,1546,长跑健将状态,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st1546.py#26,参数可追溯，触发条件另核,,
+状态,1547,拳枪无双状态,,幸运一击,概率+100 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1547.py#22,参数可追溯，触发条件另核,,
+状态,1553,厄运扩散状态-怪物,,攻击方,乘算-25%,未限类型,CallBack0,EventChangeDamFactor,state/st1553.py#21,参数可追溯，触发条件另核,,
+状态,1553,厄运扩散状态-怪物,,受击方,乘算+25%,未限类型,CallBack1,EventChangeDamFactor,state/st1553.py#25,参数可追溯，触发条件另核,,
+状态,1556,理性消费,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1556.py#27,参数可追溯，触发条件另核,,
+状态,1557,挥金如土,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1557.py#30,参数可追溯，触发条件另核,,
+状态,1574,狙击印记状态,,攻击方,加算+15%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1574.py#21,参数可追溯，触发条件另核,,
+状态,1577,诡术枪法状态,,幸运一击,概率+75 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1577.py#20,参数可追溯，触发条件另核,,
+状态,1580,高级双持,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1580.py#21,参数可追溯，触发条件另核,,
+状态,1583,一个好人-1级,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1583.py#22,参数可追溯，触发条件另核,,
+状态,1584,一个好人,,攻击方,加算+20%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1584.py#25,参数可追溯，触发条件另核,,
+状态,1592,武器大师增伤,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st1592.py#21,参数可追溯，触发条件另核,,
+状态,1593,武器宗师增伤,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st1593.py#21,参数可追溯，触发条件另核,,
+状态,1596,蓄势待发,,技能记录,加算+10%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st1596.py#25,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckEventWeaponType
+状态,1597,天雷之劫,,攻击方,加算动态,雷,CallBack0,EventChangeDamFactor,state/st1597.py#21,参数可追溯，触发条件另核,,
+状态,1598,天雷之劫怪物,,受击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st1598.py#22,参数可追溯，触发条件另核,,CheckEleDamType
+状态,1600,剑意通神,,攻击方,加算+5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1600.py#26,参数可追溯，触发条件另核,,
+状态,1603,不动如山,,攻击方,加算+75%,未限类型,CallBack0,EventChangeDamFactor,state/st1603.py#21,参数可追溯，触发条件另核,,
+状态,1611,横行霸道,,攻击方,加算+25%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1611.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckSkillCollectInfo
+状态,1616,挥金如土(灵界狂潮）,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1616.py#34,参数可追溯，触发条件另核,,
+状态,1617,挥金如土(灵界狂潮),,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1617.py#34,参数可追溯，触发条件另核,,
+状态,1619,灵界狂潮事件-强效冲刺,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1619.py#28,参数可追溯，触发条件另核,,
+状态,1621,腐蚀手套,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1621.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1632,寒霜之气,,受击方,乘算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1632.py#21,参数可追溯，触发条件另核,,
+状态,1637,物品回收,,攻击方,加算+2%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1637.py#21,参数可追溯，触发条件另核,,
+状态,1638,物品回收,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1638.py#22,参数可追溯，触发条件另核,,
+状态,1645,子弹倾泻,,攻击方,乘算+100%,武器,CallBack1,EventChangeDamFactor,state/st1645.py#26,参数可追溯，触发条件另核,,
+状态,1646,江湖把戏,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1646.py#21,参数可追溯，触发条件另核,,
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#33,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#37,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#45,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#49,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#61,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#65,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#73,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1648,元素支援,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1648.py#77,参数可追溯，触发条件另核,,CheckTargetHasState
+状态,1652,动静自如-静止,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1652.py#23,参数可追溯，触发条件另核,,
+状态,1658,元素圣物（怪物遗物）,,攻击方,加算+10%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st1658.py#21,参数可追溯，触发条件另核,,
+状态,1659,忍者无敌（怪物遗物）,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1659.py#25,参数可追溯，触发条件另核,,
+状态,1660,绝地反击（怪物遗物）,,攻击方,加算+200%,未限类型,CallBack0,EventChangeDamFactor,state/st1660.py#20,参数可追溯，触发条件另核,,
+状态,1663,轮回转生,,攻击方,加算+100%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1663.py#21,参数可追溯，触发条件另核,,
+状态,1664,坚如磐石（怪物遗物）,,受击方,加算-50%,未限类型,CallBack0,EventChangeDamFactor,state/st1664.py#20,参数可追溯，触发条件另核,,
+状态,1667,军火商人（怪物遗物）,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st1667.py#21,参数可追溯，触发条件另核,,
+状态,1667,军火商人（怪物遗物）,,受击方,加算-20%,未限类型,CallBack1,EventChangeDamFactor,state/st1667.py#25,参数可追溯，触发条件另核,,
+状态,1670,中场休息（怪物遗物）,,攻击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1670.py#20,参数可追溯，触发条件另核,,
+状态,1678,惺惺相惜（怪物遗物）,,攻击方,加算+5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1678.py#26,参数可追溯，触发条件另核,,
+状态,1678,惺惺相惜（怪物遗物）,,受击方,加算-3%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1678.py#30,参数可追溯，触发条件另核,,
+状态,1679,雷电狂热（怪物遗物）,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1679.py#21,参数可追溯，触发条件另核,,
+状态,1683,极速支援（怪物遗物）,,攻击方,加算+15%,未限类型,CallBack0,EventChangeDamFactor,state/st1683.py#20,参数可追溯，触发条件另核,,
+状态,1684,孤狼只影（怪物遗物）,,攻击方,加算+50%,未限类型,CallBack2,EventChangeDamFactor,state/st1684.py#41,参数可追溯，触发条件另核,,
+状态,1684,孤狼只影（怪物遗物）,,攻击方,加算+2%×状态层数,未限类型,CallBack2,EventChangeDamFactor,state/st1684.py#43,参数可追溯，触发条件另核,,
+状态,1685,战术周旋（怪物遗物）,,受击方,乘算-20%,未限类型,CallBack1,EventChangeDamFactor,state/st1685.py#26,参数可追溯，触发条件另核,,
+状态,1686,睚眦必报（怪物）,,攻击方,加算+40%,未限类型,CallBack0,EventChangeDamFactor,state/st1686.py#20,参数可追溯，触发条件另核,,
+状态,1690,理性消费（怪物遗物）,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1690.py#23,参数可追溯，触发条件另核,,
+状态,1693,阴阳魔镜：阴（怪物遗物）,,受击方,乘算-20%,未限类型,CallBack0,EventChangeDamFactor,state/st1693.py#20,参数可追溯，触发条件另核,,
+状态,1694,阴阳魔镜：阳（怪物遗物）,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1694.py#20,参数可追溯，触发条件另核,,
+状态,1695,阴阳魔镜：附加（怪物遗物）,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1695.py#20,参数可追溯，触发条件另核,,
+状态,1697,石化皮肤（怪物遗物）,,受击方,乘算-30%,未限类型,CallBack0,EventChangeDamFactor,state/st1697.py#20,参数可追溯，触发条件另核,,
+状态,1702,精英杀手（怪物遗物）,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1702.py#24,参数可追溯，触发条件另核,,
+状态,1704,神行太保效果（怪物遗物）,,攻击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st1704.py#20,参数可追溯，触发条件另核,,
+状态,1705,六发夺命（怪物遗物）,,攻击方,加算+100%,未限类型,CallBack1,EventChangeDamFactor,state/st1705.py#27,参数可追溯，触发条件另核,,
+状态,1709,破釜沉舟（怪物遗物）,,攻击方,加算+25%,未限类型,CallBack0,EventChangeDamFactor,state/st1709.py#21,参数可追溯，触发条件另核,,
+状态,1710,拙劣手艺（怪物）,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1710.py#21,参数可追溯，触发条件另核,,
+状态,1725,黄金精英怪虚弱,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1725.py#31,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,1725,黄金精英怪虚弱,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1725.py#35,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,1735,机瞄步枪13050虚弱,,幸运一击,概率+100 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1735.py#22,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,1735,机瞄步枪13050虚弱,,受击方,乘算+30%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1735.py#23,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,1735,机瞄步枪13050虚弱,,受击方,乘算+30%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1735.py#32,参数可追溯，触发条件另核,,CheckHitWeakness、EventCBCheckSkillCache、StateCheckFromSameAttacker、CheckAttackInShield
+状态,1737,踏浪前行,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1737.py#26,参数可追溯，触发条件另核,,
+状态,1738,弹夹连结,,攻击方,乘算+0.75%×状态层数,武器,CallBack3,EventChangeDamFactor,state/st1738.py#46,参数可追溯，触发条件另核,,
+状态,1738,弹夹连结,,攻击方,乘算+0.75%×状态层数,武器,CallBack3,EventChangeDamFactor,state/st1738.py#48,参数可追溯，触发条件另核,,
+状态,1742,双刃之剑（怪物遗物）,,攻击方,加算+3%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1742.py#32,参数可追溯，触发条件另核,,
+状态,1751,拔枪一击,,攻击方,乘算+50%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st1751.py#21,参数可追溯，触发条件另核,,
+状态,1752,八爪鱼专属铭刻,,受击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1752.py#22,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,1759,雷刹13045铭刻,,攻击方,乘算+50%,武器,CallBack0,EventChangeDamFactor,state/st1759.py#21,参数可追溯，触发条件另核,,
+状态,1760,铭刻4952状态,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st1760.py#20,参数可追溯，触发条件另核,,
+状态,1761,蓄能草鞋（怪物遗物）,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1761.py#33,参数可追溯，触发条件另核,,
+状态,1768,新效率至上状态,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st1768.py#20,参数可追溯，触发条件另核,,
+状态,1769,新效率至上状态2,,攻击方,乘算+30%,武器,CallBack0,EventChangeDamFactor,state/st1769.py#20,参数可追溯，触发条件另核,,
+状态,1780,铭刻4843幸运一击状态,,幸运一击,概率+150 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1780.py#28,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1782,破法子弹,,受击方,加算+40%,未限类型,CallBack0,EventChangeDamFactor,state/st1782.py#22,参数可追溯，触发条件另核,,CheckSrcDamType、CheckWeaponType
+状态,1785,枪火共生,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1785.py#37,参数可追溯，触发条件另核,,
+状态,1785,枪火共生,,攻击方,加算-25%,未限类型,CallBack0,EventChangeDamFactor,state/st1785.py#41,参数可追溯，触发条件另核,,
+状态,1785,枪火共生,,攻击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1785.py#45,参数可追溯，触发条件另核,,
+状态,1785,枪火共生,,攻击方,加算-20%,未限类型,CallBack4,EventChangeDamFactor,state/st1785.py#55,参数可追溯，触发条件另核,,
+状态,1785,枪火共生,,攻击方,加算+40%,未限类型,CallBack4,EventChangeDamFactor,state/st1785.py#59,参数可追溯，触发条件另核,,
+状态,1785,枪火共生,,攻击方,加算+80%,未限类型,CallBack4,EventChangeDamFactor,state/st1785.py#63,参数可追溯，触发条件另核,,
+状态,1787,孤掌难鸣,,攻击方,乘算-15%,未限类型,CallBack0,EventChangeDamFactor,state/st1787.py#20,参数可追溯，触发条件另核,,
+状态,1801,水满则溢,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1801.py#21,参数可追溯，触发条件另核,,
+状态,1804,水满则溢,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1804.py#21,参数可追溯，触发条件另核,,
+状态,1806,殊途同归·武器,,攻击方,加算+80%,未限类型,CallBack0,EventChangeDamFactor,state/st1806.py#20,参数可追溯，触发条件另核,,
+状态,1807,殊途同归·技能,,攻击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st1807.py#21,参数可追溯，触发条件另核,,
+状态,1811,勃勃生机,,攻击方,乘算+75%,武器,CallBack1,EventChangeDamFactor,state/st1811.py#27,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,1812,机瞄步枪（玩家）,,受击方,乘算动态,武器,CallBack0,EventChangeDamFactor,state/st1812.py#25,参数可追溯，触发条件另核,,CheckTargetHasState、CheckAttackInShield、CheckFromWeapon
+状态,1812,机瞄步枪（玩家）,,幸运一击,概率+80 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1812.py#32,参数可追溯，触发条件另核,,CheckTargetHasState、CheckAttackInShield、CheckFromWeapon、EventCBCheckSkillCache、CheckWeaponHasInscription
+状态,1812,机瞄步枪（玩家）,,幸运一击,概率+80 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1812.py#37,参数可追溯，触发条件另核,,CheckTargetHasState、CheckAttackInShield、CheckFromWeapon、EventCBCheckSkillCache、CheckWeaponHasInscription
+状态,1828,鸡械威慑,,攻击方,乘算-50%,未限类型,CallBack0,EventChangeDamFactor,state/st1828.py#20,参数可追溯，触发条件另核,,
+状态,1831,战斗核心,,攻击方,加算+300%,未限类型,CallBack3,EventChangeDamFactor,state/st1831.py#48,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckSkillCollectInfo
+状态,1831,战斗核心,,攻击方,加算+300%,未限类型,CallBack5,EventChangeDamFactor,state/st1831.py#58,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckSkillCollectInfo
+状态,1832,铭刻4891,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1832.py#23,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,1833,铁匠传人,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st1833.py#36,参数可追溯，触发条件另核,,
+状态,1835,破釜沉舟,,攻击方,加算+25%,未限类型,CallBack0,EventChangeDamFactor,state/st1835.py#21,参数可追溯，触发条件另核,,
+状态,1836,破釜沉舟,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1836.py#21,参数可追溯，触发条件另核,,
+状态,1838,横行霸道,,攻击方,加算+25%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1838.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckSkillCollectInfo
+状态,1848,踏浪前行,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1848.py#26,参数可追溯，触发条件另核,,
+状态,1849,钻头,,攻击方,乘算+40%,未限类型,CallBack0,EventChangeDamFactor,state/st1849.py#25,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1850,钻头命中后增伤,,攻击方,乘算+20%,元素类别,CallBack0,EventChangeDamFactor,state/st1850.py#22,参数可追溯，触发条件另核,,
+状态,1852,理性消费,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1852.py#25,参数可追溯，触发条件另核,,
+状态,1853,理性消费,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st1853.py#26,参数可追溯，触发条件另核,,
+状态,1858,回收增益,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st1858.py#37,参数可追溯，触发条件另核,,
+状态,1858,回收增益,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st1858.py#41,参数可追溯，触发条件另核,,
+状态,1859,钻头铭刻13071,,攻击方,乘算+1%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st1859.py#26,参数可追溯，触发条件另核,,
+状态,1862,回收增益,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st1862.py#38,参数可追溯，触发条件另核,,
+状态,1862,回收增益,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st1862.py#42,参数可追溯，触发条件另核,,
+状态,1866,弹夹连结（层数）,,攻击方,乘算动态,武器,CallBack2,EventChangeDamFactor,state/st1866.py#40,参数可追溯，触发条件另核,,
+状态,1866,弹夹连结（层数）,,攻击方,乘算动态,武器,CallBack2,EventChangeDamFactor,state/st1866.py#43,参数可追溯，触发条件另核,,
+状态,1867,弹夹连结,,攻击方,乘算+0.75%×状态层数,武器,CallBack4,EventChangeDamFactor,state/st1867.py#42,参数可追溯，触发条件另核,,
+状态,1872,钻头,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st1872.py#35,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1873,有始有终,,攻击方,加算+40%,武器,CallBack0,EventChangeDamFactor,state/st1873.py#20,参数可追溯，触发条件另核,,
+状态,1874,神兵聚能,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1874.py#34,参数可追溯，触发条件另核,,
+状态,1877,#聚能法杖强化弹道,,幸运一击,概率+100 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st1877.py#21,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,1878,趁势而为,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st1878.py#24,参数可追溯，触发条件另核,,CheckPerformType
+状态,1883,神兵聚能,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st1883.py#36,参数可追溯，触发条件另核,,
+状态,1884,趁势而为,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st1884.py#24,参数可追溯，触发条件另核,,CheckPerformType
+状态,1885,有始有终,,攻击方,加算+60%,武器,CallBack0,EventChangeDamFactor,state/st1885.py#20,参数可追溯，触发条件另核,,
+状态,1893,鱼掌兼得,,攻击方,加算+50%,DAM_MASK_SRC,CallBack0,EventChangeDamFactor,state/st1893.py#22,参数可追溯，触发条件另核,,
+状态,1895,鱼掌兼得,,攻击方,加算+50%,DAM_MASK_SRC,CallBack0,EventChangeDamFactor,state/st1895.py#25,参数可追溯，触发条件另核,,
+状态,1899,恺宙测试1,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st1899.py#19,参数可追溯，触发条件另核,,
+状态,1903,六方强化状态,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st1903.py#32,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,1920,4984铭刻,,攻击方,加算动态,武器,CallBack1,EventChangeDamFactor,state/st1920.py#35,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,1922,以退为进,,受击方,乘算动态,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st1922.py#18,参数可追溯，触发条件另核,,
+状态,1923,以退为进禁锢易伤,,受击方,加算动态,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st1923.py#18,参数可追溯，触发条件另核,,
+状态,1924,火焰专精,,攻击方,加算动态,元素,StateCountAction,CommonChangeBaseDamRatio,state/st1924.py#24,参数可追溯，触发条件另核,,StateCheckNowCountEqualMaxCount
+状态,1925,雷电专精,,攻击方,加算动态,元素,StateCountAction,CommonChangeBaseDamRatio,state/st1925.py#24,参数可追溯，触发条件另核,,StateCheckNowCountEqualMaxCount
+状态,1926,腐蚀专精,,攻击方,加算动态,元素,StateCountAction,CommonChangeBaseDamRatio,state/st1926.py#24,参数可追溯，触发条件另核,,StateCheckNowCountEqualMaxCount
+状态,7136,轮回9喷火怪-燃料罐,,受击方,加算-60%,未限类型,CallBack0,EventChangeDamFactor,state/st7136.py#34,参数可追溯，触发条件另核,,CheckHitPart
+状态,7145,轮回9喷火怪-躯体减伤被动,,受击方,乘算-60%,未限类型,CallBack0,EventChangeDamFactor,state/st7145.py#22,参数可追溯，触发条件另核,,CheckHitPart
+状态,7153,轮回9喷电怪-躯体减伤被动,,受击方,乘算-60%,未限类型,CallBack0,EventChangeDamFactor,state/st7153.py#22,参数可追溯，触发条件另核,,CheckHitPart
+状态,7904,火焰伤害减免,,受击方,乘算-25%×状态记录等级,火,CallBack0,EventChangeDamFactor,state/st7904.py#22,参数可追溯，触发条件另核,,CheckEleDamType
+状态,7905,腐蚀伤害减免,,受击方,乘算-25%×状态记录等级,腐蚀,CallBack0,EventChangeDamFactor,state/st7905.py#22,参数可追溯，触发条件另核,,CheckEleDamType
+状态,7906,雷电伤害减免,,受击方,乘算-25%×状态记录等级,雷,CallBack0,EventChangeDamFactor,state/st7906.py#22,参数可追溯，触发条件另核,,CheckEleDamType
+状态,7932,伤害减免光环状态,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st7932.py#24,参数可追溯，触发条件另核,,CheckHitPart
+状态,7935,治愈光环主控状态,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st7935.py#23,参数可追溯，触发条件另核,,CheckTargetSideType
+状态,8012,妖王39247期间减伤,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st8012.py#21,参数可追溯，触发条件另核,,
+状态,8019,巨型召唤怪-减伤buff,,受击方,乘算-30%,未限类型,CallBack0,EventChangeDamFactor,state/st8019.py#20,参数可追溯，触发条件另核,,
+状态,8045,虚妄僧分身数量统计,,受击方,乘算-50%,未限类型,CallBack0,EventChangeDamFactor,state/st8045.py#25,参数可追溯，触发条件另核,,
+状态,8045,虚妄僧分身数量统计,,受击方,乘算-65%,未限类型,CallBack0,EventChangeDamFactor,state/st8045.py#30,参数可追溯，触发条件另核,,
+状态,8045,虚妄僧分身数量统计,,受击方,乘算-80%,未限类型,CallBack0,EventChangeDamFactor,state/st8045.py#32,参数可追溯，触发条件另核,,
+状态,8052,替伤,,受击方,乘算-50%,未限类型,CallBack1,EventChangeDamFactor,state/st8052.py#31,参数可追溯，触发条件另核,,
+状态,8060,钱龙增益-伤害增加,,攻击方,加算+20%,未限类型,CallBack0,EventChangeDamFactor,state/st8060.py#20,参数可追溯，触发条件另核,,
+状态,8064,钱龙减益-伤害降低,,攻击方,乘算-50%,未限类型,CallBack0,EventChangeDamFactor,state/st8064.py#23,参数可追溯，触发条件另核,,CheckTargetPointBaseMonsters
+状态,8066,钱龙减益-伤害为1,,攻击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st8066.py#23,参数可追溯，触发条件另核,,CheckTargetPointBaseMonsters
+状态,8070,指挥属性强化,,受击方,乘算-20%,未限类型,CallBack1,EventChangeDamFactor,state/st8070.py#33,参数可追溯，触发条件另核,,
+状态,8107,轮回9魈骑兵减伤状态,,攻击方,乘算-90%,未限类型,CallBack0,EventChangeDamFactor,state/st8107.py#21,参数可追溯，触发条件另核,,
+状态,8119,精英蜘蛛34215期间减伤,,受击方,乘算-65%,未限类型,CallBack0,EventChangeDamFactor,state/st8119.py#20,参数可追溯，触发条件另核,,
+状态,8126,被嘲讽伤害减少,,攻击方,乘算-50%,未限类型,CallBack0,EventChangeDamFactor,state/st8126.py#23,参数可追溯，触发条件另核,,StateCBCheckTargetIsStateAttacker
+状态,8132,荆棘外壳怪物增伤,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st8132.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckStateAddByIs
+状态,8164,异化怪特效,,受击方,乘算-25%,未限类型,CallBack1,EventChangeDamFactor,state/st8164.py#31,参数可追溯，触发条件另核,,
+状态,20028,电击异常,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#26,参数可追溯，触发条件另核,,CheckHasState
+状态,20028,电击异常,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st20028.py#30,参数可追溯，触发条件另核,,CheckHasState、CheckHasLogicKey
+状态,20029,虚弱状态,,攻击方,加算-15%,未限类型,CallBack0,EventChangeDamFactor,state/st20029.py#22,参数可追溯，触发条件另核,,
+状态,32006,雷神附体,,攻击方,加算+100%,武器,CallBack2,EventChangeDamFactor,state/st32006.py#51,参数可追溯，触发条件另核,,CheckPerformType、CheckInPointPerform
+状态,32006,雷神附体,,技能记录,加算+100%,武器,CallBack2,StateCBChangeSkillDamFactor,state/st32006.py#57,参数可追溯，触发条件另核,,CheckPerformType、CheckInPointPerform
+状态,32006,雷神附体,,攻击方,加算+100%,武器,CallBack5,EventChangeDamFactor,state/st32006.py#69,参数可追溯，触发条件另核,,CheckAttackInShield、CheckSkillCollectInfo、EventCBCheckDamSign、CheckPerformType、CheckInPointPerform
+状态,32006,雷神附体,,技能记录,加算+100%,武器,CallBack5,StateCBChangeSkillDamFactor,state/st32006.py#75,参数可追溯，触发条件另核,,CheckAttackInShield、CheckSkillCollectInfo、EventCBCheckDamSign、CheckPerformType、CheckInPointPerform
+状态,32006,雷神附体,,攻击方,加算+50%,技能,CallBack6,EventChangeDamFactor,state/st32006.py#83,参数可追溯，触发条件另核,,
+状态,32032,持续火力,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32032.py#22,参数可追溯，触发条件另核,,
+状态,32032,持续火力,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st32032.py#26,参数可追溯，触发条件另核,,
+状态,32039,超频弹夹,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32039.py#22,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32039,超频弹夹,,攻击方,加算+100%,武器,CallBack0,EventChangeDamFactor,state/st32039.py#24,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32041,潜能爆发,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32041.py#28,参数可追溯，触发条件另核,,
+状态,32041,潜能爆发,,受击方,加算+3%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32041.py#29,参数可追溯，触发条件另核,,
+状态,32047,持续火力,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32047.py#22,参数可追溯，触发条件另核,,
+状态,32047,持续火力,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st32047.py#26,参数可追溯，触发条件另核,,
+状态,32048,超频弹夹,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32048.py#22,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32048,超频弹夹,,攻击方,加算+100%,武器,CallBack0,EventChangeDamFactor,state/st32048.py#24,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32050,幸运弹药,,幸运一击,概率+20 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32050.py#20,参数可追溯，触发条件另核,,
+状态,32053,节奏射击,,技能记录,加算+50%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32053.py#26,参数可追溯，触发条件另核,,CheckEventWeaponHoldType
+状态,32102,聚光神剑,,攻击方,加算+100%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32102.py#21,参数可追溯，触发条件另核,,
+状态,32107,天赋2115衰老烟雾,,攻击方,加算-10%×状态记录等级-30%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32107.py#17,参数可追溯，触发条件另核,,
+状态,32107,天赋2115衰老烟雾,,攻击方,加算-10%×状态记录等级-30%,未限类型,StateRefreshAction,CommonChangeBaseDamRatio,state/st32107.py#21,参数可追溯，触发条件另核,,
+状态,32108,天赋2116脆弱烟雾,,受击方,加算+20%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32108.py#21,参数可追溯，触发条件另核,,
+状态,32112,超巨光球,,受击方,加算+5%×状态层数,技能,CallBack0,EventChangeDamFactor,state/st32112.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32113,聚光神剑,,攻击方,加算+100%×状态记录等级+200%,武器,CallBack0,EventChangeDamFactor,state/st32113.py#23,参数可追溯，触发条件另核,,CheckPerformType、CheckSkillCollectInfo、StateCBCheckHasSelf
+状态,32113,聚光神剑,,攻击方,加算+100%×状态记录等级+200%,武器,CallBack4,EventChangeDamFactor,state/st32113.py#51,参数可追溯，触发条件另核,,CheckPerformType、CheckSkillCollectInfo、StateCBCheckHasSelf
+状态,32114,雷电支配状态,,受击方,加算+10%,未限类型,CallBack0,EventChangeDamFactor,state/st32114.py#21,参数可追溯，触发条件另核,,CheckHasState
+状态,32201,钢铁护甲,,受击方,乘算-50%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32201.py#21,参数可追溯，触发条件另核,,
+状态,32203,执锐披坚,,攻击方,加算+25%×状态记录等级+50%,武器,CallBack0,EventChangeDamFactor,state/st32203.py#23,参数可追溯，触发条件另核,,
+状态,32203,执锐披坚,,攻击方,加算+25%×状态记录等级+50%,技能,CallBack1,EventChangeDamFactor,state/st32203.py#27,参数可追溯，触发条件另核,,
+状态,32204,羽下藏锋,,攻击方,加算+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32204.py#23,参数可追溯，触发条件另核,,CheckWeaponType
+状态,32204,羽下藏锋,,技能记录,加算+50%×状态记录等级,武器,CallBack2,StateCBChangeSkillDamFactor,state/st32204.py#29,参数可追溯，触发条件另核,,CheckWeaponType
+状态,32207,穿行如风（移动加成）,,攻击方,加算+30%×状态记录等级,技能,CallBack0,EventChangeDamFactor,state/st32207.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32208,穿行如风（快移加成）,,攻击方,加算+50%,技能,CallBack0,EventChangeDamFactor,state/st32208.py#21,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32217,残羹盛宴,,技能记录,乘算动态,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32217.py#27,参数可追溯，触发条件另核,,CheckPerformType
+状态,32218,背水一战,,攻击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st32218.py#23,参数可追溯，触发条件另核,,
+状态,32222,天赋2130护体烟雾1,,受击方,乘算-40%,未限类型,CallBack0,EventChangeDamFactor,state/st32222.py#20,参数可追溯，触发条件另核,,
+状态,32223,天赋2130护体烟雾2,,受击方,乘算-50%,未限类型,CallBack0,EventChangeDamFactor,state/st32223.py#20,参数可追溯，触发条件另核,,
+状态,32224,天赋2130护体烟雾3,,受击方,乘算-60%,未限类型,CallBack0,EventChangeDamFactor,state/st32224.py#20,参数可追溯，触发条件另核,,
+状态,32228,执锐披坚,,攻击方,加算+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32228.py#23,参数可追溯，触发条件另核,,
+状态,32228,执锐披坚,,攻击方,加算+50%×状态记录等级,技能,CallBack1,EventChangeDamFactor,state/st32228.py#27,参数可追溯，触发条件另核,,
+状态,32229,死亡印记,,受击方,加算+20%×状态记录等级,未限类型,CallBack0,EventChangeDamFactor,state/st32229.py#22,参数可追溯，触发条件另核,,CheckStateAddByIs
+状态,32230,背水一战,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32230.py#24,参数可追溯，触发条件另核,,
+状态,32231,乘势追击,,攻击方,加算+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32231.py#21,参数可追溯，触发条件另核,,
+状态,32232,乘势追击,,攻击方,加算+150%,武器,CallBack0,EventChangeDamFactor,state/st32232.py#20,参数可追溯，触发条件另核,,
+状态,32240,背水一战,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32240.py#24,参数可追溯，触发条件另核,,
+状态,32261,克敌先机(虚弱状态1),,受击方,乘算+20%,未限类型,CallBack0,EventChangeDamFactor,state/st32261.py#24,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32261,克敌先机(虚弱状态1),,受击方,乘算+10%,未限类型,CallBack0,EventChangeDamFactor,state/st32261.py#27,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32262,克敌先机(虚弱状态2),,受击方,乘算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st32262.py#24,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32262,克敌先机(虚弱状态2),,受击方,乘算+15%,未限类型,CallBack0,EventChangeDamFactor,state/st32262.py#27,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32263,克敌先机(虚弱状态3),,受击方,乘算+40%,未限类型,CallBack0,EventChangeDamFactor,state/st32263.py#23,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32271,亿万伏特,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32271.py#25,参数可追溯，触发条件另核,,CheckFromPFReason、CheckPerformType
+状态,32271,亿万伏特,,技能记录,加算动态,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32271.py#29,参数可追溯，触发条件另核,,CheckFromPFReason、CheckPerformType
+状态,32271,亿万伏特,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32271.py#34,参数可追溯，触发条件另核,,CheckFromPFReason、CheckPerformType
+状态,32275,充能质子伤害监听,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32275.py#22,参数可追溯，触发条件另核,,
+状态,32276,充能质子伤害监听3,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32276.py#23,参数可追溯，触发条件另核,,
+状态,32276,充能质子伤害监听3,,攻击方,加算动态、乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32276.py#26,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32276,充能质子伤害监听3,,攻击方,加算动态、乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32276.py#32,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,32279,耐心猎手,,攻击方,加算+100%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32279.py#29,参数可追溯，触发条件另核,,CheckPerformType、CheckSkillCollectInfo
+状态,32279,耐心猎手,,技能记录,加算动态,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32279.py#42,参数可追溯，触发条件另核,,CheckPerformType、CheckSkillCollectInfo
+状态,32279,耐心猎手,,技能记录,加算+100%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32279.py#52,参数可追溯，触发条件另核,,CheckPerformType、CheckSkillCollectInfo
+状态,32281,孤影独侠,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32281.py#21,参数可追溯，触发条件另核,,
+状态,32283,孤影独侠,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32283.py#21,参数可追溯，触发条件另核,,
+状态,32289,游侠天赋【防御】2,,受击方,乘算-30%,未限类型,CallBack0,EventChangeDamFactor,state/st32289.py#23,参数可追溯，触发条件另核,,CheckShootStatus
+状态,32291,虹积骨销1(怪物),,受击方,加算+15%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32291.py#23,参数可追溯，触发条件另核,,CheckWeaponType、CheckStateAddByIs
+状态,32293,天赋异禀,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32293.py#22,参数可追溯，触发条件另核,,
+状态,32294,电流虹击,,技能记录,加算动态,武器,CallBack1,StateCBChangeSkillDamFactor,state/st32294.py#29,参数可追溯，触发条件另核,,
+状态,32294,电流虹击,,技能记录,加算动态,技能,CallBack2,StateCBChangeSkillDamFactor,state/st32294.py#34,参数可追溯，触发条件另核,,
+状态,32294,电流虹击,,技能记录,加算动态,技能,CallBack3,StateCBChangeSkillDamFactor,state/st32294.py#40,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32295,电流虹击,,技能记录,加算+40%×状态层数,武器,CallBack1,StateCBChangeSkillDamFactor,state/st32295.py#29,参数可追溯，触发条件另核,,
+状态,32295,电流虹击,,技能记录,加算+40%×状态层数,技能,CallBack2,StateCBChangeSkillDamFactor,state/st32295.py#34,参数可追溯，触发条件另核,,
+状态,32295,电流虹击,,技能记录,加算+40%×状态层数,技能,CallBack3,StateCBChangeSkillDamFactor,state/st32295.py#40,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32298,天赋异禀,,受击方,乘算-90%,未限类型,CallBack0,EventChangeDamFactor,state/st32298.py#23,参数可追溯，触发条件另核,,
+状态,32300,虹积骨销2(怪物),,受击方,加算+25%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32300.py#23,参数可追溯，触发条件另核,,CheckWeaponType、CheckStateAddByIs
+状态,32302,虹积骨销3(怪物),,受击方,加算+50%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32302.py#23,参数可追溯，触发条件另核,,CheckWeaponType、CheckStateAddByIs
+状态,32308,首当其冲,,攻击方,乘算+150%,技能,CallBack0,EventChangeDamFactor,state/st32308.py#26,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32309,武器大师,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32309.py#29,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32309,武器大师,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32309.py#33,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32309,武器大师,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32309.py#35,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32310,狂怒标记,,攻击方,乘算+120%,武器,CallBack0,EventChangeDamFactor,state/st32310.py#28,参数可追溯，触发条件另核,,CheckTargetHasState、CheckTalentLevel
+状态,32310,狂怒标记,,攻击方,乘算动态,武器,CallBack0,EventChangeDamFactor,state/st32310.py#31,参数可追溯，触发条件另核,,CheckTargetHasState、CheckTalentLevel
+状态,32314,终末余辉,,攻击方,加算+40%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32314.py#22,参数可追溯，触发条件另核,,
+状态,32315,终末余辉2,,攻击方,加算+75%,武器,CallBack0,EventChangeDamFactor,state/st32315.py#21,参数可追溯，触发条件另核,,
+状态,32337,战斗狂热1级,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32337.py#21,参数可追溯，触发条件另核,,
+状态,32338,战斗狂热2级,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32338.py#21,参数可追溯，触发条件另核,,
+状态,32339,战斗狂热3级,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32339.py#21,参数可追溯，触发条件另核,,
+状态,32347,天赋异禀(灵界狂潮),,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32347.py#22,参数可追溯，触发条件另核,,
+状态,32353,孤影独侠,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32353.py#21,参数可追溯，触发条件另核,,
+状态,32354,孤影独侠,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32354.py#21,参数可追溯，触发条件另核,,
+状态,32356,孤影独侠,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32356.py#21,参数可追溯，触发条件另核,,
+状态,32358,孤影独侠,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32358.py#21,参数可追溯，触发条件另核,,
+状态,32363,卫士-肾上腺素,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32363.py#24,参数可追溯，触发条件另核,,
+状态,32365,狂怒效果,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32365.py#30,参数可追溯，触发条件另核,,
+状态,32369,钢筋铁骨,,受击方,乘算-10%,未限类型,CallBack0,EventChangeDamFactor,state/st32369.py#23,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32374,应有尽有,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st32374.py#22,参数可追溯，触发条件另核,,
+状态,32375,狂怒标记幸运加成,,幸运一击,概率+25 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32375.py#20,参数可追溯，触发条件另核,,
+状态,32384,肾上腺素-伤害减免,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32384.py#23,参数可追溯，触发条件另核,,
+状态,32385,肾上腺素-幸运一击,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32385.py#23,参数可追溯，触发条件另核,,
+状态,32390,养精蓄锐伤害,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st32390.py#24,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckTalentLevel
+状态,32390,养精蓄锐伤害,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st32390.py#26,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckTalentLevel
+状态,32393,高压运转,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32393.py#23,参数可追溯，触发条件另核,,
+状态,32401,反射光墙标记,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32401.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算+25%,普通,CallBack0,EventChangeDamFactor,state/st32402.py#27,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算+15%,普通,CallBack0,EventChangeDamFactor,state/st32402.py#29,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算+40%,普通,CallBack0,EventChangeDamFactor,state/st32402.py#38,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算+25%,普通,CallBack0,EventChangeDamFactor,state/st32402.py#40,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算+60%,普通,CallBack0,EventChangeDamFactor,state/st32402.py#49,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算+40%,普通,CallBack0,EventChangeDamFactor,state/st32402.py#51,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32402,破坏屏障标记,,攻击方,乘算-15%,未限类型,CallBack6,EventChangeDamFactor,state/st32402.py#60,参数可追溯，触发条件另核,,
+状态,32402,破坏屏障标记,,攻击方,乘算-25%,未限类型,CallBack6,EventChangeDamFactor,state/st32402.py#65,参数可追溯，触发条件另核,,
+状态,32402,破坏屏障标记,,攻击方,乘算-40%,未限类型,CallBack6,EventChangeDamFactor,state/st32402.py#70,参数可追溯，触发条件另核,,
+状态,32419,充能弹药效果,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32419.py#27,参数可追溯，触发条件另核,,
+状态,32419,充能弹药效果,,幸运一击,概率动态,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st32419.py#32,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32429,诅咒烟雾负面效果,,受击方,乘算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st32429.py#22,参数可追溯，触发条件另核,,CheckStateAddByIs
+状态,32437,觅魂猎手-击败增伤-等级2,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32437.py#23,参数可追溯，触发条件另核,,
+状态,32457,2503巨型屏障减伤,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32457.py#21,参数可追溯，触发条件另核,,
+状态,32473,狂怒buff,,攻击方,乘算动态,武器,CallBack0,EventChangeDamFactor,state/st32473.py#67,参数可追溯，触发条件另核,,CheckTalent、CheckSkillCollectInfo、CheckTalentLevel
+状态,32480,生命守护,,受击方,乘算-100%,未限类型,CallBack1,EventChangeDamFactor,state/st32480.py#26,参数可追溯，触发条件另核,,
+状态,32500,媚影标记,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32500.py#30,参数可追溯，触发条件另核,,
+状态,32513,魂不守舍,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32513.py#22,参数可追溯，触发条件另核,,
+状态,32528,追魂索命-怪物,,受击方,加算+20%,未限类型,CallBack0,EventChangeDamFactor,state/st32528.py#21,参数可追溯，触发条件另核,,
+状态,32529,散花聚影,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32529.py#27,参数可追溯，触发条件另核,,
+状态,32529,散花聚影,,技能记录,加算动态,技能,CallBack1,StateCBChangeSkillDamFactor,state/st32529.py#31,参数可追溯，触发条件另核,,
+状态,32530,散花聚影,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32530.py#27,参数可追溯，触发条件另核,,
+状态,32530,散花聚影,,技能记录,加算动态,技能,CallBack1,StateCBChangeSkillDamFactor,state/st32530.py#31,参数可追溯，触发条件另核,,
+状态,32532,剑元通脉,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32532.py#32,参数可追溯，触发条件另核,,
+状态,32532,剑元通脉,,攻击方,加算+4%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32532.py#34,参数可追溯，触发条件另核,,
+状态,32532,剑元通脉,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32532.py#35,参数可追溯，触发条件另核,,
+状态,32532,剑元通脉,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st32532.py#40,参数可追溯，触发条件另核,,
+状态,32532,剑元通脉,,攻击方,加算+4%×状态层数,技能,CallBack1,EventChangeDamFactor,state/st32532.py#42,参数可追溯，触发条件另核,,
+状态,32537,改版桃等级被动1,,技能记录,加算动态,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32537.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32544,武器全才,,幸运一击,概率+75 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32544.py#24,参数可追溯，触发条件另核,,
+状态,32546,无懈可击,,攻击方,加算+150%,未限类型,CallBack0,EventChangeDamFactor,state/st32546.py#26,参数可追溯，触发条件另核,,
+状态,32549,狩猎季节-烈焰,,攻击方,加算动态,火,CallBack0,EventChangeDamFactor,state/st32549.py#23,参数可追溯，触发条件另核,,CheckEleDamType
+状态,32550,狩猎季节-腐蚀,,攻击方,加算动态,腐蚀,CallBack0,EventChangeDamFactor,state/st32550.py#23,参数可追溯，触发条件另核,,CheckEleDamType
+状态,32551,狩猎季节-雷霆,,攻击方,加算动态,雷,CallBack0,EventChangeDamFactor,state/st32551.py#23,参数可追溯，触发条件另核,,CheckEleDamType
+状态,32554,狩猎季节-坚固,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32554.py#21,参数可追溯，触发条件另核,,
+状态,32559,狩猎季节-利刃,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32559.py#21,参数可追溯，触发条件另核,,
+状态,32564,充能一拳效果,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32564.py#23,参数可追溯，触发条件另核,,CheckPerformType
+状态,32566,冲击之潮,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32566.py#21,参数可追溯，触发条件另核,,
+状态,32566,冲击之潮,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32566.py#24,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32574,盛气凌人,,攻击方,加算-20%×状态记录等级-10%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32574.py#19,参数可追溯，触发条件另核,,
+状态,32574,盛气凌人,,攻击方,加算-20%×状态记录等级-10%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32574.py#22,参数可追溯，触发条件另核,,
+状态,32574,盛气凌人,,攻击方,加算-80%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32574.py#25,参数可追溯，触发条件另核,,
+状态,32574,盛气凌人,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32574.py#29,参数可追溯，触发条件另核,,
+状态,32574,盛气凌人,,受击方,加算+100%,未限类型,CallBack1,EventChangeDamFactor,state/st32574.py#33,参数可追溯，触发条件另核,,
+状态,32579,涨落有时,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st32579.py#21,参数可追溯，触发条件另核,,
+状态,32580,涨落有时,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32580.py#21,参数可追溯，触发条件另核,,
+状态,32582,斗志激昂（伤害加成）,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32582.py#22,参数可追溯，触发条件另核,,
+状态,32582,斗志激昂（伤害加成）,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st32582.py#26,参数可追溯，触发条件另核,,
+状态,32585,海纳百川,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32585.py#25,参数可追溯，触发条件另核,,
+状态,32586,海纳百川,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32586.py#25,参数可追溯，触发条件另核,,
+状态,32610,子弹风暴加成,,攻击方,加算+30%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32610.py#24,参数可追溯，触发条件另核,,CheckTalentLevel、CheckSkillCollectInfo
+状态,32610,子弹风暴加成,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32610.py#25,参数可追溯，触发条件另核,,CheckTalentLevel、CheckSkillCollectInfo
+状态,32610,子弹风暴加成,,攻击方,加算+100%,武器,CallBack0,EventChangeDamFactor,state/st32610.py#34,参数可追溯，触发条件另核,,CheckTalentLevel、CheckSkillCollectInfo、CheckHasState、CheckPerformType
+状态,32610,子弹风暴加成,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32610.py#35,参数可追溯，触发条件另核,,CheckTalentLevel、CheckSkillCollectInfo、CheckHasState、CheckPerformType
+状态,32611,摧枯拉朽加成,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32611.py#26,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckTalentLevel
+状态,32611,摧枯拉朽加成,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32611.py#28,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckTalentLevel
+状态,32611,摧枯拉朽加成,,幸运一击,概率+30 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32611.py#29,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckTalentLevel
+状态,32614,狩猎季节-披甲,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32614.py#21,参数可追溯，触发条件另核,,
+状态,32619,斗转星移,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32619.py#33,参数可追溯，触发条件另核,,CheckFightType
+状态,32619,斗转星移,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32619.py#51,参数可追溯，触发条件另核,,CheckFightType、CheckPerformType、CheckTalentLevel、CheckStateStatistics
+状态,32622,斗转星移,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32622.py#33,参数可追溯，触发条件另核,,CheckFightType
+状态,32622,斗转星移,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32622.py#51,参数可追溯，触发条件另核,,CheckFightType、CheckPerformType、CheckTalentLevel、CheckStateStatistics
+状态,32626,幸运火焰,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32626.py#28,参数可追溯，触发条件另核,,
+状态,32628,火焰共鸣,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st32628.py#22,参数可追溯，触发条件另核,,
+状态,32628,火焰共鸣,,受击方,加算动态,火,CallBack1,EventChangeDamFactor,state/st32628.py#26,参数可追溯，触发条件另核,,
+状态,32632,火焰呼唤,,攻击方,加算动态,武器,CallBack10,EventChangeDamFactor,state/st32632.py#75,参数可追溯，触发条件另核,,
+状态,32632,火焰呼唤,,攻击方,加算动态,武器,CallBack13,EventChangeDamFactor,state/st32632.py#83,参数可追溯，触发条件另核,,
+状态,32632,火焰呼唤,,攻击方,加算动态,武器,CallBack14,EventChangeDamFactor,state/st32632.py#105,参数可追溯，触发条件另核,,
+状态,32632,火焰呼唤,,攻击方,加算动态,武器,CallBack15,EventChangeDamFactor,state/st32632.py#127,参数可追溯，触发条件另核,,
+状态,32634,兵火交融,,攻击方,加算动态,元素,CallBack0,EventChangeDamFactor,state/st32634.py#22,参数可追溯，触发条件另核,,CheckEleDamType
+状态,32643,赌侠W3觉醒,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32643.py#22,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32643,赌侠W3觉醒,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32643.py#24,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32654,天赋3211,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32654.py#25,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32654,天赋3211,,受击方,乘算动态,未限类型,CallBack2,EventChangeDamFactor,state/st32654.py#34,参数可追溯，触发条件另核,,
+状态,32660,淬火兵刃,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32660.py#22,参数可追溯，触发条件另核,,
+状态,32664,赌侠Q4觉醒技能增伤,,技能记录,乘算+200%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32664.py#21,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32667,生命之力,,攻击方,加算+2%×状态层数,武器,CallBack2,EventChangeDamFactor,state/st32667.py#38,参数可追溯，触发条件另核,,
+状态,32671,元素之球,,攻击方,加算+5%×状态层数,元素,CallBack0,EventChangeDamFactor,state/st32671.py#25,参数可追溯，触发条件另核,,
+状态,32680,狩猎季节-奉献,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32680.py#21,参数可追溯，触发条件另核,,
+状态,32681,狩猎季节-传承,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32681.py#21,参数可追溯，触发条件另核,,
+状态,32684,移花接木,,攻击方,加算动态,武器,CallBack2,EventChangeDamFactor,state/st32684.py#32,参数可追溯，触发条件另核,,
+状态,32685,移花接木,,攻击方,加算+100%,武器,CallBack2,EventChangeDamFactor,state/st32685.py#32,参数可追溯，触发条件另核,,
+状态,32691,方寸不乱,,受击方,乘算-100%,未限类型,CallBack1,EventChangeDamFactor,state/st32691.py#26,参数可追溯，触发条件另核,,
+状态,32692,赌侠天赋W5不消耗子弹,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st32692.py#27,参数可追溯，触发条件另核,,
+状态,32694,移花接木,,攻击方,加算动态,武器,CallBack2,EventChangeDamFactor,state/st32694.py#32,参数可追溯，触发条件另核,,
+状态,32695,浴火护符,,受击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st32695.py#20,参数可追溯，触发条件另核,,
+状态,32698,次元法阵,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32698.py#25,参数可追溯，触发条件另核,,
+状态,32699,与火共舞,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32699.py#21,参数可追溯，触发条件另核,,
+状态,32700,与火共舞怪物,,受击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st32700.py#21,参数可追溯，触发条件另核,,
+状态,32711,通灵重击1（怪物）,,受击方,加算+30%×状态层数,技能,CallBack0,EventChangeDamFactor,state/st32711.py#23,参数可追溯，触发条件另核,,CheckStateAddByIs、CheckInPointPerform
+状态,32715,天赋3009屏息凝神（怪物）,,攻击方,加算-15%×状态记录等级-15%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32715.py#17,参数可追溯，触发条件另核,,
+状态,32716,此消彼长,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32716.py#26,参数可追溯，触发条件另核,,
+状态,32722,恃强凌弱-增伤,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32722.py#50,参数可追溯，触发条件另核,,
+状态,32726,内力燃烧,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st32726.py#50,参数可追溯，触发条件另核,,
+状态,32730,残羹盛宴(灵界狂潮),,技能记录,乘算动态,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32730.py#27,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32753,弃而不舍,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32753.py#22,参数可追溯，触发条件另核,,
+状态,32755,全力一押,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32755.py#25,参数可追溯，触发条件另核,,
+状态,32757,福星高照,,攻击方,加算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32757.py#21,参数可追溯，触发条件另核,,
+状态,32759,秘能枪法,,攻击方,加算+0.5%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32759.py#21,参数可追溯，触发条件另核,,
+状态,32760,赌侠Q2加技能伤害,,攻击方,加算+50%×状态记录等级,技能,CallBack0,EventChangeDamFactor,state/st32760.py#21,参数可追溯，触发条件另核,,
+状态,32761,赌侠W2易伤buff,,受击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st32761.py#22,参数可追溯，触发条件另核,,
+状态,32761,赌侠W2易伤buff,,受击方,加算+20%,未限类型,CallBack0,EventChangeDamFactor,state/st32761.py#24,参数可追溯，触发条件另核,,
+状态,32767,万用套牌,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32767.py#26,参数可追溯，触发条件另核,,
+状态,32769,锦上添花,,幸运一击,概率+60 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32769.py#20,参数可追溯，触发条件另核,,
+状态,32775,充能一拳效果,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32775.py#31,参数可追溯，触发条件另核,,CheckPerformType
+状态,32777,冲击之潮,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32777.py#21,参数可追溯，触发条件另核,,
+状态,32777,冲击之潮,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32777.py#24,参数可追溯，触发条件另核,,CheckTalentLevel
+状态,32783,盛气凌人,,攻击方,加算-20%×状态记录等级,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st32783.py#18,参数可追溯，触发条件另核,,
+状态,32783,盛气凌人,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32783.py#23,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,32783,盛气凌人,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32783.py#25,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,32788,涨落有时,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st32788.py#21,参数可追溯，触发条件另核,,
+状态,32789,涨落有时,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32789.py#21,参数可追溯，触发条件另核,,
+状态,32791,斗志激昂（伤害加成）,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32791.py#22,参数可追溯，触发条件另核,,
+状态,32791,斗志激昂（伤害加成）,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st32791.py#26,参数可追溯，触发条件另核,,
+状态,32794,海纳百川,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32794.py#25,参数可追溯，触发条件另核,,
+状态,32812,幸运弹夹,,幸运一击,概率+20 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32812.py#20,参数可追溯，触发条件另核,,
+状态,32813,御灵师5级天赋仆从,,攻击方,乘算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st32813.py#21,参数可追溯，触发条件另核,,CheckRandom
+状态,32824,御灵师仆从W6加伤害,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32824.py#24,参数可追溯，触发条件另核,,
+状态,32824,御灵师仆从W6加伤害,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32824.py#28,参数可追溯，触发条件另核,,
+状态,32825,御灵师仆从E5,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32825.py#21,参数可追溯，触发条件另核,,
+状态,32834,执锐披坚,,攻击方,加算+25%×状态记录等级+50%,武器,CallBack0,EventChangeDamFactor,state/st32834.py#22,参数可追溯，触发条件另核,,
+状态,32834,执锐披坚,,攻击方,加算+25%×状态记录等级+50%,技能,CallBack1,EventChangeDamFactor,state/st32834.py#26,参数可追溯，触发条件另核,,
+状态,32835,执锐披坚,,攻击方,加算+50%×状态记录等级,武器,CallBack0,EventChangeDamFactor,state/st32835.py#22,参数可追溯，触发条件另核,,
+状态,32835,执锐披坚,,攻击方,加算+50%×状态记录等级,技能,CallBack1,EventChangeDamFactor,state/st32835.py#26,参数可追溯，触发条件另核,,
+状态,32838,冲击之潮,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32838.py#23,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32839,能量过载,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st32839.py#22,参数可追溯，触发条件另核,,
+状态,32839,能量过载,,攻击方,加算动态,武器,CallBack1,EventChangeDamFactor,state/st32839.py#26,参数可追溯，触发条件另核,,
+状态,32840,能量过载,,攻击方,加算+200%,技能,CallBack0,EventChangeDamFactor,state/st32840.py#21,参数可追溯，触发条件另核,,
+状态,32840,能量过载,,攻击方,加算+100%,武器,CallBack1,EventChangeDamFactor,state/st32840.py#25,参数可追溯，触发条件另核,,
+状态,32846,乘势追击,,攻击方,加算+20%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32846.py#26,参数可追溯，触发条件另核,,
+状态,32847,乘势追击,,攻击方,加算+40%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32847.py#26,参数可追溯，触发条件另核,,
+状态,32848,乘势追击,,攻击方,加算+60%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st32848.py#26,参数可追溯，触发条件另核,,
+状态,32849,赌侠Q4觉醒,,技能记录,加算动态,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32849.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32852,涨落有时,,攻击方,加算动态,武器,CallBack1,EventChangeDamFactor,state/st32852.py#32,参数可追溯，触发条件另核,,
+状态,32858,爆裂手牌,,技能记录,乘算动态,技能,CallBack0,StateCBChangeSkillDamFactor,state/st32858.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32861,火力覆盖,,攻击方,加算+40%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st32861.py#22,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,32862,御灵师仆从Q3增伤,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32862.py#38,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,32862,御灵师仆从Q3增伤,,攻击方,加算动态,未限类型,CallBack4,EventChangeDamFactor,state/st32862.py#48,参数可追溯，触发条件另核,,CheckInPointPerform、CheckSkillCollectInfo
+状态,32863,疾风骤雨,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32863.py#27,参数可追溯，触发条件另核,,CheckInPointPerform、CheckSkillCollectInfo
+状态,32863,疾风骤雨,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32863.py#33,参数可追溯，触发条件另核,,CheckInPointPerform、CheckSkillCollectInfo
+状态,32868,万用套牌,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32868.py#26,参数可追溯，触发条件另核,,
+状态,32869,御灵师仆从Q5增伤,,攻击方,乘算+60%,未限类型,CallBack0,EventChangeDamFactor,state/st32869.py#21,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,32876,烛微洞幽,,攻击方,加算+50%,武器,CallBack0,EventChangeDamFactor,state/st32876.py#23,参数可追溯，触发条件另核,,
+状态,32876,烛微洞幽,,攻击方,加算+50%,技能,CallBack4,EventChangeDamFactor,state/st32876.py#58,参数可追溯，触发条件另核,,
+状态,32883,欲扬先抑,,幸运一击,概率+100 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32883.py#31,参数可追溯，触发条件另核,,CheckEventWeaponType、CheckAttackInShield
+状态,32900,天赋3211伤害加成,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32900.py#22,参数可追溯，触发条件另核,,StateCheckFromSameSkill
+状态,32903,福星高照职业技能加成,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32903.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32908,绵延不绝,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32908.py#24,参数可追溯，触发条件另核,,
+状态,32909,绵延不绝加成,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st32909.py#23,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,32916,惊涛骇浪,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32916.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,32921,#刚柔并济开盾#,,攻击方,乘算+120%,未限类型,CallBack0,EventChangeDamFactor,state/st32921.py#21,参数可追溯，触发条件另核,,
+状态,32922,#刚柔并济关盾#,,攻击方,乘算+120%,未限类型,CallBack0,EventChangeDamFactor,state/st32922.py#20,参数可追溯，触发条件另核,,
+状态,32923,破浪勇者,,技能记录,乘算+300%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st32923.py#22,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckStateStatistics
+状态,32933,张驰有度,,技能记录,乘算+200%,武器,CallBack0,StateCBChangeSkillDamFactor,state/st32933.py#20,参数可追溯，触发条件另核,,
+状态,32954,与火共舞,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32954.py#21,参数可追溯，触发条件另核,,
+状态,32955,内力燃烧,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st32955.py#59,参数可追溯，触发条件另核,,
+状态,32972,处决大师E1连续处决加伤,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32972.py#27,参数可追溯，触发条件另核,,CheckFromCareerPerform
+状态,32973,烟雾弥漫-小怪,,受击方,乘算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st32973.py#21,参数可追溯，触发条件另核,,CheckEleDamType
+状态,32977,兵贵神速双持状态,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32977.py#25,参数可追溯，触发条件另核,,CheckDamIsExplosion、CheckHasState
+状态,32977,兵贵神速双持状态,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32977.py#42,参数可追溯，触发条件另核,,CheckDamIsExplosion、CheckHasState
+状态,32977,兵贵神速双持状态,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32977.py#65,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckHasState
+状态,32977,兵贵神速双持状态,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st32977.py#82,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckHasState
+状态,32980,得心应手,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st32980.py#25,参数可追溯，触发条件另核,,
+状态,32996,破盾失衡伤害,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st32996.py#21,参数可追溯，触发条件另核,,
+状态,33027,金虬银锁怪物伤害传导,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33027.py#25,参数可追溯，触发条件另核,,CheckStateAddByIs、CheckInPointPerform
+状态,33034,心无二用,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33034.py#22,参数可追溯，触发条件另核,,
+状态,33035,心无二用,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st33035.py#21,参数可追溯，触发条件另核,,
+状态,33039,临危不惧,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st33039.py#20,参数可追溯，触发条件另核,,
+状态,33058,墨灵出击期间效果,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33058.py#30,参数可追溯，触发条件另核,,
+状态,33069,心无二用,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33069.py#22,参数可追溯，触发条件另核,,
+状态,33070,心无二用,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st33070.py#21,参数可追溯，触发条件另核,,
+状态,33074,临危不惧,,攻击方,加算+70%,未限类型,CallBack0,EventChangeDamFactor,state/st33074.py#20,参数可追溯，触发条件另核,,
+状态,33078,致命装置-组件伤害加成状态,,攻击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st33078.py#20,参数可追溯，触发条件另核,,
+状态,33081,水墨大师E4敌方效果,,攻击方,乘算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33081.py#23,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33084,致命装置-毒气易伤状态,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33084.py#21,参数可追溯，触发条件另核,,
+状态,33091,斑斓浊色,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33091.py#22,参数可追溯，触发条件另核,,
+状态,33107,炮台专属3,,攻击方,加算动态,未限类型,CallBack5,EventChangeDamFactor,state/st33107.py#54,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33109,致命装置-方尖碑伤害修正,,攻击方,乘算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st33109.py#24,参数可追溯，触发条件另核,,CheckFightType
+状态,33116,水墨飘影,,攻击方,加算+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33116.py#17,参数可追溯，触发条件另核,,
+状态,33129,染墨新生加成效果,,攻击方,乘算+200%,未限类型,CallBack0,EventChangeDamFactor,state/st33129.py#29,参数可追溯，触发条件另核,,CheckInPointPerform、CheckPerformIsInkPerform
+状态,33130,炮台专属7易伤,,受击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st33130.py#20,参数可追溯，触发条件另核,,
+状态,33154,水墨大师Q,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33154.py#22,参数可追溯，触发条件另核,,
+状态,33157,处决大师Q4增伤,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33157.py#21,参数可追溯，触发条件另核,,
+状态,33162,妖化增幅-愈挫愈勇,,攻击方,加算-20%,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33162.py#26,参数可追溯，触发条件另核,,
+状态,33162,妖化增幅-愈挫愈勇,,攻击方,加算+20%,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33162.py#38,参数可追溯，触发条件另核,,
+状态,33162,妖化增幅-愈挫愈勇,,攻击方,加算+40%,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33162.py#46,参数可追溯，触发条件另核,,
+状态,33163,妖化增幅-远战赦免,,攻击方,乘算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st33163.py#26,参数可追溯，触发条件另核,,EventCBCheckTargetIsDevil、CheckTargetDist
+状态,33163,妖化增幅-远战赦免,,攻击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st33163.py#28,参数可追溯，触发条件另核,,EventCBCheckTargetIsDevil、CheckTargetDist
+状态,33164,妖化增幅-变异体质,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33164.py#21,参数可追溯，触发条件另核,,
+状态,33179,词条50574致幻加成,,攻击方,乘算+45%,未限类型,CallBack0,EventChangeDamFactor,state/st33179.py#21,参数可追溯，触发条件另核,,
+状态,33179,词条50574致幻加成,,攻击方,乘算+350%,未限类型,CallBack1,EventChangeDamFactor,state/st33179.py#28,参数可追溯，触发条件另核,,CheckFightType
+状态,33183,词条50563加成,,攻击方,乘算+200%,未限类型,CallBack0,EventChangeDamFactor,state/st33183.py#20,参数可追溯，触发条件另核,,
+状态,33190,词条50521,,攻击方,加算+200%,未限类型,CallBack2,EventChangeDamFactor,state/st33190.py#44,参数可追溯，触发条件另核,,
+状态,33203,妖灵词条,,攻击方,加算动态,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33203.py#17,参数可追溯，触发条件另核,,
+状态,33204,词条50591次要技能增伤,,攻击方,乘算+50%,技能,CallBack0,EventChangeDamFactor,state/st33204.py#21,参数可追溯，触发条件另核,,CheckPerformType
+状态,33205,词条50604增伤,,攻击方,加算+20%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33205.py#16,参数可追溯，触发条件另核,,
+状态,33210,词条50596加武器伤害,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33210.py#21,参数可追溯，触发条件另核,,
+状态,33212,词条50605妖灵加伤,,攻击方,加算+30%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33212.py#16,参数可追溯，触发条件另核,,
+状态,33214,词条50595,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33214.py#22,参数可追溯，触发条件另核,,CheckPerformType
+状态,33215,词条50601,,攻击方,加算+10%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33215.py#17,参数可追溯，触发条件另核,,
+状态,33221,词条50537,,攻击方,乘算+300%,未限类型,CallBack0,EventChangeDamFactor,state/st33221.py#24,参数可追溯，触发条件另核,,EventCBCheckPerformIsPetPerformType
+状态,33224,冬川打击状态,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st33224.py#19,参数可追溯，触发条件另核,,
+状态,33232,妖灵词条,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33232.py#17,参数可追溯，触发条件另核,,
+状态,33234,词条50666,,攻击方,加算+5%×状态层数,未限类型,CallBack2,CommonChangeBaseDamRatio,state/st33234.py#46,参数可追溯，触发条件另核,,
+状态,33236,妖灵词条,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33236.py#17,参数可追溯，触发条件另核,,
+状态,33247,法杖专属铭刻1技能伤害加成,,攻击方,加算+30%,技能,CallBack0,EventChangeDamFactor,state/st33247.py#21,参数可追溯，触发条件另核,,CheckPerformType
+状态,33248,灵佑13602,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33248.py#27,参数可追溯，触发条件另核,,
+状态,33250,词条50501,,攻击方,加算+10%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33250.py#21,参数可追溯，触发条件另核,,
+状态,33252,词条50513,,受击方,加算+50%,元素类别,CallBack0,EventChangeDamFactor,state/st33252.py#21,参数可追溯，触发条件另核,,
+状态,33253,妖灵词条,,攻击方,加算+2.5%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33253.py#21,参数可追溯，触发条件另核,,
+状态,33254,词条50524,,攻击方,加算+20%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33254.py#21,参数可追溯，触发条件另核,,
+状态,33254,词条50524,,受击方,加算+10%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33254.py#26,参数可追溯，触发条件另核,,
+状态,33255,词条50533,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33255.py#21,参数可追溯，触发条件另核,,
+状态,33258,词条50515,,技能记录,乘算+100%,DAM_MASK_SRC,CallBack0,StateCBChangeSkillDamFactor,state/st33258.py#22,参数可追溯，触发条件另核,,EventCBCheckPerformIsPetPerformType
+状态,33259,词条50525,,技能记录,乘算+100%,DAM_MASK_SRC,CallBack0,StateCBChangeSkillDamFactor,state/st33259.py#24,参数可追溯，触发条件另核,,EventCBCheckPerformIsPetPerformType
+状态,33260,词条50545,,受击方,乘算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st33260.py#23,参数可追溯，触发条件另核,,
+状态,33261,词条50522,,攻击方,加算+30%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33261.py#25,参数可追溯，触发条件另核,,CheckEventWeaponType、CheckFromPointPerform
+状态,33261,词条50522,,技能记录,加算+30%×状态层数,武器,CallBack0,StateCBChangeSkillDamFactor,state/st33261.py#35,参数可追溯，触发条件另核,,CheckEventWeaponType、CheckFromPointPerform、CheckSkillCollectInfo
+状态,33265,词条50531,,技能记录,乘算+50%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33265.py#21,参数可追溯，触发条件另核,,EventCBCheckPerformIsPetPerformType
+状态,33266,墨染凡尘,,攻击方,加算动态,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33266.py#17,参数可追溯，触发条件另核,,
+状态,33268,墨染凡尘,,幸运一击,概率动态,须有幸运字段,CallBack5,EventCBChangeLuckyHit,state/st33268.py#99,参数可追溯，触发条件另核,,
+状态,33273,妖灵词条,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33273.py#17,参数可追溯，触发条件另核,,
+状态,33274,墨域扩张,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33274.py#26,参数可追溯，触发条件另核,,CheckPerformIsInkPerform
+状态,33278,妖灵词条,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33278.py#21,参数可追溯，触发条件另核,,
+状态,33280,妖灵词条,,技能记录,乘算+50%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33280.py#21,参数可追溯，触发条件另核,,
+状态,33282,13088幸运基伤增益,,攻击方,乘算+80%,武器,CallBack1,EventChangeDamFactor,state/st33282.py#32,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,33283,词条50545,,受击方,加算+50%,元素类别,CallBack0,EventChangeDamFactor,state/st33283.py#20,参数可追溯，触发条件另核,,
+状态,33284,妖灵词条,,攻击方,加算+10%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33284.py#22,参数可追溯，触发条件另核,,CheckDamFromPetSelf
+状态,33286,妖灵词条,,攻击方,加算+50%,元素,CallBack0,EventChangeDamFactor,state/st33286.py#20,参数可追溯，触发条件另核,,
+状态,33289,妖灵词条,,攻击方,加算+2.5%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33289.py#21,参数可追溯，触发条件另核,,
+状态,33290,妖灵词条,,攻击方,加算+5%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33290.py#21,参数可追溯，触发条件另核,,
+状态,33291,妖灵词条,,攻击方,加算+20%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33291.py#21,参数可追溯，触发条件另核,,
+状态,33292,法杖铭刻武器伤害加成,,攻击方,乘算+20%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33292.py#37,参数可追溯，触发条件另核,,CheckPerformType
+状态,33292,法杖铭刻武器伤害加成,,攻击方,加算+20%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33292.py#39,参数可追溯，触发条件另核,,CheckPerformType
+状态,33292,法杖铭刻武器伤害加成,,攻击方,乘算+20%×状态层数,武器,CallBack1,EventChangeDamFactor,state/st33292.py#47,参数可追溯，触发条件另核,,CheckPerformType、CheckPerformUnCrtByOwner
+状态,33292,法杖铭刻武器伤害加成,,攻击方,加算+20%×状态层数,武器,CallBack1,EventChangeDamFactor,state/st33292.py#49,参数可追溯，触发条件另核,,CheckPerformType、CheckPerformUnCrtByOwner
+状态,33293,词条50612流血状态,,攻击方,加算+50%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33293.py#17,参数可追溯，触发条件另核,,
+状态,33294,妖灵词条,,技能记录,乘算+20%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33294.py#24,参数可追溯，触发条件另核,,
+状态,33300,词条Y5,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33300.py#17,参数可追溯，触发条件另核,,
+状态,33303,素墨清韵,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33303.py#22,参数可追溯，触发条件另核,,
+状态,33307,激浊扬清效果,,攻击方,乘算+200%,未限类型,CallBack0,EventChangeDamFactor,state/st33307.py#22,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33308,墨染凡尘,,攻击方,加算动态,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33308.py#17,参数可追溯，触发条件另核,,
+状态,33309,墨染凡尘,,幸运一击,概率动态,须有幸运字段,CallBack5,EventCBChangeLuckyHit,state/st33309.py#99,参数可追溯，触发条件另核,,
+状态,33310,双子铭刻,,攻击方,乘算+1%×状态层数,武器,CallBack3,EventChangeDamFactor,state/st33310.py#35,参数可追溯，触发条件另核,,
+状态,33321,妖灵词条,,攻击方,加算+150%,未限类型,CallBack0,EventChangeDamFactor,state/st33321.py#23,参数可追溯，触发条件另核,,CheckTargetDist
+状态,33325,词条50636加成,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33325.py#22,参数可追溯，触发条件另核,,
+状态,33325,词条50636加成,,攻击方,加算动态,元素,CallBack0,EventChangeDamFactor,state/st33325.py#27,参数可追溯，触发条件另核,,CheckDamFromPetSelf
+状态,33328,E5傀儡异常效果加成,,攻击方,乘算+40%,未限类型,CallBack0,EventChangeDamFactor,state/st33328.py#21,参数可追溯，触发条件另核,,CheckHasState
+状态,33332,妖灵词条,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33332.py#27,参数可追溯，触发条件另核,,
+状态,33333,妖灵词条,,攻击方,加算动态,元素,CallBack0,EventChangeDamFactor,state/st33333.py#24,参数可追溯，触发条件另核,,
+状态,33333,妖灵词条,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33333.py#27,参数可追溯，触发条件另核,,CheckDamFromPet
+状态,33345,妖灵词条,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33345.py#17,参数可追溯，触发条件另核,,
+状态,33351,老旧战靴,,攻击方,加算+100%,未限类型,CallBack1,EventChangeDamFactor,state/st33351.py#45,参数可追溯，触发条件另核,,CheckFightType
+状态,33353,破碎子弹,,攻击方,加算-20%,未限类型,CallBack3,EventChangeDamFactor,state/st33353.py#43,参数可追溯，触发条件另核,,CheckShieldOrArmor
+状态,33358,突然哑火,,攻击方,乘算-100%,武器,CallBack4,EventChangeDamFactor,state/st33358.py#58,参数可追溯，触发条件另核,,
+状态,33360,欺软怕硬,,攻击方,乘算-30%,未限类型,CallBack3,EventChangeDamFactor,state/st33360.py#41,参数可追溯，触发条件另核,,CheckVictimFightType
+状态,33367,元素敏感,,受击方,加算+100%,未限类型,CallBack3,EventChangeDamFactor,state/st33367.py#43,参数可追溯，触发条件另核,,EventCBCheckTargetHasElementState
+状态,33372,孤掌难鸣,,攻击方,乘算-15%,未限类型,CallBack7,EventChangeDamFactor,state/st33372.py#64,参数可追溯，触发条件另核,,
+状态,33374,暴击之眼,,攻击方,乘算+30%,弱点,CallBack1,EventChangeDamFactor,state/st33374.py#43,参数可追溯，触发条件另核,,EventCBCheckDamSign
+状态,33374,暴击之眼,,攻击方,乘算动态,弱点,CallBack3,EventChangeDamFactor,state/st33374.py#52,参数可追溯，触发条件另核,,CheckHasState
+状态,33374,暴击之眼,,攻击方,乘算+30%,弱点,CallBack3,EventChangeDamFactor,state/st33374.py#62,参数可追溯，触发条件另核,,CheckHasState、EventCBCheckDamSign
+状态,33374,暴击之眼,,攻击方,乘算动态,弱点,CallBack7,EventChangeDamFactor,state/st33374.py#72,参数可追溯，触发条件另核,,CheckHasState
+状态,33374,暴击之眼,,攻击方,乘算+60%,弱点,CallBack7,EventChangeDamFactor,state/st33374.py#82,参数可追溯，触发条件另核,,CheckHasState、EventCBCheckDamSign
+状态,33376,仁者无敌套装状态,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33376.py#29,参数可追溯，触发条件另核,,
+状态,33376,仁者无敌套装状态,,攻击方,乘算+15%,元素类别,CallBack0,EventChangeDamFactor,state/st33376.py#32,参数可追溯，触发条件另核,,
+状态,33377,仁者无敌套装满层状态,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33377.py#29,参数可追溯，触发条件另核,,
+状态,33377,仁者无敌套装满层状态,,攻击方,乘算+25%,元素类别,CallBack0,EventChangeDamFactor,state/st33377.py#32,参数可追溯，触发条件另核,,
+状态,33378,元素奥能(套装),,攻击方,加算+40%,元素,CallBack1,EventChangeDamFactor,state/st33378.py#26,参数可追溯，触发条件另核,,
+状态,33385,妖灵词条,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33385.py#21,参数可追溯，触发条件另核,,
+状态,33387,琉璃之躯,,攻击方,乘算+25%,元素类别,CallBack3,EventChangeDamFactor,state/st33387.py#52,参数可追溯，触发条件另核,,
+状态,33392,妖灵词条M7,,攻击方,加算+25%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33392.py#26,参数可追溯，触发条件另核,,CheckFightType
+状态,33392,妖灵词条M7,,攻击方,乘算+25%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33392.py#28,参数可追溯，触发条件另核,,CheckFightType
+状态,33397,破隐一击,,技能记录,乘算动态,元素类别,CallBack0,StateCBChangeSkillDamFactor,state/st33397.py#63,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33397,破隐一击,,技能记录,乘算动态,元素类别,CallBack1,StateCBChangeSkillDamFactor,state/st33397.py#77,参数可追溯，触发条件另核,,CheckPerformUnCrtByOwner
+状态,33397,破隐一击,,技能记录,乘算动态,元素类别,CallBack5,StateCBChangeSkillDamFactor,state/st33397.py#134,参数可追溯，触发条件另核,,CheckWeaponType、CheckHero
+状态,33397,破隐一击,,技能记录,乘算动态,元素类别,CallBack8,StateCBChangeSkillDamFactor,state/st33397.py#146,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33399,#隐身套装增益-额外增伤,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33399.py#21,参数可追溯，触发条件另核,,
+状态,33402,#隐身套装增益-技能额外增伤,,技能记录,乘算动态,元素类别,CallBack0,StateCBChangeSkillDamFactor,state/st33402.py#29,参数可追溯，触发条件另核,,
+状态,33402,#隐身套装增益-技能额外增伤,,攻击方,加算动态,元素类别,CallBack1,EventChangeDamFactor,state/st33402.py#33,参数可追溯，触发条件另核,,
+状态,33402,#隐身套装增益-技能额外增伤,,技能记录,乘算动态,元素类别,CallBack2,StateCBChangeSkillDamFactor,state/st33402.py#38,参数可追溯，触发条件另核,,CheckEventWeaponType
+状态,33402,#隐身套装增益-技能额外增伤,,攻击方,加算动态,元素类别,CallBack3,EventChangeDamFactor,state/st33402.py#43,参数可追溯，触发条件另核,,CheckEventWeaponType
+状态,33415,元素蕴能,,技能记录,乘算+25%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33415.py#27,参数可追溯，触发条件另核,,
+状态,33416,#套装8增益,,攻击方,加算+60%,未限类型,CallBack0,EventChangeDamFactor,state/st33416.py#22,参数可追溯，触发条件另核,,EventCBCheckElementRestraint
+状态,33421,进退自如不满血效果,,攻击方,加算+60%,未限类型,CallBack0,EventChangeDamFactor,state/st33421.py#20,参数可追溯，触发条件另核,,
+状态,33422,法力涌动（主要技能）,,技能记录,加算+60%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33422.py#25,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33431,燃烧子弹无CD效果,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33431.py#32,参数可追溯，触发条件另核,,CheckFightType、CheckEventWeaponType
+状态,33434,精打细算,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st33434.py#22,参数可追溯，触发条件另核,,
+状态,33434,精打细算,,攻击方,加算动态,技能,CallBack1,EventChangeDamFactor,state/st33434.py#26,参数可追溯，触发条件另核,,
+状态,33435,威能连接,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st33435.py#37,参数可追溯，触发条件另核,,EventCBCheckSuitActiveSourceHasTag
+状态,33460,冲刺蓄能,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33460.py#23,参数可追溯，触发条件另核,,
+状态,33460,冲刺蓄能,,攻击方,乘算动态,元素类别,CallBack1,EventChangeDamFactor,state/st33460.py#28,参数可追溯，触发条件另核,,
+状态,33462,元素宝典,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33462.py#24,参数可追溯，触发条件另核,,
+状态,33467,因势制宜,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st33467.py#20,参数可追溯，触发条件另核,,
+状态,33472,魔力渴求,,攻击方,加算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33472.py#21,参数可追溯，触发条件另核,,
+状态,33477,循环往复,,攻击方,加算+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33477.py#17,参数可追溯，触发条件另核,,
+状态,33480,法力涌动（次要技能）,,技能记录,加算+90%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33480.py#25,参数可追溯，触发条件另核,,CheckPerformUnCrtByOwner
+状态,33495,爆能强化,,技能记录,加算+40%,元素类别,CallBack0,StateCBChangeSkillDamFactor,state/st33495.py#21,参数可追溯，触发条件另核,,
+状态,33505,平波缓近易伤状态,,攻击方,加算+15%,元素类别,CallBack0,EventChangeDamFactor,state/st33505.py#20,参数可追溯，触发条件另核,,
+状态,33509,各得其宜,,攻击方,乘算+15%×状态层数,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33509.py#41,参数可追溯，触发条件另核,,
+状态,33509,各得其宜,,攻击方,乘算+15%×状态层数,未限类型,CallBack9,CommonChangeBaseDamRatio,state/st33509.py#96,参数可追溯，触发条件另核,,
+状态,33509,各得其宜,,攻击方,乘算+15%×状态层数,未限类型,CallBack13,CommonChangeBaseDamRatio,state/st33509.py#132,参数可追溯，触发条件另核,,
+状态,33509,各得其宜,,攻击方,乘算+15%×状态层数,未限类型,CallBack13,CommonChangeBaseDamRatio,state/st33509.py#162,参数可追溯，触发条件另核,,
+状态,33512,快速反应,,攻击方,加算+80%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33512.py#16,参数可追溯，触发条件另核,,
+状态,33516,充能射击,,技能记录,加算动态,武器,CallBack0,StateCBChangeSkillDamFactor,state/st33516.py#31,参数可追溯，触发条件另核,,
+状态,33516,充能射击,,技能记录,加算动态,武器,CallBack2,StateCBChangeSkillDamFactor,state/st33516.py#42,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,33520,紧急回复,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33520.py#24,参数可追溯，触发条件另核,,
+状态,33521,投币易伤（怪物）,,攻击方,乘算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33521.py#21,参数可追溯，触发条件另核,,
+状态,33523,强力一击,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33523.py#26,参数可追溯，触发条件另核,,CheckPerformUnCrtByOwner
+状态,33523,强力一击,,技能记录,乘算动态,未限类型,CallBack1,StateCBChangeSkillDamFactor,state/st33523.py#32,参数可追溯，触发条件另核,,CheckPerformType
+状态,33523,强力一击,,攻击方,乘算动态,未限类型,CallBack2,EventChangeDamFactor,state/st33523.py#38,参数可追溯，触发条件另核,,CheckPerformType
+状态,33529,幸运弹丸,,幸运一击,概率动态,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33529.py#30,参数可追溯，触发条件另核,,CheckPerformType
+状态,33530,投币增幅,,技能记录,乘算+1%×状态层数,未限类型,CallBack1,StateCBChangeSkillDamFactor,state/st33530.py#33,参数可追溯，触发条件另核,,CheckPerformUnCrtByOwner
+状态,33530,投币增幅,,技能记录,乘算+1%×状态层数,未限类型,CallBack2,StateCBChangeSkillDamFactor,state/st33530.py#41,参数可追溯，触发条件另核,,CheckPerformType
+状态,33530,投币增幅,,攻击方,乘算+1%×状态层数,未限类型,CallBack3,EventChangeDamFactor,state/st33530.py#49,参数可追溯，触发条件另核,,CheckPerformType
+状态,33536,钱龙令牌,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33536.py#18,参数可追溯，触发条件另核,,
+状态,33537,技能增幅,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33537.py#21,参数可追溯，触发条件另核,,
+状态,33540,武器增幅,,攻击方,加算+10%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33540.py#21,参数可追溯，触发条件另核,,
+状态,33545,怪物通用虚弱状态,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33545.py#23,参数可追溯，触发条件另核,,
+状态,33563,妖王轮回10无视痛苦,,攻击方,乘算-60%,元素类别,CallBack1,EventChangeDamFactor,state/st33563.py#39,参数可追溯，触发条件另核,,EventCBCheckFromPointState
+状态,33567,次要技能回复核心,,攻击方,加算+10%,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33567.py#16,参数可追溯，触发条件另核,,
+状态,33567,次要技能回复核心,,攻击方,加算+10%,技能,CallBack0,CommonChangeBaseDamRatio,state/st33567.py#21,参数可追溯，触发条件另核,,
+状态,33571,威能令珏,,攻击方,乘算+3%×状态层数+100%,元素类别,CallBack0,EventChangeDamFactor,state/st33571.py#24,参数可追溯，触发条件另核,,EventCBCheckPerfromInActivePerformTag
+状态,33572,威能增幅,,攻击方,乘算动态,DAM_MASK_SRC,CallBack0,EventChangeDamFactor,state/st33572.py#23,参数可追溯，触发条件另核,,EventCBCheckPerfromInActivePerformTag
+状态,33574,元素增幅,,攻击方,加算动态,元素,CallBack0,EventChangeDamFactor,state/st33574.py#21,参数可追溯，触发条件另核,,
+状态,33577,压缩弹夹,,攻击方,加算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st33577.py#31,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckEventWeaponType、CheckFromPointPerform
+状态,33577,压缩弹夹,,技能记录,加算+1%×状态层数,武器,CallBack1,StateCBChangeSkillDamFactor,state/st33577.py#34,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckEventWeaponType、CheckFromPointPerform
+状态,33586,#鲨鱼怪潜地状态,,受击方,乘算-80%,未限类型,CallBack0,EventChangeDamFactor,state/st33586.py#32,参数可追溯，触发条件另核,,
+状态,33595,灵力迸发,,攻击方,加算+10%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33595.py#22,参数可追溯，触发条件另核,,CheckPerformType
+状态,33596,近距增幅,,攻击方,乘算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33596.py#29,参数可追溯，触发条件另核,,CheckLevelType、CheckTargetDist
+状态,33596,近距增幅,,攻击方,乘算动态,元素类别,CallBack0,EventChangeDamFactor,state/st33596.py#35,参数可追溯，触发条件另核,,CheckLevelType、CheckTargetDist
+状态,33613,园丁Q4易伤,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33613.py#21,参数可追溯，触发条件另核,,
+状态,33619,印记令牌,,攻击方,加算+3%×状态层数,元素类别,StateCountAction,CommonChangeBaseDamRatio,state/st33619.py#25,参数可追溯，触发条件另核,,
+状态,33620,园丁天赋W4,,攻击方,加算+0.5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33620.py#38,参数可追溯，触发条件另核,,CheckSrcDamType
+状态,33620,园丁天赋W4,,攻击方,加算+0.5%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33620.py#46,参数可追溯，触发条件另核,,CheckSrcDamType
+状态,33620,园丁天赋W4,,攻击方,加算+0.5%×状态层数,未限类型,CallBack3,EventChangeDamFactor,state/st33620.py#56,参数可追溯，触发条件另核,,CheckSrcDamType
+状态,33620,园丁天赋W4,,攻击方,加算+0.5%×状态层数,未限类型,CallBack3,EventChangeDamFactor,state/st33620.py#64,参数可追溯，触发条件另核,,CheckSrcDamType
+状态,33620,园丁天赋W4,,攻击方,加算+0.5%×状态层数,未限类型,CallBack5,EventChangeDamFactor,state/st33620.py#74,参数可追溯，触发条件另核,,CheckSrcDamType
+状态,33620,园丁天赋W4,,攻击方,加算+0.5%×状态层数,未限类型,CallBack5,EventChangeDamFactor,state/st33620.py#82,参数可追溯，触发条件另核,,CheckSrcDamType
+状态,33623,能源回收,,幸运一击,概率动态,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st33623.py#33,参数可追溯，触发条件另核,,
+状态,33634,超载令牌,,攻击方,加算+3%×状态层数,元素类别,StateCountAction,CommonChangeBaseDamRatio,state/st33634.py#25,参数可追溯，触发条件另核,,
+状态,33645,石破天惊加成武器伤害,,攻击方,加算+120%,武器,CallBack0,EventChangeDamFactor,state/st33645.py#20,参数可追溯，触发条件另核,,
+状态,33647,石破天惊加成幸运一击几率,,幸运一击,概率+75 个百分点,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33647.py#20,参数可追溯，触发条件另核,,
+状态,33652,令牌专属词条,,技能记录,加算+20%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33652.py#21,参数可追溯，触发条件另核,,
+状态,33653,令牌词条,,攻击方,乘算-30%,未限类型,CallBack0,EventChangeDamFactor,state/st33653.py#22,参数可追溯，触发条件另核,,CommonCheckWandIsInCD、CommonCheckCurWandIsConditionFinish
+状态,33655,令牌词条,,攻击方,乘算动态,DAM_MASK_SRC,CallBack0,EventChangeDamFactor,state/st33655.py#23,参数可追溯，触发条件另核,,EventCBCheckPerfromInActivePerformTag
+状态,33656,令牌专属词条,,攻击方,乘算+400%,未限类型,CallBack1,EventChangeDamFactor,state/st33656.py#24,参数可追溯，触发条件另核,,
+状态,33661,非金勿扰,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33661.py#21,参数可追溯，触发条件另核,,
+状态,33662,E3敌人易伤,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33662.py#21,参数可追溯，触发条件另核,,
+状态,33664,令牌专属词条,,攻击方,加算+1%×状态层数,武器,CallBack0,EventChangeDamFactor,state/st33664.py#26,参数可追溯，触发条件另核,,
+状态,33664,令牌专属词条,,幸运一击,概率+100 个百分点,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33664.py#35,参数可追溯，触发条件另核,,
+状态,33665,令牌专属词条：最终伤害增加,,攻击方,乘算+10%×状态层数,元素类别,CallBack0,EventChangeDamFactor,state/st33665.py#21,参数可追溯，触发条件另核,,
+状态,33671,换弹骰子终伤lv4,,攻击方,乘算+20%,元素类别,CallBack0,EventChangeDamFactor,state/st33671.py#20,参数可追溯，触发条件另核,,
+状态,33672,换弹骰子终伤lv5,,攻击方,乘算+40%,元素类别,CallBack0,EventChangeDamFactor,state/st33672.py#20,参数可追溯，触发条件另核,,
+状态,33674,强力打击,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33674.py#24,参数可追溯，触发条件另核,,CheckPerformUnCrtByOwner
+状态,33677,快速换弹,,幸运一击,概率+30 个百分点,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33677.py#31,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckPerformType
+状态,33677,快速换弹,,幸运一击,概率+30 个百分点,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33677.py#34,参数可追溯，触发条件另核,,CheckSkillCollectInfo、CheckPerformType
+状态,33681,秘能魔匣（增伤）,,攻击方,加算+0.5%×状态层数,元素类别,StateCountAction,CommonChangeBaseDamRatio,state/st33681.py#23,参数可追溯，触发条件另核,,
+状态,33687,快速换弹,,幸运一击,概率动态,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33687.py#28,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,33688,抱元守一,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33688.py#31,参数可追溯，触发条件另核,,
+状态,33697,灵力增幅,,攻击方,乘算+300%,未限类型,CallBack0,EventChangeDamFactor,state/st33697.py#23,参数可追溯，触发条件另核,,CheckRandom
+状态,33697,灵力增幅,,攻击方,乘算+300%,未限类型,CallBack1,EventChangeDamFactor,state/st33697.py#31,参数可追溯，触发条件另核,,CheckEventWeaponType、CheckRandom
+状态,33708,园丁E4/伤害增益,,攻击方,乘算动态,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st33708.py#17,参数可追溯，触发条件另核,,
+状态,33714,狮子生命之力,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st33714.py#34,参数可追溯，触发条件另核,,
+状态,33722,浩克精准格挡,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33722.py#17,参数可追溯，触发条件另核,,
+状态,33725,园丁E灵佑怪物增加伤害状态,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33725.py#22,参数可追溯，触发条件另核,,CheckStateAddByIs
+状态,33726,园丁E灵佑植物首次攻击伤害增加,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33726.py#21,参数可追溯，触发条件另核,,
+状态,33738,园丁W4总状态,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33738.py#26,参数可追溯，触发条件另核,,CheckStateAddByIs
+状态,33740,狮子W4幸运一击加成状态,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33740.py#25,参数可追溯，触发条件另核,,
+状态,33741,狮子W1,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33741.py#29,参数可追溯，触发条件另核,,EventCBCheckAffectedByLion
+状态,33750,灵枢圣域,,攻击方,加算动态,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33750.py#22,参数可追溯，触发条件另核,,
+状态,33750,灵枢圣域,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33750.py#26,参数可追溯，触发条件另核,,
+状态,33750,灵枢圣域,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st33750.py#31,参数可追溯，触发条件另核,,CheckEventWeaponType
+状态,33751,御势,,受击方,乘算-80%,未限类型,CallBack0,EventChangeDamFactor,state/st33751.py#20,参数可追溯，触发条件另核,,
+状态,33756,自然轮回,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33756.py#25,参数可追溯，触发条件另核,,
+状态,33757,大狮子恢复状态,,受击方,乘算-50%,元素类别,CallBack2,EventChangeDamFactor,state/st33757.py#37,参数可追溯，触发条件另核,,
+状态,33758,园丁W6技能伤害加成,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st33758.py#21,参数可追溯，触发条件另核,,
+状态,33761,狮子蓄力远程状态,,攻击方,乘算+200%,未限类型,CallBack1,EventChangeDamFactor,state/st33761.py#31,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckSkillCollectInfo
+状态,33761,狮子蓄力远程状态,,攻击方,乘算+200%,未限类型,CallBack1,EventChangeDamFactor,state/st33761.py#38,参数可追溯，触发条件另核,,CheckFromPointPerform、CheckSkillCollectInfo
+状态,33770,寸草之心,,攻击方,加算+2%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st33770.py#32,参数可追溯，触发条件另核,,
+状态,33782,怪物受到元素异常概率加成,,受击方,加算+20%,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st33782.py#17,参数可追溯，触发条件另核,,
+状态,33789,浸血射击,,技能记录,加算动态,元素类别,CallBack0,StateCBChangeSkillDamFactor,state/st33789.py#37,参数可追溯，触发条件另核,,CheckPerformType
+状态,33789,浸血射击,,攻击方,加算动态,元素类别,CallBack2,EventChangeDamFactor,state/st33789.py#44,参数可追溯，触发条件另核,,CheckPerformType
+状态,33795,盈能弹夹,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st33795.py#23,参数可追溯，触发条件另核,,
+状态,33797,气涌强攻,,攻击方,加算+120%,武器,StateActAction,CommonChangeBaseDamRatio,state/st33797.py#16,参数可追溯，触发条件另核,,
+状态,33802,鸿运威能,,攻击方,乘算+1%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st33802.py#32,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,33803,元素弹匣增伤,,攻击方,加算动态,元素,CallBack0,EventChangeDamFactor,state/st33803.py#27,参数可追溯，触发条件另核,,
+状态,33806,武器技能,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33806.py#23,参数可追溯，触发条件另核,,CheckFromMinorPerform
+状态,33810,破空,,攻击方,加算+1%×状态层数,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33810.py#17,参数可追溯，触发条件另核,,
+状态,33820,连续Q骰子-雷落/行者/苍决,,技能记录,乘算动态,未限类型,CallBack5,StateCBChangeSkillDamFactor,state/st33820.py#87,参数可追溯，触发条件另核,,
+状态,33821,连续Q骰子-桃/璃/小玖,,技能记录,乘算动态,未限类型,CallBack5,StateCBChangeSkillDamFactor,state/st33821.py#54,参数可追溯，触发条件另核,,
+状态,33822,连续Q骰子-青燕/千岁/猫头鹰,,技能记录,乘算动态,未限类型,CallBack5,StateCBChangeSkillDamFactor,state/st33822.py#54,参数可追溯，触发条件另核,,
+状态,33824,草木一芥,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33824.py#29,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,33826,领域扩张,,攻击方,加算动态,武器,StateCountAction,CommonChangeBaseDamRatio,state/st33826.py#23,参数可追溯，触发条件另核,,
+状态,33829,天印延衍减伤状态,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33829.py#22,参数可追溯，触发条件另核,,
+状态,33835,惊鸿瞬华,,攻击方,加算动态,元素类别,StateActAction,CommonChangeBaseDamRatio,state/st33835.py#18,参数可追溯，触发条件另核,,
+状态,33844,聚数法力,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33844.py#25,参数可追溯，触发条件另核,,CheckMainPerform
+状态,33846,破空技能伤害加成,,攻击方,加算动态,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33846.py#21,参数可追溯，触发条件另核,,
+状态,33848,英雄核心-呦呦,,受击方,乘算+25%,未限类型,CallBack0,EventChangeDamFactor,state/st33848.py#21,参数可追溯，触发条件另核,,EventCBCheckDamFromTargetFightType、CheckStateAddByIs
+状态,33851,速度优势,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st33851.py#24,参数可追溯，触发条件另核,,
+状态,33856,大步流星,,攻击方,乘算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33856.py#25,参数可追溯，触发条件另核,,
+状态,33857,魔法充能,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33857.py#29,参数可追溯，触发条件另核,,
+状态,33863,生生不息,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st33863.py#23,参数可追溯，触发条件另核,,
+状态,33866,英雄核心-苍玦,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33866.py#28,参数可追溯，触发条件另核,,CheckHasState、CheckInPointPerform
+状态,33866,英雄核心-苍玦,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33866.py#32,参数可追溯，触发条件另核,,CheckHasState、CheckInPointPerform
+状态,33867,园丁种子附着,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33867.py#24,参数可追溯，触发条件另核,,StateCheckFromSameAttacker、CheckFromPointPerform
+状态,33868,破空拳影,,攻击方,乘算+25%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33868.py#25,参数可追溯，触发条件另核,,
+状态,33878,腐蚀凋零,,攻击方,加算动态,腐蚀,StateCountAction,CommonChangeBaseDamRatio,state/st33878.py#22,参数可追溯，触发条件另核,,
+状态,33881,腐蚀凋零,,攻击方,乘算+1%×状态层数,腐蚀,StateCountAction,CommonChangeBaseDamRatio,state/st33881.py#21,参数可追溯，触发条件另核,,
+状态,33891,烛微洞幽,,攻击方,加算+20%,弱点,CallBack0,CommonChangeBaseDamRatio,state/st33891.py#26,参数可追溯，触发条件另核,,
+状态,33895,S7-武器技能,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33895.py#23,参数可追溯，触发条件另核,,CheckFromMinorPerform
+状态,33899,S7-快速换弹,,幸运一击,概率+30 个百分点,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33899.py#27,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,33900,S7-快速换弹,,幸运一击,概率+70 个百分点,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st33900.py#27,参数可追溯，触发条件另核,,CheckSkillCollectInfo
+状态,33909,第六赛季自爆妖灵减速易伤,,受击方,乘算+20%,未限类型,CallBack0,EventChangeDamFactor,state/st33909.py#22,参数可追溯，触发条件另核,,
+状态,33915,雷刹护盾,,受击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33915.py#28,参数可追溯，触发条件另核,,
+状态,33920,此消彼长,,攻击方,乘算动态,武器,StateCountAction,CommonChangeBaseDamRatio,state/st33920.py#26,参数可追溯，触发条件另核,,
+状态,33921,武器专精,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33921.py#24,参数可追溯，触发条件另核,,CheckEventWeaponType
+状态,33921,武器专精,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33921.py#26,参数可追溯，触发条件另核,,CheckEventWeaponType
+状态,33922,火力覆盖,,攻击方,乘算+4%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st33922.py#25,参数可追溯，触发条件另核,,CheckPerformType
+状态,33926,龙息,,技能记录,加算+20%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st33926.py#23,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,33929,御灵师仆从Q3增伤,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st33929.py#38,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33929,御灵师仆从Q3增伤,,技能记录,加算动态,DAM_MASK_SRC,CallBack4,StateCBChangeSkillDamFactor,state/st33929.py#48,参数可追溯，触发条件另核,,CheckInPointPerform、CheckSkillCollectInfo
+状态,33930,疾风骤雨,,技能记录,加算动态,DAM_MASK_SRC,CallBack0,StateCBChangeSkillDamFactor,state/st33930.py#28,参数可追溯，触发条件另核,,CheckInPointPerform、CheckSkillCollectInfo
+状态,33930,疾风骤雨,,技能记录,加算动态,DAM_MASK_SRC,CallBack1,StateCBChangeSkillDamFactor,state/st33930.py#34,参数可追溯，触发条件另核,,CheckInPointPerform、CheckSkillCollectInfo
+状态,33936,小玖倒地铁翼减伤,,受击方,乘算动态,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st33936.py#17,参数可追溯，触发条件另核,,
+状态,33937,能源回收,,幸运一击,概率动态,须有幸运字段,CallBack2,EventCBChangeLuckyHit,state/st33937.py#33,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,攻击方,加算动态,元素类别,CallBack0,CommonChangeBaseDamRatio,state/st33943.py#24,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,受击方,乘算动态,未限类型,CallBack0,CommonChangeBaseReceiveDamageRatio,state/st33943.py#25,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,攻击方,加算动态,元素类别,CallBack1,CommonChangeBaseDamRatio,state/st33943.py#30,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,受击方,乘算动态,未限类型,CallBack1,CommonChangeBaseReceiveDamageRatio,state/st33943.py#31,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,攻击方,加算动态,元素类别,CallBack2,CommonChangeBaseDamRatio,state/st33943.py#37,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,受击方,乘算动态,未限类型,CallBack2,CommonChangeBaseReceiveDamageRatio,state/st33943.py#38,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,攻击方,加算动态,元素类别,CallBack2,CommonChangeBaseDamRatio,state/st33943.py#40,参数可追溯，触发条件另核,,
+状态,33943,小玖天赋迭代3912,,受击方,乘算动态,未限类型,CallBack2,CommonChangeBaseReceiveDamageRatio,state/st33943.py#41,参数可追溯，触发条件另核,,
+状态,33946,自爆装置,,攻击方,乘算+200%,元素类别,CallBack0,EventChangeDamFactor,state/st33946.py#26,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33950,铁翼重炮模式,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st33950.py#33,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,33960,异化怪范围强化状态,,受击方,加算-20%,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st33960.py#17,参数可追溯，触发条件另核,,
+状态,33962,武器-武器技能,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33962.py#23,参数可追溯，触发条件另核,,CheckFromMinorPerform
+状态,33967,余音不绝,,攻击方,乘算动态,未限类型,CallBack0,EventSetSkillDamFactor,state/st33967.py#24,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,33974,游猎者lv4状态,,受击方,加算动态,未限类型,StateCountAction,CommonChangeBaseReceiveDamageRatio,state/st33974.py#21,参数可追溯，触发条件另核,,
+状态,33976,天袭天赋-弹药仓库,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33976.py#23,参数可追溯，触发条件另核,,CheckHasState
+状态,33976,天袭天赋-弹药仓库,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st33976.py#26,参数可追溯，触发条件另核,,CheckHasState
+状态,33995,激光炮台专属铭刻13135,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st33995.py#22,参数可追溯，触发条件另核,,StateCheckFromSameItem
+状态,33996,叠韵激荡,,攻击方,加算动态,技能,StateCountAction,CommonChangeBaseDamRatio,state/st33996.py#24,参数可追溯，触发条件另核,,
+状态,34002,皎月爆发,,攻击方,乘算动态,技能,CallBack1,EventSetSkillDamFactor,state/st34002.py#40,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34007,星元汇流,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st34007.py#21,参数可追溯，触发条件另核,,
+状态,34008,天袭能量获取,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st34008.py#22,参数可追溯，触发条件另核,,
+状态,34009,弦音自起,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st34009.py#37,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,34015,浪潮步伐,,攻击方,加算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st34015.py#19,参数可追溯，触发条件另核,,
+状态,34016,疾影箭术,,攻击方,加算动态,未限类型,CallBack0,EventSetSkillDamFactor,state/st34016.py#24,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34022,灵韵汇流,,攻击方,加算+1%×状态层数,技能,CallBack0,EventChangeDamFactor,state/st34022.py#21,参数可追溯，触发条件另核,,
+状态,34026,弦音E4增伤状态,,攻击方,乘算动态,未限类型,CallBack0,EventSetSkillDamFactor,state/st34026.py#24,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34029,急管繁弦,,攻击方,加算动态,未限类型,CallBack3,EventSetSkillDamFactor,state/st34029.py#50,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34040,已废弃,,攻击方,乘算动态,未限类型,CallBack1,EventSetSkillDamFactor,state/st34040.py#36,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34043,幻影星辰,,攻击方,乘算动态,未限类型,CallBack0,EventSetSkillDamFactor,state/st34043.py#28,参数可追溯，触发条件另核,,
+状态,34046,双影虚月,,攻击方,乘算动态,技能,CallBack0,EventSetSkillDamFactor,state/st34046.py#31,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34048,狂弦潮音,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st34048.py#29,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,34051,玄月散华,,攻击方,乘算动态,未限类型,CallBack0,EventSetSkillDamFactor,state/st34051.py#22,参数可追溯，触发条件另核,,
+状态,34060,金韵回音,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#43,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34060,金韵回音,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#45,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34060,金韵回音,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#52,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,34060,金韵回音,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st34060.py#54,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,39685,武器-充能射击,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39685.py#41,参数可追溯，触发条件另核,,CheckPerformType
+状态,39685,武器-充能射击,,技能记录,加算动态,未限类型,CallBack1,StateCBChangeSkillDamFactor,state/st39685.py#48,参数可追溯，触发条件另核,,
+状态,39685,武器-充能射击,,技能记录,加算动态,未限类型,CallBack5,StateCBChangeSkillDamFactor,state/st39685.py#76,参数可追溯，触发条件另核,,CheckPerformType
+状态,39685,武器-充能射击,,攻击方,加算动态,未限类型,CallBack6,EventChangeDamFactor,state/st39685.py#96,参数可追溯，触发条件另核,,CheckPerformType
+状态,39685,武器-充能射击,,攻击方,加算动态,未限类型,CallBack8,EventChangeDamFactor,state/st39685.py#114,参数可追溯，触发条件另核,,CheckPerformType
+状态,39686,武器-充能射击,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39686.py#25,参数可追溯，触发条件另核,,CheckPerformType
+状态,39686,武器-充能射击,,攻击方,乘算动态,未限类型,CallBack2,EventChangeDamFactor,state/st39686.py#32,参数可追溯，触发条件另核,,CheckPerformType
+状态,39687,元素-元素伤害,,攻击方,加算动态,元素,StateCountAction,CommonChangeBaseDamRatio,state/st39687.py#28,参数可追溯，触发条件另核,,
+状态,39691,武器-充能弹夹,,攻击方,加算动态,武器,StateActAction,CommonChangeBaseDamRatio,state/st39691.py#18,参数可追溯，触发条件另核,,
+状态,39694,主要技能-机动充能,,技能记录,加算+1%×状态层数,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39694.py#23,参数可追溯，触发条件另核,,
+状态,39695,主要技能-魔法充能,,技能记录,乘算动态,未限类型,CallBack3,StateCBChangeSkillDamFactor,state/st39695.py#55,参数可追溯，触发条件另核,,
+状态,39696,主要技能-领域展开,,攻击方,加算动态,技能,StateCountAction,CommonChangeBaseDamRatio,state/st39696.py#31,参数可追溯，触发条件另核,,
+状态,39698,主要技能-魔力激涌,,技能记录,加算动态,未限类型,CallBack1,StateCBChangeSkillDamFactor,state/st39698.py#42,参数可追溯，触发条件另核,,
+状态,39701,武器-武器技能,,攻击方,加算动态,武器,CallBack0,EventChangeDamFactor,state/st39701.py#25,参数可追溯，触发条件另核,,
+状态,39702,主要技能-近战法师,,攻击方,加算动态,技能,StateActAction,CommonChangeBaseDamRatio,state/st39702.py#17,参数可追溯，触发条件另核,,
+状态,39703,武器-武器技能,,攻击方,乘算动态,元素类别,StateCountAction,CommonChangeBaseDamRatio,state/st39703.py#17,参数可追溯，触发条件另核,,
+状态,39709,次要技能-灵力回响,,攻击方,乘算动态,元素类别,CallBack1,EventChangeDamFactor,state/st39709.py#27,参数可追溯，触发条件另核,,CheckPerformType
+状态,39709,次要技能-灵力回响,,技能记录,乘算-30%,技能,CallBack8,StateCBChangeSkillDamFactor,state/st39709.py#75,参数可追溯，触发条件另核,,
+状态,39713,武器-盈能弹夹,,攻击方,加算动态,武器,StateCountAction,CommonChangeBaseDamRatio,state/st39713.py#23,参数可追溯，触发条件另核,,
+状态,39715,次要技能-灵力激荡,,攻击方,加算动态,技能,CallBack0,EventChangeDamFactor,state/st39715.py#24,参数可追溯，触发条件另核,,CheckPerformType
+状态,39716,次要技能-灵力激荡,,技能记录,加算动态,未限类型,CallBack1,StateCBChangeSkillDamFactor,state/st39716.py#32,参数可追溯，触发条件另核,,
+状态,39717,移速-速度优势,,攻击方,乘算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st39717.py#24,参数可追溯，触发条件另核,,
+状态,39745,S8次要增伤,,攻击方,加算+10%×状态层数,技能,CallBack0,EventChangeDamFactor,state/st39745.py#23,参数可追溯，触发条件另核,,EventCBCheckPerfromInActivePerformTag、CheckPerformType
+状态,39746,召唤法杖初始状态,,攻击方,乘算+10%,未限类型,CallBack1,EventChangeDamFactor,state/st39746.py#126,参数可追溯，触发条件另核,,EventCBCheckDamFromFightTypeInRange、CheckInPointPerform、CheckTargetHasState、StateCheckLiteCDInColdTime、CheckTargetPetPointBaseMonster、CheckDamageIsSourceWeapon
+状态,39746,召唤法杖初始状态,,攻击方,乘算+10%,未限类型,CallBack1,EventChangeDamFactor,state/st39746.py#134,参数可追溯，触发条件另核,,EventCBCheckDamFromFightTypeInRange、CheckInPointPerform、CheckTargetHasState、StateCheckLiteCDInColdTime、CheckTargetPetPointBaseMonster、CheckDamageIsSourceWeapon
+状态,39747,S8无敌状态,,受击方,乘算-90%,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st39747.py#17,参数可追溯，触发条件另核,,
+状态,39749,魂法增幅,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39749.py#29,参数可追溯，触发条件另核,,CheckPerformType
+状态,39750,主要技能-恶魔契约,,攻击方,加算+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st39750.py#21,参数可追溯，触发条件另核,,
+状态,39757,主要技能-刀尖舞者,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st39757.py#31,参数可追溯，触发条件另核,,
+状态,39762,S7超载强化,,技能记录,乘算动态,未限类型,CallBack5,StateCBChangeSkillDamFactor,state/st39762.py#59,参数可追溯，触发条件另核,,
+状态,39764,次要技能-韬光养晦,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39764.py#27,参数可追溯，触发条件另核,,CheckFromThrowPerform
+状态,39764,次要技能-韬光养晦,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39764.py#30,参数可追溯，触发条件另核,,CheckFromThrowPerform
+状态,39765,S8幸运一击,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st39765.py#21,参数可追溯，触发条件另核,,
+状态,39768,S8元素增伤,,攻击方,加算+10%×状态层数,元素,StateCountAction,CommonChangeBaseDamRatio,state/st39768.py#17,参数可追溯，触发条件另核,,
+状态,39777,主要技能-以武乱法,,技能记录,加算+100%,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39777.py#30,参数可追溯，触发条件另核,,CheckRandom
+状态,39785,秘卷转伤,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39785.py#23,参数可追溯，触发条件另核,,
+状态,39787,热能爆炸,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39787.py#23,参数可追溯，触发条件另核,,CheckStateAddByIs
+状态,39788,捉云妙手,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st39788.py#30,参数可追溯，触发条件另核,,
+状态,39791,S8接触爆炸敌人状态,,受击方,加算动态,未限类型,StateActAction,CommonChangeBaseReceiveDamageRatio,state/st39791.py#18,参数可追溯，触发条件另核,,
+状态,39791,S8接触爆炸敌人状态,,受击方,加算动态,未限类型,StateRefreshAction,CommonChangeBaseReceiveDamageRatio,state/st39791.py#26,参数可追溯，触发条件另核,,
+状态,39794,共奏,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39794.py#33,参数可追溯，触发条件另核,,EventCheckPerformClassifyTag、CheckFromPointPerform
+状态,39797,元素触碰加成状态,,攻击方,乘算动态,元素类别,StateCountAction,CommonChangeBaseDamRatio,state/st39797.py#25,参数可追溯，触发条件另核,,
+状态,39800,风神龙卷词条,,攻击方,加算动态,元素类别,CallBack0,CommonChangeBaseDamRatio,state/st39800.py#34,参数可追溯，触发条件另核,,
+状态,39800,风神龙卷词条,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st39800.py#39,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,39809,弦意不绝,,攻击方,乘算动态,武器,CallBack3,EventSetSkillDamFactor,state/st39809.py#37,参数可追溯，触发条件另核,,
+状态,39810,循律强击,,攻击方,加算动态,武器,StateCountAction,CommonChangeBaseDamRatio,state/st39810.py#22,参数可追溯，触发条件另核,,
+状态,39813,主要技能-此消彼长,,技能记录,加算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39813.py#36,参数可追溯，触发条件另核,,CheckFromCareerPerform
+状态,39820,子弹时间怪物状态,,攻击方,乘算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39820.py#27,参数可追溯，触发条件另核,,StateCheckFromSameAttacker
+状态,39824,铭刻通用3,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st39824.py#25,参数可追溯，触发条件另核,,
+状态,39829,火力升级,,攻击方,加算动态,武器,StateActAction,CommonChangeBaseDamRatio,state/st39829.py#18,参数可追溯，触发条件另核,,
+状态,39829,火力升级,,攻击方,加算动态,武器,StateCountAction,CommonChangeBaseDamRatio,state/st39829.py#24,参数可追溯，触发条件另核,,
+状态,39832,灵力激涌,,攻击方,乘算动态,技能,CallBack4,EventChangeDamFactor,state/st39832.py#60,参数可追溯，触发条件另核,,CheckPerformType、CheckFromThrowPerform
+状态,39832,灵力激涌,,攻击方,乘算动态,技能,CallBack4,EventChangeDamFactor,state/st39832.py#63,参数可追溯，触发条件另核,,CheckPerformType、CheckFromThrowPerform
+状态,39833,幸运一击,,幸运一击,概率动态,须有幸运字段,CallBack0,EventCBChangeLuckyHit,state/st39833.py#22,参数可追溯，触发条件另核,,
+状态,39842,S7超级炸弹,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39842.py#29,参数可追溯，触发条件另核,,CheckFromThrowPerform、CheckSkillCollectInfo
+状态,39846,次要技能-超级炸弹,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39846.py#24,参数可追溯，触发条件另核,,
+状态,39853,蓄能暴击,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39853.py#23,参数可追溯，触发条件另核,,CheckHitWeakness
+状态,39856,强力射击,,攻击方,乘算动态,元素类别,CallBack1,EventChangeDamFactor,state/st39856.py#34,参数可追溯，触发条件另核,,CheckPerformType
+状态,39856,强力射击,,攻击方,乘算动态,元素类别,CallBack1,EventChangeDamFactor,state/st39856.py#39,参数可追溯，触发条件另核,,CheckPerformType
+状态,39856,强力射击,,攻击方,乘算动态,元素类别,CallBack1,EventChangeDamFactor,state/st39856.py#46,参数可追溯，触发条件另核,,CheckPerformType
+状态,39863,辅助能量球,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39863.py#21,参数可追溯，触发条件另核,,
+状态,39875,魂灵回响,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39875.py#37,参数可追溯，触发条件另核,,EventCBCheckPerfromInActivePerformTag、CheckPerformType
+状态,39878,伤害增幅,,攻击方,加算+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st39878.py#24,参数可追溯，触发条件另核,,
+状态,39879,充能射击,,攻击方,加算动态,未限类型,CallBack4,EventChangeDamFactor,state/st39879.py#50,参数可追溯，触发条件另核,,
+状态,39880,充能射击,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39880.py#22,参数可追溯，触发条件另核,,
+状态,39884,风神龙卷词条,,攻击方,乘算动态,技能,StateCountAction,CommonChangeBaseDamRatio,state/st39884.py#22,参数可追溯，触发条件另核,,
+状态,39896,陆吾护盾词条,,攻击方,加算动态,技能,StateCountAction,CommonChangeBaseDamRatio,state/st39896.py#34,参数可追溯，触发条件另核,,
+状态,39903,技能垫材,,攻击方,加算动态,技能,StateActAction,CommonChangeBaseDamRatio,state/st39903.py#22,参数可追溯，触发条件另核,,CheckHasSavedData
+状态,39903,技能垫材,,攻击方,加算动态,技能,StateRefreshAction,CommonChangeBaseDamRatio,state/st39903.py#28,参数可追溯，触发条件另核,,
+状态,39904,武器垫材,,攻击方,加算动态,武器,StateActAction,CommonChangeBaseDamRatio,state/st39904.py#22,参数可追溯，触发条件另核,,CheckHasSavedData
+状态,39904,武器垫材,,攻击方,加算动态,武器,StateRefreshAction,CommonChangeBaseDamRatio,state/st39904.py#28,参数可追溯，触发条件另核,,
+状态,39915,耗能增伤,,攻击方,乘算动态,技能,CallBack1,EventSetSkillDamFactor,state/st39915.py#34,参数可追溯，触发条件另核,,
+状态,39917,技伤符,,攻击方,加算动态,技能,CallBack1,CommonChangeBaseDamRatio,state/st39917.py#30,参数可追溯，触发条件另核,,
+状态,39918,武伤符,,攻击方,加算+1%×状态层数,武器,CallBack1,CommonChangeBaseDamRatio,state/st39918.py#28,参数可追溯，触发条件另核,,
+状态,39919,幸运符,,幸运一击,概率动态,须有幸运字段,CallBack1,EventCBChangeLuckyHit,state/st39919.py#26,参数可追溯，触发条件另核,,
+状态,39940,武器技能,,攻击方,加算动态,武器,CallBack1,EventSetSkillDamFactor,state/st39940.py#38,参数可追溯，触发条件另核,,CheckFromMinorPerform
+状态,39941,愤怒,,攻击方,乘算动态,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st39941.py#20,参数可追溯，触发条件另核,,
+状态,39941,愤怒,,攻击方,乘算动态,未限类型,StateRefreshAction,CommonChangeBaseDamRatio,state/st39941.py#72,参数可追溯，触发条件另核,,
+状态,39952,主要强化,,攻击方,乘算+1%×状态层数,技能,CallBack0,EventChangeDamFactor,state/st39952.py#22,参数可追溯，触发条件另核,,CheckPerformType
+状态,39960,武器符,,攻击方,加算动态,武器,CallBack1,CommonChangeBaseDamRatio,state/st39960.py#42,参数可追溯，触发条件另核,,
+状态,39960,武器符,,幸运一击,概率动态,须有幸运字段,CallBack3,EventCBChangeLuckyHit,state/st39960.py#50,参数可追溯，触发条件另核,,
+状态,39966,虬蛇虚影词条,,技能记录,乘算动态,未限类型,CallBack0,StateCBChangeSkillDamFactor,state/st39966.py#22,参数可追溯，触发条件另核,,
+状态,39968,S8鱼龙毒球词条6状态,,受击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39968.py#26,参数可追溯，触发条件另核,,CheckStateAddByIs
+状态,39969,S8虬蛇仆从51895抽离印记效果,,攻击方,乘算动态,未限类型,CallBack1,EventSetSkillDamFactor,state/st39969.py#29,参数可追溯，触发条件另核,,
+状态,39978,愤怒持续,,攻击方,乘算动态,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st39978.py#20,参数可追溯，触发条件另核,,
+状态,39983,鱼龙毒球词条,,攻击方,乘算动态,技能,CallBack5,EventSetSkillDamFactor,state/st39983.py#71,参数可追溯，触发条件另核,,
+状态,39989,阴阳核心,,攻击方,加算+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st39989.py#17,参数可追溯，触发条件另核,,
+状态,39991,增益处决,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st39991.py#32,参数可追溯，触发条件另核,,CheckFightType
+状态,39992,生存核心,,攻击方,加算动态,未限类型,CallBack0,EventChangeDamFactor,state/st39992.py#23,参数可追溯，触发条件另核,,
+状态,39993,S9冰冻核心,,攻击方,乘算+1%×状态层数,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st39993.py#26,参数可追溯，触发条件另核,,
+状态,39995,武器符,,攻击方,加算动态,武器,CallBack1,CommonChangeBaseDamRatio,state/st39995.py#38,参数可追溯，触发条件另核,,
+状态,39995,武器符,,幸运一击,概率动态,须有幸运字段,CallBack3,EventCBChangeLuckyHit,state/st39995.py#43,参数可追溯，触发条件另核,,
+状态,40002,璃愤怒核心专属效果,,攻击方,加算动态,技能,CallBack6,EventChangeDamFactor,state/st40002.py#75,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,40003,墨咻·挥墨增幅,,攻击方,乘算+20%×状态层数,技能,CallBack0,EventSetSkillDamFactor,state/st40003.py#27,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,40008,火焰掌控,,攻击方,加算动态,火,CallBack0,CommonChangeBaseDamRatio,state/st40008.py#29,参数可追溯，触发条件另核,,
+状态,40009,雷电掌控,,攻击方,加算动态,雷,StateCountAction,CommonChangeBaseDamRatio,state/st40009.py#23,参数可追溯，触发条件另核,,
+状态,40010,腐蚀掌控,,攻击方,加算动态,腐蚀,StateCountAction,CommonChangeBaseDamRatio,state/st40010.py#23,参数可追溯，触发条件另核,,
+状态,40018,冻结增益,,攻击方,加算+1%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st40018.py#17,参数可追溯，触发条件另核,,
+状态,40023,主要伤害--伤害,,攻击方,乘算动态,技能,CallBack0,EventChangeDamFactor,state/st40023.py#22,参数可追溯，触发条件另核,,CheckPerformType
+状态,40024,次要伤害--伤害,,攻击方,乘算动态,技能,CallBack1,EventChangeDamFactor,state/st40024.py#22,参数可追溯，触发条件另核,,CheckPerformType
+状态,40028,铜币火力,,攻击方,乘算动态,未限类型,CallBack1,CommonChangeBaseDamRatio,state/st40028.py#25,参数可追溯，触发条件另核,,
+状态,40034,好运钱龙词条,,攻击方,加算动态,未限类型,CallBack7,CommonChangeBaseDamRatio,state/st40034.py#110,参数可追溯，触发条件另核,,
+状态,40034,好运钱龙词条,,攻击方,加算动态,未限类型,CallBack8,CommonChangeBaseDamRatio,state/st40034.py#117,参数可追溯，触发条件另核,,
+状态,40036,近战大师,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st40036.py#41,参数可追溯，触发条件另核,,CheckTargetDist
+状态,40037,蓄势待发,,攻击方,乘算动态,技能,CallBack1,EventSetSkillDamFactor,state/st40037.py#48,参数可追溯，触发条件另核,,CheckSourcePerformArg
+状态,40043,钱龙召唤流1,,攻击方,乘算动态,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st40043.py#17,参数可追溯，触发条件另核,,
+状态,40053,秘卷火力,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st40053.py#26,参数可追溯，触发条件另核,,
+状态,40054,生命火力,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st40054.py#25,参数可追溯，触发条件另核,,
+状态,40062,元素垫材,,攻击方,加算动态,元素,StateActAction,CommonChangeBaseDamRatio,state/st40062.py#22,参数可追溯，触发条件另核,,CheckHasSavedData
+状态,40062,元素垫材,,攻击方,加算动态,元素,StateRefreshAction,CommonChangeBaseDamRatio,state/st40062.py#28,参数可追溯，触发条件另核,,
+状态,40063,极阳之力,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st40063.py#29,参数可追溯，触发条件另核,,
+状态,40065,秘能回响,,攻击方,加算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st40065.py#34,参数可追溯，触发条件另核,,
+状态,40065,秘能回响,,攻击方,加算动态,未限类型,CallBack1,CommonChangeBaseDamRatio,state/st40065.py#49,参数可追溯，触发条件另核,,
+状态,40065,秘能回响,,攻击方,加算动态,未限类型,CallBack1,CommonChangeBaseDamRatio,state/st40065.py#62,参数可追溯，触发条件另核,,
+状态,40065,秘能回响,,攻击方,加算动态,未限类型,CallBack3,CommonChangeBaseDamRatio,state/st40065.py#78,参数可追溯，触发条件另核,,
+状态,40065,秘能回响,,攻击方,加算动态,未限类型,CallBack3,CommonChangeBaseDamRatio,state/st40065.py#91,参数可追溯，触发条件另核,,
+状态,40065,秘能回响,,攻击方,加算动态,未限类型,CallBack6,CommonChangeBaseDamRatio,state/st40065.py#100,参数可追溯，触发条件另核,,
+状态,40078,等级符,,攻击方,加算动态,武器,CallBack0,CommonChangeBaseDamRatio,state/st40078.py#31,参数可追溯，触发条件另核,,
+状态,40079,好运钱龙词条,,攻击方,乘算动态,未限类型,CallBack2,CommonChangeBaseDamRatio,state/st40079.py#50,参数可追溯，触发条件另核,,
+状态,40083,钱龙召唤流法术效果加成,,攻击方,乘算动态,未限类型,CallBack1,EventSetSkillDamFactor,state/st40083.py#37,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,40083,钱龙召唤流法术效果加成,,攻击方,乘算动态,未限类型,CallBack1,EventSetSkillDamFactor,state/st40083.py#42,参数可追溯，触发条件另核,,CheckFromPointPerform
+状态,40088,燃灵秘法,,攻击方,乘算动态,技能,CallBack1,CommonChangeBaseDamRatio,state/st40088.py#33,参数可追溯，触发条件另核,,CheckPerformType
+状态,40094,奇怪刻印欺远怕近,,攻击方,乘算-100%,未限类型,CallBack0,EventChangeDamFactor,state/st40094.py#24,参数可追溯，触发条件另核,,CheckTargetDist
+状态,40098,通用无视痛苦,,攻击方,乘算动态,元素类别,CallBack1,EventChangeDamFactor,state/st40098.py#39,参数可追溯，触发条件另核,,EventCBCheckFromPointState
+状态,40104,火焰掌控,,攻击方,加算动态,火,CallBack1,CommonChangeBaseDamRatio,state/st40104.py#39,参数可追溯，触发条件另核,,
+状态,40105,雷电掌控,,攻击方,加算动态,雷,CallBack1,CommonChangeBaseDamRatio,state/st40105.py#39,参数可追溯，触发条件另核,,
+状态,40106,腐蚀掌控,,攻击方,加算动态,腐蚀,CallBack1,CommonChangeBaseDamRatio,state/st40106.py#39,参数可追溯，触发条件另核,,
+状态,40109,内力回复,,攻击方,加算动态,技能,CallBack2,CommonChangeBaseDamRatio,state/st40109.py#48,参数可追溯，触发条件另核,,
+状态,40111,技伤符,,攻击方,加算动态,技能,CallBack0,CommonChangeBaseDamRatio,state/st40111.py#38,参数可追溯，触发条件另核,,
+状态,40113,愤怒爆射,,攻击方,乘算动态,武器,CallBack0,CommonChangeBaseDamRatio,state/st40113.py#27,参数可追溯，触发条件另核,,
+状态,40114,快速换弹,,攻击方,乘算动态,未限类型,CallBack1,EventChangeDamFactor,state/st40114.py#39,参数可追溯，触发条件另核,,
+状态,40120,移速之力,,攻击方,乘算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st40120.py#25,参数可追溯，触发条件另核,,
+状态,40122,灵力膨胀,,攻击方,加算动态,未限类型,CallBack1,EventChangeDamFactor,state/st40122.py#40,参数可追溯，触发条件另核,,CheckPerformType
+状态,40122,灵力膨胀,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st40122.py#47,参数可追溯，触发条件另核,,CheckPerformType
+状态,40125,虚妄符,,攻击方,乘算动态,未限类型,CallBack0,CommonChangeBaseDamRatio,state/st40125.py#29,参数可追溯，触发条件另核,,
+状态,40127,武器充能,,攻击方,加算动态,未限类型,CallBack2,EventChangeDamFactor,state/st40127.py#47,参数可追溯，触发条件另核,,CheckFromMinorPerform
+状态,45000,近战针（1级）,,攻击方,乘算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st45000.py#25,参数可追溯，触发条件另核,,CheckTargetDist
+状态,45001,近战针（2级）,,攻击方,乘算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st45001.py#25,参数可追溯，触发条件另核,,CheckTargetDist
+状态,45002,近战针（3级）,,攻击方,乘算+1%×状态层数,未限类型,CallBack0,EventChangeDamFactor,state/st45002.py#25,参数可追溯，触发条件另核,,CheckTargetDist
+状态,45014,魔力针（1级）,,攻击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st45014.py#22,参数可追溯，触发条件另核,,CheckRandom
+状态,45014,魔力针（1级）,,攻击方,加算+100%,未限类型,CallBack1,EventChangeDamFactor,state/st45014.py#29,参数可追溯，触发条件另核,,CheckEventWeaponType、CheckRandom
+状态,45015,魔力针（2级）,,攻击方,加算+100%,未限类型,CallBack0,EventChangeDamFactor,state/st45015.py#22,参数可追溯，触发条件另核,,CheckRandom
+状态,45015,魔力针（2级）,,攻击方,加算+100%,未限类型,CallBack1,EventChangeDamFactor,state/st45015.py#29,参数可追溯，触发条件另核,,CheckEventWeaponType、CheckRandom
+状态,45016,轮回不止（3级）,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st45016.py#21,参数可追溯，触发条件另核,,
+状态,45031,雷电抗性针,,攻击方,加算+120%,雷,CallBack0,EventChangeDamFactor,state/st45031.py#21,参数可追溯，触发条件另核,,
+状态,45031,雷电抗性针,,受击方,乘算-90%,雷,CallBack1,EventChangeDamFactor,state/st45031.py#25,参数可追溯，触发条件另核,,
+状态,45032,火焰抗性针,,攻击方,加算+120%,火,CallBack0,EventChangeDamFactor,state/st45032.py#21,参数可追溯，触发条件另核,,
+状态,45032,火焰抗性针,,受击方,乘算-90%,火,CallBack1,EventChangeDamFactor,state/st45032.py#25,参数可追溯，触发条件另核,,
+状态,45033,腐蚀抗性针,,攻击方,加算+120%,腐蚀,CallBack0,EventChangeDamFactor,state/st45033.py#21,参数可追溯，触发条件另核,,
+状态,45033,腐蚀抗性针,,受击方,乘算-90%,腐蚀,CallBack1,EventChangeDamFactor,state/st45033.py#25,参数可追溯，触发条件另核,,
+状态,45041,元素狂热,,攻击方,加算+40%×状态层数,元素,StateCountAction,CommonChangeBaseDamRatio,state/st45041.py#17,参数可追溯，触发条件另核,,
+状态,45055,愤怒,,攻击方,加算+10%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st45055.py#17,参数可追溯，触发条件另核,,
+状态,45056,愤怒,,攻击方,加算+20%×状态层数,未限类型,StateCountAction,CommonChangeBaseDamRatio,state/st45056.py#17,参数可追溯，触发条件另核,,
+状态,45058,黑色针剂-全能,,攻击方,加算+90%,未限类型,StateActAction,CommonChangeBaseDamRatio,state/st45058.py#17,参数可追溯，触发条件另核,,
+状态,45063,墨咻·挥墨增幅,,攻击方,加算+20%×状态层数,未限类型,CallBack1,EventChangeDamFactor,state/st45063.py#27,参数可追溯，触发条件另核,,CheckInPointPerform
+状态,45200,穿甲弹,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st45200.py#21,参数可追溯，触发条件另核,,CheckShieldOrArmor、CheckEventWeaponBulletType
+状态,45205,燃烧弹,,攻击方,加算动态,火,CallBack1,EventChangeDamFactor,state/st45205.py#32,参数可追溯，触发条件另核,,
+状态,45206,电击弹,,攻击方,加算动态,雷,CallBack1,EventChangeDamFactor,state/st45206.py#32,参数可追溯，触发条件另核,,
+状态,45207,腐蚀弹,,攻击方,加算动态,腐蚀,CallBack1,EventChangeDamFactor,state/st45207.py#32,参数可追溯，触发条件另核,,
+状态,45209,特种穿甲弹,,攻击方,乘算+100%,武器,CallBack0,EventChangeDamFactor,state/st45209.py#21,参数可追溯，触发条件另核,,CheckEventWeaponBulletType、CheckHitWeakness
+状态,45212,穿甲弹,,攻击方,加算+50%,未限类型,CallBack0,EventChangeDamFactor,state/st45212.py#21,参数可追溯，触发条件另核,,CheckShieldOrArmor、CheckEventWeaponBulletType
+状态,45213,燃烧弹,,攻击方,加算动态,火,CallBack1,EventChangeDamFactor,state/st45213.py#32,参数可追溯，触发条件另核,,
+状态,45214,燃烧弹,,攻击方,加算动态,火,CallBack1,EventChangeDamFactor,state/st45214.py#32,参数可追溯，触发条件另核,,
+状态,45215,电击弹,,攻击方,加算动态,雷,CallBack1,EventChangeDamFactor,state/st45215.py#32,参数可追溯，触发条件另核,,
+状态,45216,电击弹,,攻击方,加算动态,雷,CallBack1,EventChangeDamFactor,state/st45216.py#32,参数可追溯，触发条件另核,,
+状态,45217,腐蚀弹,,攻击方,加算动态,腐蚀,CallBack1,EventChangeDamFactor,state/st45217.py#32,参数可追溯，触发条件另核,,
+状态,45218,腐蚀弹,,攻击方,加算动态,腐蚀,CallBack1,EventChangeDamFactor,state/st45218.py#32,参数可追溯，触发条件另核,,
+状态,45222,暴击增伤,,攻击方,加算+30%,未限类型,CallBack0,EventChangeDamFactor,state/st45222.py#20,参数可追溯，触发条件另核,,
+状态,45225,元素伤害,,攻击方,乘算+1%×状态层数,腐蚀,StateCountAction,CommonChangeBaseDamRatio,state/st45225.py#18,参数可追溯，触发条件另核,,
+被动,4002,1207概率秒杀概率回满血,,攻击方,乘算-100%,武器,DoCallBackAction2,EventChangeDamFactor,passive/p4002.py#35,参数可追溯，触发条件另核,,
+被动,4035,隐藏门受击,等级 1,受击方,加算-100%,未限类型,DoCallBackAction2,EventChangeDamFactor,passive/p4035.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSkillCollectInfo
+被动,4062,重甲突击兵弱点增伤,等级 1,受击方,乘算+100%,武器,DoCallBackAction0,EventChangeDamFactor,passive/p4062.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKED,CheckHitWeakness
+被动,4066,二幕隐藏门受击,等级 1,受击方,加算-100%,未限类型,DoCallBackAction2,EventChangeDamFactor,passive/p4066.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSkillCollectInfo
+被动,4106,挑战事件弱点增伤,等级 1,受击方,乘算+30%,武器,DoCallBackAction0,EventChangeDamFactor,passive/p4106.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,4106,挑战事件弱点增伤,等级 1,受击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4106.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,4149,少数精锐,,攻击方,加算-20%,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,passive/p4149.py#25,参数可追溯，触发条件另核,,
+被动,4149,少数精锐,,攻击方,加算+20%,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,passive/p4149.py#37,参数可追溯，触发条件另核,,
+被动,4149,少数精锐,,攻击方,加算+40%,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,passive/p4149.py#43,参数可追溯，触发条件另核,,
+被动,4219,庇护灵石屏蔽技能伤害,等级 1,受击方,乘算-100%,技能,DoCallBackAction0,EventChangeDamFactor,passive/p4219.py#23,参数可追溯，触发条件另核,MSG_WAR_PERFORMED,
+被动,4236,妖王-阶段5-逆散,等级 1,受击方,乘算+150%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4236.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckPerformType
+被动,4236,妖王-阶段5-逆散,等级 1,受击方,乘算+75%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4236.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckPerformType
+被动,4238,精英骑乘怪被动,等级 1,攻击方,乘算+20%,未限类型,DoCallBackAction2,EventChangeDamFactor,passive/p4238.py#38,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitPart
+被动,4255,四幕投雷怪鱼雷死亡爆炸,等级 1,攻击方,乘算-100%,未限类型,DoCallBackAction1,EventChangeDamFactor,passive/p4255.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform、CheckSrcDamType
+被动,4281,远战赦免,等级 1,攻击方,乘算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4281.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+被动,4281,远战赦免,等级 1,攻击方,乘算-100%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4281.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+被动,4282,飞剑距离增伤,等级 1,受击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,passive/p4282.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、PassiveCheckFromSameItem
+被动,4284,神圣抵抗,等级 1,受击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4284.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+被动,4285,返璞归真,等级 1,受击方,乘算-90%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4285.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromWeapon、CheckEventWeaponType、CheckHitWeakness
+被动,4286,无视痛苦,等级 1,攻击方,乘算-60%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4286.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFromPointPerform
+被动,4290,六方扣弹加专属弹,等级 1,攻击方,加算-30%,武器,DoCallBackAction1,EventChangeDamFactor,passive/p4290.py#32,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFightType、CheckFromPointPerform
+被动,4291,噬魂剑客被动,等级 1,幸运一击,概率+80 个百分点,须有幸运字段,DoCallBackAction2,EventCBChangeLuckyHit,passive/p4291.py#42,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckPerformType、CheckHasState
+被动,4291,噬魂剑客被动,等级 1,受击方,乘算+30%,武器,DoCallBackAction2,EventChangeDamFactor,passive/p4291.py#46,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckPerformType、CheckHasState、CheckSkillCollectInfo
+被动,4291,噬魂剑客被动,等级 1,攻击方,乘算+60%,武器,DoCallBackAction2,EventChangeDamFactor,passive/p4291.py#52,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckPerformType、CheckHasState、CheckSkillCollectInfo、EventCBCheckWeaponTypeInCache、CheckHitWeakness
+被动,4292,虞火被动,等级 1,技能记录,加算动态,技能,DoCallBackAction1,PassiveCBChangeSkillDamFactor,passive/p4292.py#33,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform
+被动,4306,织云距离增伤,等级 1,受击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,passive/p4306.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromPointPerform、PassiveCheckFromSameItem
+被动,4311,精英弱点怪-减伤被动,等级 1,受击方,乘算-50%,未限类型,DoCallBackAction1,EventChangeDamFactor,passive/p4311.py#36,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+被动,4318,灵界狂潮事件-飞行指南,等级 1,攻击方,乘算+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4318.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACK、MSG_WAR_PERFORM,CheckMoveStatus、CheckFromPointPerform
+被动,4318,灵界狂潮事件-飞行指南,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4318.py#27,参数可追溯，触发条件另核,MSG_WAR_ATTACK、MSG_WAR_PERFORM,CheckMoveStatus、CheckFromPointPerform
+被动,4320,罗睺-减伤配置,等级 1,受击方,乘算-30%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4320.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSrcDamType
+被动,4320,罗睺-减伤配置,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4320.py#29,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSrcDamType、CheckWeaponType
+被动,4320,罗睺-减伤配置,等级 1,受击方,乘算-85%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4320.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSrcDamType、CheckWeaponType、CheckHitPart
+被动,4332,御灵师机甲被动,等级 1,受击方,乘算-50%,未限类型,DoCallBackAction1,EventChangeDamFactor,passive/p4332.py#51,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFightType、CheckTargetPointBaseSummon、CheckTargetPointBaseMonsters
+被动,4344,御灵师仆从E6,等级 3,技能记录,乘算+60%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,passive/p4344.py#51,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform、CheckHitVictimCnt
+被动,4354,心有灵犀,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4354.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromPointPerform
+被动,4358,御灵师仆从5级天赋,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4358.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckRandom
+被动,4367,【诡谲雪山】罗睺-减伤配置,等级 1,受击方,乘算-10%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4367.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSrcDamType
+被动,4367,【诡谲雪山】罗睺-减伤配置,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4367.py#29,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSrcDamType、CheckWeaponType
+被动,4367,【诡谲雪山】罗睺-减伤配置,等级 1,受击方,乘算-85%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4367.py#33,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckSrcDamType、CheckWeaponType、CheckHitPart
+被动,4370,意志摧残,等级 1,受击方,乘算-25%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4370.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+被动,4371,啄木鸟能量增伤,,攻击方,乘算动态,未限类型,DoCallBackAction3,EventChangeDamFactor,passive/p4371.py#52,参数可追溯，触发条件另核,,
+被动,4375,少数精锐（轮回九）,,攻击方,加算+20%,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,passive/p4375.py#31,参数可追溯，触发条件另核,,
+被动,4375,少数精锐（轮回九）,,攻击方,加算+40%,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,passive/p4375.py#37,参数可追溯，触发条件另核,,
+被动,4375,少数精锐（轮回九）,,攻击方,加算+60%,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,passive/p4375.py#43,参数可追溯，触发条件另核,,
+被动,4376,远战赦免（轮回九）,等级 1,攻击方,乘算+20%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4376.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+被动,4376,远战赦免（轮回九）,等级 1,攻击方,乘算-100%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4376.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+被动,4377,返璞归真（轮回九）,等级 1,受击方,乘算-90%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4377.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckFromWeapon、CheckEventWeaponType、CheckHitWeakness
+被动,4397,处决大师被动,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4397.py#30,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform、EventCBCheckSkillCache
+被动,4397,处决大师被动,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p4397.py#32,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform、EventCBCheckSkillCache、EventCBCheckDamageHasTag
+被动,5340,速射弓右键雷洛专属加成,,攻击方,加算+50%,技能,DoCallBackAction5,EventChangeDamFactor,passive/p5340.py#48,参数可追溯，触发条件另核,,
+被动,5361,小玖改装4,等级 1,攻击方,加算动态,技能,Action1,CommonChangeBaseDamRatio,passive/p5361.py#16,参数可追溯，触发条件另核,,
+被动,5362,小玖升级1,等级 1,攻击方,乘算动态,DAM_MASK_SRC,DoCallBackAction0,EventChangeDamFactor,passive/p5362.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+被动,5381,精英飞鸟被动,等级 1,攻击方,乘算+20%,未限类型,DoCallBackAction2,EventChangeDamFactor,passive/p5381.py#51,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitPart
+被动,5454,【第五幕】精英飞行火球被动,等级 1,受击方,乘算-60%,未限类型,Action1,CommonChangeBaseReceiveDamageRatio,passive/p5454.py#17,参数可追溯，触发条件另核,,
+被动,5454,【第五幕】精英飞行火球被动,等级 1,受击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p5454.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitPart、CheckDamIsExplosion
+被动,5454,【第五幕】精英飞行火球被动,等级 1,受击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p5454.py#30,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitPart、CheckDamIsExplosion、CheckHitWeakness
+被动,5454,【第五幕】精英飞行火球被动,,受击方,乘算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,passive/p5454.py#37,参数可追溯，触发条件另核,,CheckHitPart、CheckDamIsExplosion
+被动,5454,【第五幕】精英飞行火球被动,,受击方,乘算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,passive/p5454.py#41,参数可追溯，触发条件另核,,CheckHitPart、CheckDamIsExplosion、CheckHitWeakness
+被动,5454,【第五幕】精英飞行火球被动,,受击方,乘算+100%,未限类型,DoCallBackAction2,EventChangeDamFactor,passive/p5454.py#47,参数可追溯，触发条件另核,,CheckHitWeakness
+被动,14001,轮回9-河童,,受击方,乘算-80%,未限类型,DoCallBackAction3,EventChangeDamFactor,passive/p14001.py#44,参数可追溯，触发条件另核,,
+被动,14003,轮回9-伞妖,等级 1,受击方,乘算-70%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14003.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14018,轮回9-流寇电击者（无伤害计数版）,等级 1,受击方,乘算-60%,未限类型,DoCallBackAction1,EventChangeDamFactor,passive/p14018.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitPart
+被动,14019,轮回9-荒漠泰坦（无伤害计数版）,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14019.py#27,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14035,轮回9-雪山守卫非弱点伤害抗性增加50%,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14035.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14039,轮回9-巡海夜叉受到非腐蚀伤害减少50%,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14039.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckEleDamType
+被动,14040,轮回9-白鲛受到非火焰伤害减少50%,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14040.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckEleDamType
+被动,14056,轮回9-蚂蚁盾兵,等级 1,受击方,乘算-70%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14056.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14063,轮回9-蟹先锋,等级 1,受击方,乘算-60%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14063.py#22,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14068,轮回9-飞鸟骑士,等级 1,受击方,乘算-70%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14068.py#20,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14070,轮回9-精英飞鸟骑士,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14070.py#21,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14306,精英骑乘怪坐骑-轮回10被动,等级 1,攻击方,乘算+20%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14306.py#21,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitPart
+被动,14317,轮回9-精英蟹先锋,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction2,EventChangeDamFactor,passive/p14317.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,
+被动,14319,轮回9-蚀日仓,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14319.py#20,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14320,轮回9-银钩雪猿,等级 1,受击方,乘算-40%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14320.py#21,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14401,轮回9-陆吾,等级 1,受击方,加算-90%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14401.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CBCheckCastingSkill
+被动,14405,轮回9-鱼龙后裔,等级 1,受击方,加算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14405.py#35,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHitWeakness
+被动,14420,轮回9-鲨鱼怪被动,等级 1,攻击方,乘算-50%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p14420.py#21,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckEleDamType
+被动,40006,天降大任-精准射击1特殊效果,等级 1,攻击方,加算-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p40006.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckHitWeakness
+被动,40007,天降大任-元素反应1奖励,等级 1,攻击方,加算+15%,元素,DoCallBackAction0,EventChangeDamFactor,passive/p40007.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+被动,40008,天降大任-元素反应1特殊效果,等级 1,攻击方,加算-15%,普通,DoCallBackAction0,EventChangeDamFactor,passive/p40008.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+被动,40009,天降大任-轮回不止1奖励,等级 1,攻击方,加算+15%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p40009.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+被动,40018,天降大任-精准射击2特殊效果,等级 1,攻击方,加算-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p40018.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckHitWeakness
+被动,40019,天降大任-元素反应2奖励,等级 1,攻击方,加算+25%,元素,DoCallBackAction0,EventChangeDamFactor,passive/p40019.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+被动,40020,天降大任-元素反应2特殊效果,等级 1,攻击方,加算-15%,普通,DoCallBackAction0,EventChangeDamFactor,passive/p40020.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+被动,40021,天降大任-轮回不止2奖励,等级 1,攻击方,加算+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p40021.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+被动,40030,天降大任-精准射击3特殊效果,等级 1,攻击方,加算-20%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p40030.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckHitWeakness
+被动,40031,天降大任-元素反应3奖励,等级 1,攻击方,加算+35%,元素,DoCallBackAction0,EventChangeDamFactor,passive/p40031.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+被动,40032,天降大任-元素反应3特殊效果,等级 1,攻击方,加算-15%,普通,DoCallBackAction0,EventChangeDamFactor,passive/p40032.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckEleDamType
+被动,40033,天降大任-轮回不止3奖励,等级 1,攻击方,加算+45%,未限类型,DoCallBackAction0,EventChangeDamFactor,passive/p40033.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+被动,40036,天降大任-高效火力1奖励,等级 1,攻击方,加算+15%,武器,DoCallBackAction0,EventChangeDamFactor,passive/p40036.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+被动,40062,天降大任-高效火力2奖励,等级 1,攻击方,加算+30%,武器,DoCallBackAction0,EventChangeDamFactor,passive/p40062.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+被动,40064,天降大任-高效火力3奖励,等级 1,攻击方,加算+50%,武器,DoCallBackAction0,EventChangeDamFactor,passive/p40064.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+被动,50701,妖灵初始被动,等级 1,攻击方,乘算-50%,元素类别,DoCallBackAction1,EventChangeDamFactor,passive/p50701.py#43,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFightType、CheckTargetPointBaseSummon、CheckInPointPerform、CheckTargetPointBaseMonsters
+被动,50701,妖灵初始被动,等级 1,攻击方,乘算-20%,元素类别,DoCallBackAction1,EventChangeDamFactor,passive/p50701.py#47,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckFightType、CheckTargetPointBaseSummon、CheckInPointPerform、CheckTargetPointBaseMonsters
+被动,51213,隐身法杖被动,等级 1/2/3,攻击方,加算动态,元素类别,DoCallBackAction0,EventChangeDamFactor,passive/p51213.py#50,参数可追溯，触发条件另核,MSG_WAR_INVISIBLE,CheckPerformType
+被动,51213,隐身法杖被动,等级 1/2/3,技能记录,加算动态,元素类别,DoCallBackAction0,PassiveCBChangeSkillDamFactor,passive/p51213.py#53,参数可追溯，触发条件另核,MSG_WAR_INVISIBLE,CheckPerformType
+英雄等级,6020,游侠lv.5,,攻击方,乘算-30%,武器,DoCallBackAction2,EventChangeDamFactor,herogradepf/p6020.py#28,参数可追溯，触发条件另核,,CheckHitWeakness
+英雄等级,6032,游侠【武器】2,等级 1,攻击方,乘算+30%,武器,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6032.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+英雄等级,6033,游侠【武器】3,等级 1,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,herogradepf/p6033.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckMonsterType
+英雄等级,6043,游侠【技能】3,等级 1,攻击方,加算动态,技能,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6043.py#24,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+英雄等级,6083,噬魂剑客lv.3,等级 1,攻击方,加算+50%,元素类别,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6083.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckInPointPerform
+英雄等级,6090,虞火lv.5,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6090.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+英雄等级,6906,处决大师lv.1,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction1,EventCBChangeLuckyHit,herogradepf/p6906.py#30,参数可追溯，触发条件另核,MSG_WAR_ATTACK,EventCBCheckHitFlaw、CheckFromWeapon
+英雄等级,6907,处决大师lv.2,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6907.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+英雄等级,6907,处决大师lv.2,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6907.py#28,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+英雄等级,6910,处决大师lv.5,等级 1,攻击方,乘算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,herogradepf/p6910.py#37,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckInPointPerform、EventCBCheckSkillCache
+英雄等级,6919,苍玦lv.4,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,herogradepf/p6919.py#33,参数可追溯，触发条件另核,MSG_WAR_ATTACK,EventCBCheckAffectedByLion
+英雄等级,6935,天袭占位lvl.5,等级 1,攻击方,加算+60%,未限类型,DoCallBackAction1,EventSetSkillDamFactor,herogradepf/p6935.py#32,参数可追溯，触发条件另核,MSG_WAR_DP,
+奖励效果,6505,技能伤害,等级 1/2/3/4/5,攻击方,加算+10%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p6505.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+奖励效果,6512,武器伤害,等级 1/2/3/4/5,攻击方,加算+5%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p6512.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,6524,幸运一击,等级 1/2/3/4/5,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p6524.py#40,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,6532,速射专精,等级 1/2/3/4/5,攻击方,加算+5%×效果等级,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p6532.py#46,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckEventWeaponType
+奖励效果,6533,均衡专精,等级 1/2/3/4/5,攻击方,加算+5%×效果等级,技能,DoCallBackAction1,EventChangeDamFactor,rewardpf/p6533.py#56,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckWeaponTypeByHoldType
+奖励效果,6533,均衡专精,等级 1/2/3/4/5,攻击方,加算+5%×效果等级,武器,DoCallBackAction2,EventChangeDamFactor,rewardpf/p6533.py#61,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckEventWeaponType
+奖励效果,6535,秘能大师,等级 1/2/3,攻击方,乘算+300%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p6535.py#38,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckRandom
+奖励效果,6535,秘能大师,等级 1/2/3,攻击方,乘算+300%,未限类型,DoCallBackAction1,EventChangeDamFactor,rewardpf/p6535.py#50,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF,CheckEventWeaponType、CheckRandom
+奖励效果,6556,武器大师,,攻击方,加算动态,未限类型,DoCallBackAction2,EventChangeDamFactor,rewardpf/p6556.py#93,参数可追溯，触发条件另核,,
+奖励效果,6556,武器大师,,攻击方,乘算动态,未限类型,DoCallBackAction3,EventChangeDamFactor,rewardpf/p6556.py#97,参数可追溯，触发条件另核,,
+奖励效果,15013,元素狂热,等级 1,攻击方,加算+60%,元素,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15013.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15016,秘能大师,等级 1,攻击方,加算+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15016.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+奖励效果,15021,无限续航,等级 1,攻击方,加算+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15021.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,PassiveCBCheckTargetHasState
+奖励效果,15025,所向披靡,,攻击方,乘算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,rewardpf/p15025.py#28,参数可追溯，触发条件另核,,
+奖励效果,15026,内力爆破,等级 1,攻击方,加算+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15026.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+奖励效果,15038,烈火狐踪,,攻击方,乘算+100%,未限类型,DoCallBackAction1,EventChangeDamFactor,rewardpf/p15038.py#28,参数可追溯，触发条件另核,,
+奖励效果,15039,淬火神兵,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15039.py#23,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,15039,淬火神兵,等级 1,幸运一击,概率+50 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p15039.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,15047,邪恶力量,等级 1,攻击方,加算+60%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15047.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15050,传统战法,等级 1,攻击方,加算+80%,普通,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15050.py#23,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15069,多多益善,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15069.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,15071,火力压制,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15071.py#25,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckFromPointPerform
+奖励效果,15072,弹无虚发,等级 1,幸运一击,概率+30 个百分点,须有幸运字段,DoCallBackAction3,EventCBChangeLuckyHit,rewardpf/p15072.py#45,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckSkillCollectInfo
+奖励效果,15076,鸡械威慑,等级 1,攻击方,乘算+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,rewardpf/p15076.py#35,参数可追溯，触发条件另核,MSG_WAR_ATTACK,PassiveCBCheckTargetHasState、CheckHitWeakness
+奖励效果,15079,无相神拳,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p15079.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,15091,短兵相接,等级 1,受击方,加算+50%,DAM_MASK_SRC,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15091.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckTargetDist
+奖励效果,15092,全能弹丸,等级 1,攻击方,加算动态,武器,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15092.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,15092,全能弹丸,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p15092.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,15095,盈能护盾,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15095.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15097,墨中藏锋,等级 1,幸运一击,概率+60 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p15097.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromMinorPerform
+奖励效果,15097,墨中藏锋,等级 1,幸运一击,概率+30 个百分点,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p15097.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckFromMinorPerform
+奖励效果,15141,法力风暴套装,等级 1,技能记录,加算动态,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,rewardpf/p15141.py#23,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,
+奖励效果,15142,绝迹魔法套装,等级 1,技能记录,加算+100%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,rewardpf/p15142.py#28,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,CheckRandom
+奖励效果,15144,禁忌术式,等级 1,技能记录,加算+40%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,rewardpf/p15144.py#34,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,
+奖励效果,15150,元素蕴能,等级 1,攻击方,加算+25%,元素,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15150.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15155,各取所需,,技能记录,加算+50%,未限类型,DoCallBackAction4,PassiveCBChangeSkillDamFactor,rewardpf/p15155.py#54,参数可追溯，触发条件另核,,
+奖励效果,15156,是个狠人,等级 1,技能记录,乘算+40%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,rewardpf/p15156.py#26,参数可追溯，触发条件另核,MSG_WAR_COSTBULLET,
+奖励效果,15166,元素宝典,等级 3,攻击方,乘算动态,元素类别,DoCallBackAction7,EventChangeDamFactor,rewardpf/p15166.py#68,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15169,因势制宜,等级 1,技能记录,加算动态,元素类别,DoCallBackAction0,PassiveCBChangeSkillDamFactor,rewardpf/p15169.py#38,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+奖励效果,15169,因势制宜,等级 2,技能记录,加算动态,元素类别,DoCallBackAction1,PassiveCBChangeSkillDamFactor,rewardpf/p15169.py#43,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+奖励效果,15169,因势制宜,等级 3,技能记录,加算动态,元素类别,DoCallBackAction2,PassiveCBChangeSkillDamFactor,rewardpf/p15169.py#48,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType
+奖励效果,15170,商道奇才,等级 1,攻击方,加算动态,技能,DoCallBackAction0,EventChangeDamFactor,rewardpf/p15170.py#29,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,15172,法术研习套装,等级 1,技能记录,加算+100%,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,rewardpf/p15172.py#49,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,CheckRandom
+奖励效果,15172,法术研习套装,等级 2,技能记录,加算+30%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,rewardpf/p15172.py#56,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,CheckRandom
+奖励效果,15172,法术研习套装,等级 2,技能记录,加算+100%,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,rewardpf/p15172.py#60,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,CheckRandom
+奖励效果,15172,法术研习套装,等级 3,技能记录,加算+60%,未限类型,DoCallBackAction2,PassiveCBChangeSkillDamFactor,rewardpf/p15172.py#68,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,CheckRandom
+奖励效果,15172,法术研习套装,等级 3,技能记录,加算+200%,未限类型,DoCallBackAction2,PassiveCBChangeSkillDamFactor,rewardpf/p15172.py#77,参数可追溯，触发条件另核,MSG_WAR_USE_CAREERPF,CheckRandom、CheckHasState
+奖励效果,15173,登峰造极套装,等级 1,技能记录,加算动态,未限类型,DoCallBackAction1,PassiveCBChangeSkillDamFactor,rewardpf/p15173.py#32,参数可追溯，触发条件另核,MSG_WAR_PERFORM,
+奖励效果,15177,重装之力,等级 1,攻击方,加算动态,未限类型,Action1,CommonChangeBaseDamRatio,rewardpf/p15177.py#15,参数可追溯，触发条件另核,,
+奖励效果,15177,重装之力,,攻击方,加算动态,未限类型,DoCallBackAction0,CommonChangeBaseDamRatio,rewardpf/p15177.py#23,参数可追溯，触发条件另核,,
+奖励效果,15213,幸运爆炸,等级 1,幸运一击,概率动态,须有幸运字段,DoCallBackAction0,EventCBChangeLuckyHit,rewardpf/p15213.py#22,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,16001,没金饮羽,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16001.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,
+奖励效果,16022,技能增强,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16022.py#25,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,
+奖励效果,16024,厚积薄发,等级 1,攻击方,乘算+100%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16024.py#30,参数可追溯，触发条件另核,MSG_WAR_PERFORM,CheckPerformType、CheckInPointPerform
+奖励效果,16027,秘宝图鉴,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16027.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,16028,腾云驾雾,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction1,EventChangeDamFactor,rewardpf/p16028.py#31,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckMoveStatus、CheckFromPointPerform
+奖励效果,16059,威吓领域,等级 1,受击方,乘算-30%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16059.py#25,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckTargetDist
+奖励效果,16061,暴怒射击,等级 1,攻击方,乘算+15%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16061.py#24,参数可追溯，触发条件另核,MSG_WAR_ATTACK,CheckHitWeakness
+奖励效果,16062,无人之境,等级 1,攻击方,加算+50%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16062.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,CheckHasState、CheckTargetDist
+奖励效果,16062,无人之境,等级 1,受击方,乘算-50%,未限类型,DoCallBackAction1,EventChangeDamFactor,rewardpf/p16062.py#32,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAMED,CheckHasState、CheckTargetDist
+奖励效果,16085,懒人战法,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16085.py#26,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,16089,卡牌大师,等级 1,技能记录,乘算动态,未限类型,DoCallBackAction0,PassiveCBChangeSkillDamFactor,rewardpf/p16089.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,16100,御墨增幅,等级 1,攻击方,加算动态,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16100.py#24,参数可追溯，触发条件另核,MSG_WAR_RECEIVEDAM,
+奖励效果,16102,法气四溢,等级 1,攻击方,加算+30%,未限类型,DoCallBackAction0,EventChangeDamFactor,rewardpf/p16102.py#26,参数可追溯，触发条件另核,MSG_WAR_ATTACKPF、MSG_WAR_PERFORM,CheckWeaponTypeByHoldType
+奖励效果,16105,园丁灵气模块2,等级 1,攻击方,加算+40%,腐蚀,Action1,CommonChangeBaseDamRatio,rewardpf/p16105.py#15,参数可追溯，触发条件另核,,
